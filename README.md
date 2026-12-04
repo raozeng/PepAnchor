@@ -25,7 +25,7 @@ PepAnchor/
 │   └── run_all.sh            # Shell runner for paper, SOTA, dry-run, status, verify, and package commands
 ├── data/raw/                 # BioLiP2/PepBDB balanced corpus, PepBenchData challenge, and MMseqs2 <=30% splits
 ├── checkpoints/pepanchor/    # 43 trained PepAnchor and ablation .pth checkpoints (1.90 MB each)
-├── results/                  # Locked benchmark metrics (JSON/CSV) and 56-run SOTA logs
+├── results/                  # Archived benchmark metrics (JSON/CSV) and 56-run SOTA logs
 ├── figures/
 │   └── fig1_model_architecture.png  # PepAnchor architecture diagram
 ├── requirements.txt
@@ -34,7 +34,7 @@ PepAnchor/
 └── CHECKSUMS.sha256          # SHA-256 checksums for all repository files
 ```
 
-> **Unified SOTA Comparator Checkpoints (56 `.pth` files, ~200 MB compressed):** Provided in the companion release archive `PepAnchor_sota_56runs_checkpoints.tar.gz` (attachable to GitHub Releases `v1.0.0` and Zenodo) covering `CAMP`, `IIDL-PepPI`, `PepBAN`, `PepBCL`, `PepCA`, `SPPIDER-seq`, and `TPepPro` across the 5-fold Protein-Homology and 3-seed Exact-Protein benchmarks.
+> **Unified SOTA Comparator Checkpoints (56 `.pth` files, ~200 MB compressed):** Provided in the companion release archive `PepAnchor_sota_56runs_checkpoints.tar.gz` (attachable to GitHub Releases `v1.0.0` and Zenodo) covering `CAMP`, `IIDL-PepPI`, `PepBAN`, `PepBCL`, `PepCA`, `SPPIDER-seq`, and `TPepPro` across the 5-fold Protein-Homology and 3-seed Protein-Disjoint benchmarks.
 
 ---
 
@@ -42,10 +42,10 @@ PepAnchor/
 
 | Benchmark Regime | PepAnchor (Ours) | Best Unified SOTA Comparator | Key Finding |
 | :--- | :---: | :---: | :--- |
-| **Protein-Homology Holdout** (≤30% seq. identity, $n=3,260$, 5-fold) | **0.7885 AUROC / 0.7881 AUPRC** | 0.7528 AUROC (PepBAN) / 0.7499 AUPRC (IIDL-PepPI) | #1 binary discrimination (+0.036 to +0.055 AUROC) |
-| **Exact-Protein Holdout** ($n=3,826$, 3-seed matched) | **0.8441 AUROC / 0.8372 AUPRC** | 0.8325 AUROC (PepBAN) / 0.8284 AUPRC (IIDL-PepPI) | #1 binary discrimination (+0.059 vs. Native UMPPI) |
-| **External Synthetic-Decoy Challenge** (<30% seq. identity, $n=772$) | **0.7060 AUROC / 0.6947 AUPRC** | 0.6907 AUROC / 0.6869 AUPRC (IIDL-PepPI) | #1 among unified SOTA; 81.6% vs. 73.5% calibrated long-receptor recall |
-| **Full-Length Receptor Site Recall** ($\mathrm{Rec}_{0.5}^{\mathrm{cov}}$, 100% coverage) | **0.7697 (Prot.-Hom.) / 0.7587 (Exact-Prot.)** | 0.7376 / 0.7294 (IIDL-PepPI) | Rescues distal C-terminal pockets (TRIM33 5MR8 79.2%, Erbin 3CH8 90.5%) |
+| **Protein-Homology Holdout** (≤30% seq. identity, $n=3,260$, 5-fold) | **0.7885 AUROC / 0.7881 AUPRC** (0.6966 ACC / 0.6653 F1) | 0.7528 AUROC (PepBAN) / 0.7499 AUPRC (IIDL-PepPI) | #1 binary discrimination (+0.036 to +0.055 AUROC; +0.025 to +0.059 ACC/F1) |
+| **Protein-Disjoint Holdout** ($n=3,826$, 3-seed matched) | **0.8441 AUROC / 0.8372 AUPRC** (0.7611 ACC / 0.7531 F1) | 0.8325 AUROC (PepBAN) / 0.8284 AUPRC (IIDL-PepPI) | #1 binary discrimination (+0.059 AUROC vs. Native UMPPI) |
+| **External Synthetic-Decoy Challenge (External-772)** (<30% seq. identity, $n=772$) | **0.7060 AUROC / 0.6947 AUPRC** (0.6541 ACC / 0.6102 raw F1, 0.6734 calibrated) | 0.6907 AUROC / 0.6870 AUPRC (IIDL-PepPI) | #1 AUROC/AUPRC/ACC among unified SOTA; 81.6% vs. 73.5% calibrated long-receptor recall |
+| **Full-Length Receptor Site Recall** ($\mathrm{Rec}_{0.5}^{\mathrm{cov}}$, 100% coverage) | **0.7697 (Prot.-Hom.) / 0.7587 (Prot.-Disj.)** | 0.7376 / 0.7294 (IIDL-PepPI) | Rescues distal C-terminal pockets (TRIM33 5MR8 79.2%, Erbin 3CH8 90.5%) |
 
 ---
 
@@ -103,5 +103,5 @@ print("Tensor count:", len(state_dict))
 ## Licensing & Contact
 
 - **Source code (`code/`)**: Released under the OSI-approved [MIT License](LICENSE).
-- **Split manifests, locked results, architecture figure & weights (`data/`, `results/`, `figures/`, `checkpoints/`)**: Released under [Creative Commons Attribution 4.0 International (CC BY 4.0)](DATA_LICENSE_CC_BY_4.0.txt).
+- **Split manifests, archived results, architecture figure & weights (`data/`, `results/`, `figures/`, `checkpoints/`)**: Released under [Creative Commons Attribution 4.0 International (CC BY 4.0)](DATA_LICENSE_CC_BY_4.0.txt).
 - **Contact**: Fang Fang (`fangf.0110@gmail.com`) and Rao Zeng (`rao.zeng@hainnu.edu.cn`).

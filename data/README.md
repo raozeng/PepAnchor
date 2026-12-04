@@ -5,9 +5,9 @@
 
 - `Dataset_all_balanced_new_2`: Class-balanced BioLiP2/PepBDB multi-level corpus (17,978 pairs; 3,972 proteins; 6,603 peptides).
 - `protocol_v3_components30_80/`: Protein-Homology, Peptide-Homology, and Dual-Partner Homology <=30% sequence-identity splits.
-- `protocol_v3/`: Exact-Protein disjoint and diagnostic random-pair splits.
-- `protocol_inner/`: Nested inner calibration and Stage B site-head validation splits inside outer fold 1.
-- `external_challenge_20261021/`: Unseen <30%-identity External Synthetic-Decoy Challenge derived from PepBenchData (772 pairs).
+- `protocol_v3/`: Protein-Disjoint (identical-sequence-disjoint) and diagnostic random-pair splits.
+- `protocol_inner/`: Nested inner calibration and site-head control validation splits inside outer fold 1.
+- `external_challenge_20261021/`: Unseen <30%-identity External Synthetic-Decoy Challenge (External-772) derived from PepBenchData (772 pairs).
 - `affinity_expanded_20261021/` & `protocol_v2/affinity_cleaned.tsv`: Auxiliary Kd negative-control datasets.
 
 To generate preprocessed tensor caches locally:
