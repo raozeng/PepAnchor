@@ -1,0 +1,213 @@
+{
+  "result_sha256": "60bc911b10b2ee5a402b8985490ad834d92dccfd4475efbbc58bbc68020c56c0",
+  "verification_sha256": "4e42ff63430e7b2d5a74ad1722aa210052fdb8ba5760b32ab1793e13ba18c03d",
+  "source": "frozen internal confirmation; native/external phases excluded",
+  "primary": {
+    "primary": true,
+    "delta": {
+      "AUROC": 0.012669088034927944,
+      "AUPRC": 0.013051121528918297,
+      "MCC": 0.028278456234151705
+    },
+    "bootstrap": {
+      "attempts": 2000,
+      "valid_bootstrap_replicates": 2000,
+      "skipped_single_class_replicates": 0,
+      "clusters": 384,
+      "seed": 20261029,
+      "paired_delta_intervals": {
+        "AUROC": [
+          -0.0008459533068985558,
+          0.027587684164497667
+        ],
+        "AUPRC": [
+          0.0007706515426579103,
+          0.031002410134154508
+        ]
+      }
+    }
+  },
+  "ensemble_classification": {
+    "component_both/full": {
+      "rows": 586,
+      "positives": 288,
+      "AUROC": 0.7728956935123041,
+      "AUPRC": 0.7596807278258182,
+      "MCC": 0.4073813122450472,
+      "Brier": 0.20353089623490464,
+      "ECE15": 0.06385320323319159,
+      "positive_prediction_rate": 0.378839590443686,
+      "mean_probability": 0.40755411982536316
+    },
+    "component_both/no_site_loss": {
+      "rows": 586,
+      "positives": 288,
+      "AUROC": 0.7310775540641312,
+      "AUPRC": 0.7239088432671004,
+      "MCC": 0.2699436548558245,
+      "Brier": 0.2267613963845815,
+      "ECE15": 0.1289584910299998,
+      "positive_prediction_rate": 0.3515358361774744,
+      "mean_probability": 0.39642179012298584
+    },
+    "component_both/pool_baseline": {
+      "rows": 586,
+      "positives": 288,
+      "AUROC": 0.746760812826249,
+      "AUPRC": 0.7343982368621036,
+      "MCC": 0.30996718681627605,
+      "Brier": 0.2104140826005533,
+      "ECE15": 0.07539048516302793,
+      "positive_prediction_rate": 0.40102389078498296,
+      "mean_probability": 0.42725670337677
+    },
+    "component_peptide/full": {
+      "rows": 3618,
+      "positives": 1795,
+      "AUROC": 0.8675644083568514,
+      "AUPRC": 0.8555545808119559,
+      "MCC": 0.569375415379326,
+      "Brier": 0.1603985679296766,
+      "ECE15": 0.09131793846670207,
+      "positive_prediction_rate": 0.4615809839690437,
+      "mean_probability": 0.4628898799419403
+    },
+    "component_peptide/no_site_loss": {
+      "rows": 3618,
+      "positives": 1795,
+      "AUROC": 0.8637667562574776,
+      "AUPRC": 0.8610441234800751,
+      "MCC": 0.5582351346744683,
+      "Brier": 0.16209557135572633,
+      "ECE15": 0.08792988829944856,
+      "positive_prediction_rate": 0.47180762852404645,
+      "mean_probability": 0.47127237915992737
+    },
+    "component_peptide/pool_baseline": {
+      "rows": 3618,
+      "positives": 1795,
+      "AUROC": 0.8572466945880325,
+      "AUPRC": 0.8489187673644494,
+      "MCC": 0.5498918328551953,
+      "Brier": 0.1653432032126693,
+      "ECE15": 0.09211510754277392,
+      "positive_prediction_rate": 0.472636815920398,
+      "mean_probability": 0.47148385643959045
+    },
+    "component_protein/full": {
+      "rows": 3260,
+      "positives": 1630,
+      "AUROC": 0.7885325002822839,
+      "AUPRC": 0.7881200072561623,
+      "MCC": 0.40032213638630226,
+      "Brier": 0.20851105486054394,
+      "ECE15": 0.12553492694910318,
+      "positive_prediction_rate": 0.40644171779141103,
+      "mean_probability": 0.41572266817092896
+    },
+    "component_protein/no_site_loss": {
+      "rows": 3260,
+      "positives": 1630,
+      "AUROC": 0.746975798863337,
+      "AUPRC": 0.7541709593773824,
+      "MCC": 0.3530726229204498,
+      "Brier": 0.2209632828239507,
+      "ECE15": 0.09944912218974414,
+      "positive_prediction_rate": 0.35,
+      "mean_probability": 0.3907568156719208
+    },
+    "component_protein/pool_baseline": {
+      "rows": 3260,
+      "positives": 1630,
+      "AUROC": 0.7562463773570702,
+      "AUPRC": 0.7581067465678548,
+      "MCC": 0.3560311790434572,
+      "Brier": 0.2185714628307018,
+      "ECE15": 0.11905524408890425,
+      "positive_prediction_rate": 0.3895705521472393,
+      "mean_probability": 0.4213081896305084
+    },
+    "component_protein/prefix_only": {
+      "rows": 3260,
+      "positives": 1630,
+      "AUROC": 0.775863412247356,
+      "AUPRC": 0.775068885727244,
+      "MCC": 0.37204368015215056,
+      "Brier": 0.21102843603030208,
+      "ECE15": 0.10963937131905113,
+      "positive_prediction_rate": 0.3595092024539877,
+      "mean_probability": 0.3976665437221527
+    },
+    "component_protein/window_mean": {
+      "rows": 3260,
+      "positives": 1630,
+      "AUROC": 0.7867849749708307,
+      "AUPRC": 0.7894713526614235,
+      "MCC": 0.41920838687220124,
+      "Brier": 0.20227972371648106,
+      "ECE15": 0.09776822749091074,
+      "positive_prediction_rate": 0.4322085889570552,
+      "mean_probability": 0.440829873085022
+    },
+    "exact_protein/full": {
+      "rows": 3826,
+      "positives": 1913,
+      "AUROC": 0.8419913656498894,
+      "AUPRC": 0.8358191902550672,
+      "MCC": 0.5378777075395582,
+      "Brier": 0.17947988295095219,
+      "ECE15": 0.10731114463474636,
+      "positive_prediction_rate": 0.46210141139571353,
+      "mean_probability": 0.4616977572441101
+    },
+    "exact_protein/no_sites": {
+      "rows": 3826,
+      "positives": 1913,
+      "AUROC": 0.8474619552193168,
+      "AUPRC": 0.8454139059973349,
+      "MCC": 0.5237904894901453,
+      "Brier": 0.17688758754927847,
+      "ECE15": 0.11226166139020387,
+      "positive_prediction_rate": 0.4553058024046001,
+      "mean_probability": 0.45783960819244385
+    },
+    "exact_protein/pool_baseline": {
+      "rows": 3826,
+      "positives": 1913,
+      "AUROC": 0.8441125170750982,
+      "AUPRC": 0.8375082410191963,
+      "MCC": 0.5323246815219895,
+      "Brier": 0.1759905931452171,
+      "ECE15": 0.10751510105766185,
+      "positive_prediction_rate": 0.47438578149503396,
+      "mean_probability": 0.47322556376457214
+    },
+    "exact_protein/prefix_only": {
+      "rows": 3826,
+      "positives": 1913,
+      "AUROC": 0.8433627020012466,
+      "AUPRC": 0.842252455489063,
+      "MCC": 0.5162430543614219,
+      "Brier": 0.17730066696808605,
+      "ECE15": 0.1107134506986581,
+      "positive_prediction_rate": 0.46393099843178254,
+      "mean_probability": 0.46474117040634155
+    }
+  },
+  "csv": {
+    "分类结果.csv": {
+      "sha256": "6705e8059a00a607babc9d05dac7a6d24779a86010b6128abbb1041ea2ae9cae",
+      "rows": 120
+    },
+    "位点与覆盖率.csv": {
+      "sha256": "ec863cac3db0ca0a92816a24806598095686849f10da0d84d2d14b6732f5bd24",
+      "rows": 420
+    },
+    "配对比较.csv": {
+      "sha256": "2e3bb956e0c7676945fa85e503cd22a2ad5fa8da250824c349436be71f67b12e",
+      "rows": 22
+    }
+  },
+  "execution_id": "a2c915ce8aebc6f20f3000c92f7ffa6c042df5a67f464681934a073c33690393",
+  "limitations": "Within-protocol held out, with documented project-level cross-protocol development exposure; no tuning after opening results."
+}

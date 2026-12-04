@@ -1,0 +1,159 @@
+==================================================================
+[PepAnchor Master Run] Started at: 2026-11-27T14:38:48Z
+                       SUITE=sota_pending | EPOCHS=30 | SHARD=0/2 | RUN_MODE=train
+==================================================================
+[STEP 1/3] Reusing verified untruncated ./data/processed/*.pt datasets.
+[STEP 2/3] Launching run.py --mode train --suite sota_pending --data-dir ./data --epochs 30 --device auto --shard-index 0 --num-shards 2 --esm-cache /home/zeng/PPI_v3/data/cache_v3,/home/zeng/PPI_v3/data/最终确认外部特征
+=== PepAnchor Experiment Orchestrator | mode=full | suite=sota_pending | tasks=28 | data_dir=./data ===
+[RESUME-SKIP] camp__full_model__component_protein__f0__s42 already completed (mode=full, epochs=30, best_epoch=6)
+[RESUME-SKIP] camp__full_model__component_protein__f2__s42 already completed (mode=full, epochs=30, best_epoch=17)
+[RESUME-SKIP] camp__full_model__component_protein__f4__s42 already completed (mode=full, epochs=30, best_epoch=8)
+[RESUME-SKIP] camp__full_model__exact_protein__f0__s43 already completed (mode=full, epochs=30, best_epoch=25)
+[START] pepbcl__full_model__component_protein__f0__s42 | mode=full | epochs=30 | batches/epoch=1120 | esm_cache=True | params=470,849/470,849 | pos_w=(p:20.00, q:1.00) | device=cuda
+  [pepbcl__full_model__component_protein__f0__s42] ep=1/30 | Prot_Full_AP=0.1394 (best=0.1394@1) | lr=9.93e-05 | 145.74s
+  [pepbcl__full_model__component_protein__f0__s42] ep=10/30 | Prot_Full_AP=0.1919 (best=0.1953@4) | lr=2.53e-04 | 122.49s
+  [pepbcl__full_model__component_protein__f0__s42] ep=20/30 | Prot_Full_AP=0.1710 (best=0.1953@4) | lr=9.10e-05 | 120.76s
+  [pepbcl__full_model__component_protein__f0__s42] ep=30/30 | Prot_Full_AP=0.1621 (best=0.1953@4) | lr=1.87e-09 | 119.94s
+[DONE] pepbcl__full_model__component_protein__f0__s42 | best_ep=4 | Test AUROC=None | Test AUPRC=None | ProtFullAP=0.3486976869464758 | Cov_res=1.0 | 3740.98s
+[START] pepbcl__full_model__component_protein__f2__s42 | mode=full | epochs=30 | batches/epoch=965 | esm_cache=True | params=470,849/470,849 | pos_w=(p:20.00, q:1.00) | device=cuda
+  [pepbcl__full_model__component_protein__f2__s42] ep=1/30 | Prot_Full_AP=0.2223 (best=0.2223@1) | lr=9.92e-05 | 152.18s
+  [pepbcl__full_model__component_protein__f2__s42] ep=10/30 | Prot_Full_AP=0.2843 (best=0.3085@8) | lr=2.53e-04 | 140.06s
+  [pepbcl__full_model__component_protein__f2__s42] ep=20/30 | Prot_Full_AP=0.2950 (best=0.3109@18) | lr=9.11e-05 | 145.79s
+  [pepbcl__full_model__component_protein__f2__s42] ep=30/30 | Prot_Full_AP=0.2880 (best=0.3109@18) | lr=1.11e-09 | 135.84s
+[DONE] pepbcl__full_model__component_protein__f2__s42 | best_ep=18 | Test AUROC=None | Test AUPRC=None | ProtFullAP=0.3572815854111638 | Cov_res=1.0 | 4389.41s
+[START] pepbcl__full_model__component_protein__f4__s42 | mode=full | epochs=30 | batches/epoch=1020 | esm_cache=True | params=470,849/470,849 | pos_w=(p:20.00, q:1.00) | device=cuda
+  [pepbcl__full_model__component_protein__f4__s42] ep=1/30 | Prot_Full_AP=0.2019 (best=0.2019@1) | lr=1.00e-04 | 144.91s
+  [pepbcl__full_model__component_protein__f4__s42] ep=10/30 | Prot_Full_AP=0.3093 (best=0.3196@6) | lr=2.53e-04 | 121.91s
+  [pepbcl__full_model__component_protein__f4__s42] ep=20/30 | Prot_Full_AP=0.2758 (best=0.3196@6) | lr=9.12e-05 | 125.9s
+  [pepbcl__full_model__component_protein__f4__s42] ep=30/30 | Prot_Full_AP=0.2651 (best=0.3196@6) | lr=1.55e-09 | 137.88s
+[DONE] pepbcl__full_model__component_protein__f4__s42 | best_ep=6 | Test AUROC=None | Test AUPRC=None | ProtFullAP=0.3324137485631471 | Cov_res=1.0 | 3918.35s
+[START] pepbcl__full_model__exact_protein__f0__s43 | mode=full | epochs=30 | batches/epoch=1039 | esm_cache=True | params=470,849/470,849 | pos_w=(p:20.00, q:1.00) | device=cuda
+  [pepbcl__full_model__exact_protein__f0__s43] ep=1/30 | Prot_Full_AP=0.2278 (best=0.2278@1) | lr=9.92e-05 | 174.68s
+  [pepbcl__full_model__exact_protein__f0__s43] ep=10/30 | Prot_Full_AP=0.3998 (best=0.4023@8) | lr=2.53e-04 | 132.39s
+  [pepbcl__full_model__exact_protein__f0__s43] ep=20/30 | Prot_Full_AP=0.4116 (best=0.4181@17) | lr=9.11e-05 | 121.37s
+  [pepbcl__full_model__exact_protein__f0__s43] ep=30/30 | Prot_Full_AP=0.4139 (best=0.4196@21) | lr=9.61e-10 | 119.11s
+[DONE] pepbcl__full_model__exact_protein__f0__s43 | best_ep=21 | Test AUROC=None | Test AUPRC=None | ProtFullAP=0.46235788959448954 | Cov_res=1.0 | 3928.91s
+[START] pepca__full_model__component_protein__f0__s42 | mode=full | epochs=30 | batches/epoch=1120 | esm_cache=True | params=1,025,281/1,025,281 | pos_w=(p:20.00, q:1.00) | device=cuda
+  [pepca__full_model__component_protein__f0__s42] ep=1/30 | Prot_Full_AP=0.1330 (best=0.1330@1) | lr=9.93e-05 | 140.84s
+  [pepca__full_model__component_protein__f0__s42] ep=10/30 | Prot_Full_AP=0.2070 (best=0.2092@9) | lr=2.53e-04 | 317.58s
+  [pepca__full_model__component_protein__f0__s42] ep=20/30 | Prot_Full_AP=0.1904 (best=0.2092@9) | lr=9.10e-05 | 317.74s
+  [pepca__full_model__component_protein__f0__s42] ep=30/30 | Prot_Full_AP=0.1847 (best=0.2092@9) | lr=8.29e-10 | 314.79s
+[DONE] pepca__full_model__component_protein__f0__s42 | best_ep=9 | Test AUROC=None | Test AUPRC=None | ProtFullAP=0.37244920935413756 | Cov_res=1.0 | 9507.1s
+[START] pepca__full_model__component_protein__f2__s42 | mode=full | epochs=30 | batches/epoch=965 | esm_cache=True | params=1,025,281/1,025,281 | pos_w=(p:20.00, q:1.00) | device=cuda
+  [pepca__full_model__component_protein__f2__s42] ep=1/30 | Prot_Full_AP=0.2239 (best=0.2239@1) | lr=9.83e-05 | 346.75s
+  [pepca__full_model__component_protein__f2__s42] ep=10/30 | Prot_Full_AP=0.3161 (best=0.3389@9) | lr=2.53e-04 | 356.27s
+  [pepca__full_model__component_protein__f2__s42] ep=20/30 | Prot_Full_AP=0.3245 (best=0.3389@9) | lr=9.11e-05 | 338.84s
+  [pepca__full_model__component_protein__f2__s42] ep=30/30 | Prot_Full_AP=0.3138 (best=0.3389@9) | lr=1.11e-09 | 356.53s
+[DONE] pepca__full_model__component_protein__f2__s42 | best_ep=9 | Test AUROC=None | Test AUPRC=None | ProtFullAP=0.39094538370309995 | Cov_res=1.0 | 10781.37s
+[START] pepca__full_model__component_protein__f4__s42 | mode=full | epochs=30 | batches/epoch=1020 | esm_cache=True | params=1,025,281/1,025,281 | pos_w=(p:20.00, q:1.00) | device=cuda
+  [pepca__full_model__component_protein__f4__s42] ep=1/30 | Prot_Full_AP=0.2016 (best=0.2016@1) | lr=9.92e-05 | 345.49s
+  [pepca__full_model__component_protein__f4__s42] ep=10/30 | Prot_Full_AP=0.3332 (best=0.3395@9) | lr=2.53e-04 | 335.4s
+  [pepca__full_model__component_protein__f4__s42] ep=20/30 | Prot_Full_AP=0.2985 (best=0.3395@9) | lr=9.10e-05 | 338.18s
+  [pepca__full_model__component_protein__f4__s42] ep=30/30 | Prot_Full_AP=0.2937 (best=0.3395@9) | lr=5.58e-10 | 349.32s
+[DONE] pepca__full_model__component_protein__f4__s42 | best_ep=9 | Test AUROC=None | Test AUPRC=None | ProtFullAP=0.37394438963598087 | Cov_res=1.0 | 10273.09s
+[START] pepca__full_model__exact_protein__f0__s43 | mode=full | epochs=30 | batches/epoch=1039 | esm_cache=True | params=1,025,281/1,025,281 | pos_w=(p:20.00, q:1.00) | device=cuda
+  [pepca__full_model__exact_protein__f0__s43] ep=1/30 | Prot_Full_AP=0.2322 (best=0.2322@1) | lr=9.92e-05 | 323.09s
+  [pepca__full_model__exact_protein__f0__s43] ep=10/30 | Prot_Full_AP=0.4349 (best=0.4349@10) | lr=2.53e-04 | 330.43s
+  [pepca__full_model__exact_protein__f0__s43] ep=20/30 | Prot_Full_AP=0.4437 (best=0.4544@12) | lr=9.10e-05 | 316.75s
+  [pepca__full_model__exact_protein__f0__s43] ep=30/30 | Prot_Full_AP=0.4456 (best=0.4544@12) | lr=5.41e-10 | 344.56s
+[DONE] pepca__full_model__exact_protein__f0__s43 | best_ep=12 | Test AUROC=None | Test AUPRC=None | ProtFullAP=0.47573439276793195 | Cov_res=1.0 | 9811.81s
+[START] tpeppro__full_model__component_protein__f0__s42 | mode=full | epochs=30 | batches/epoch=3098 | esm_cache=True | params=1,054,465/1,054,465 | pos_w=(p:20.00, q:1.00) | device=cuda
+  [tpeppro__full_model__component_protein__f0__s42] ep=1/30 | AUROC=0.5753 (best=0.5753@1) | lr=9.97e-05 | 230.66s
+  [tpeppro__full_model__component_protein__f0__s42] ep=10/30 | AUROC=0.7240 (best=0.7240@10) | lr=2.53e-04 | 250.08s
+  [tpeppro__full_model__component_protein__f0__s42] ep=20/30 | AUROC=0.7163 (best=0.7342@19) | lr=9.08e-05 | 248.47s
+  [tpeppro__full_model__component_protein__f0__s42] ep=30/30 | AUROC=0.7285 (best=0.7342@19) | lr=3.30e-10 | 267.62s
+[DONE] tpeppro__full_model__component_protein__f0__s42 | best_ep=19 | Test AUROC=0.729937709360533 | Test AUPRC=0.7030849278443156 | ProtFullAP=None | Cov_res=None | 7520.24s
+[START] tpeppro__full_model__component_protein__f2__s42 | mode=full | epochs=30 | batches/epoch=2658 | esm_cache=True | params=1,054,465/1,054,465 | pos_w=(p:20.00, q:1.00) | device=cuda
+  [tpeppro__full_model__component_protein__f2__s42] ep=1/30 | AUROC=0.5401 (best=0.5401@1) | lr=9.97e-05 | 221.81s
+  [tpeppro__full_model__component_protein__f2__s42] ep=10/30 | AUROC=0.6576 (best=0.6576@10) | lr=2.53e-04 | 220.72s
+  [tpeppro__full_model__component_protein__f2__s42] ep=20/30 | AUROC=0.6548 (best=0.6672@16) | lr=9.09e-05 | 227.66s
+  [tpeppro__full_model__component_protein__f2__s42] ep=30/30 | AUROC=0.6594 (best=0.6672@16) | lr=5.86e-10 | 226.36s
+[DONE] tpeppro__full_model__component_protein__f2__s42 | best_ep=16 | Test AUROC=0.6989058677405999 | Test AUPRC=0.669766033264414 | ProtFullAP=None | Cov_res=None | 6941.43s
+[START] tpeppro__full_model__component_protein__f4__s42 | mode=full | epochs=30 | batches/epoch=2847 | esm_cache=True | params=1,054,465/1,054,465 | pos_w=(p:20.00, q:1.00) | device=cuda
+  [tpeppro__full_model__component_protein__f4__s42] ep=1/30 | AUROC=0.5565 (best=0.5565@1) | lr=9.94e-05 | 227.03s
+  [tpeppro__full_model__component_protein__f4__s42] ep=10/30 | AUROC=0.6398 (best=0.6973@9) | lr=2.53e-04 | 228.14s
+  [tpeppro__full_model__component_protein__f4__s42] ep=20/30 | AUROC=0.6782 (best=0.6973@9) | lr=9.09e-05 | 224.99s
+  [tpeppro__full_model__component_protein__f4__s42] ep=30/30 | AUROC=0.6709 (best=0.6973@9) | lr=3.93e-10 | 242.13s
+[DONE] tpeppro__full_model__component_protein__f4__s42 | best_ep=9 | Test AUROC=0.7115230155444314 | Test AUPRC=0.683367720799451 | ProtFullAP=None | Cov_res=None | 7126.44s
+[START] tpeppro__full_model__exact_protein__f0__s43 | mode=full | epochs=30 | batches/epoch=2849 | esm_cache=True | params=1,054,465/1,054,465 | pos_w=(p:20.00, q:1.00) | device=cuda
+  [tpeppro__full_model__exact_protein__f0__s43] ep=1/30 | AUROC=0.5773 (best=0.5773@1) | lr=1.00e-04 | 225.51s
+  [tpeppro__full_model__exact_protein__f0__s43] ep=10/30 | AUROC=0.7754 (best=0.7754@10) | lr=2.53e-04 | 238.54s
+  [tpeppro__full_model__exact_protein__f0__s43] ep=20/30 | AUROC=0.7870 (best=0.7918@17) | lr=9.08e-05 | 254.53s
+  [tpeppro__full_model__exact_protein__f0__s43] ep=30/30 | AUROC=0.7856 (best=0.7918@17) | lr=3.90e-10 | 242.38s
+[DONE] tpeppro__full_model__exact_protein__f0__s43 | best_ep=17 | Test AUROC=0.8066448535332986 | Test AUPRC=0.7826224461744601 | ProtFullAP=None | Cov_res=None | 7319.41s
+[START] pepban__full_model__component_protein__f0__s42 | mode=full | epochs=30 | batches/epoch=3098 | esm_cache=True | params=922,625/922,625 | pos_w=(p:20.00, q:1.00) | device=cuda
+  [pepban__full_model__component_protein__f0__s42] ep=1/30 | AUROC=0.5928 (best=0.5928@1) | lr=1.00e-04 | 332.48s
+  [pepban__full_model__component_protein__f0__s42] ep=10/30 | AUROC=0.7191 (best=0.7336@8) | lr=2.53e-04 | 814.8s
+  [pepban__full_model__component_protein__f0__s42] ep=20/30 | AUROC=0.7286 (best=0.7336@8) | lr=9.08e-05 | 802.8s
+  [pepban__full_model__component_protein__f0__s42] ep=30/30 | AUROC=0.7321 (best=0.7336@8) | lr=3.30e-10 | 810.8s
+[DONE] pepban__full_model__component_protein__f0__s42 | best_ep=8 | Test AUROC=0.7365328013850729 | Test AUPRC=0.71633323205373 | ProtFullAP=None | Cov_res=None | 22786.2s
+[START] pepban__full_model__component_protein__f2__s42 | mode=full | epochs=30 | batches/epoch=2658 | esm_cache=True | params=922,625/922,625 | pos_w=(p:20.00, q:1.00) | device=cuda
+  [pepban__full_model__component_protein__f2__s42] ep=1/30 | AUROC=0.5241 (best=0.5241@1) | lr=1.00e-04 | 773.21s
+  [pepban__full_model__component_protein__f2__s42] ep=10/30 | AUROC=0.6623 (best=0.6948@7) | lr=2.53e-04 | 772.07s
+  [pepban__full_model__component_protein__f2__s42] ep=20/30 | AUROC=0.6780 (best=0.6948@7) | lr=9.08e-05 | 766.19s
+  [pepban__full_model__component_protein__f2__s42] ep=30/30 | AUROC=0.6862 (best=0.6948@7) | lr=2.29e-10 | 774.83s
+[DONE] pepban__full_model__component_protein__f2__s42 | best_ep=7 | Test AUROC=0.7353861643268471 | Test AUPRC=0.7202071937908657 | ProtFullAP=None | Cov_res=None | 23557.9s
+[START] pepban__full_model__component_protein__f4__s42 | mode=full | epochs=30 | batches/epoch=2847 | esm_cache=True | params=922,625/922,625 | pos_w=(p:20.00, q:1.00) | device=cuda
+  [pepban__full_model__component_protein__f4__s42] ep=1/30 | AUROC=0.5520 (best=0.5520@1) | lr=1.00e-04 | 805.21s
+  [pepban__full_model__component_protein__f4__s42] ep=10/30 | AUROC=0.6805 (best=0.6876@9) | lr=2.53e-04 | 798.61s
+  [pepban__full_model__component_protein__f4__s42] ep=20/30 | AUROC=0.6701 (best=0.6876@9) | lr=9.08e-05 | 791.21s
+  [pepban__full_model__component_protein__f4__s42] ep=30/30 | AUROC=0.6776 (best=0.6876@9) | lr=2.00e-10 | 793.75s
+[DONE] pepban__full_model__component_protein__f4__s42 | best_ep=9 | Test AUROC=0.7098558470397832 | Test AUPRC=0.6998133687733543 | ProtFullAP=None | Cov_res=None | 23966.12s
+[START] pepban__full_model__exact_protein__f0__s43 | mode=full | epochs=30 | batches/epoch=2849 | esm_cache=True | params=922,625/922,625 | pos_w=(p:20.00, q:1.00) | device=cuda
+  [pepban__full_model__exact_protein__f0__s43] ep=1/30 | AUROC=0.6106 (best=0.6106@1) | lr=1.00e-04 | 774.02s
+  [pepban__full_model__exact_protein__f0__s43] ep=10/30 | AUROC=0.8058 (best=0.8174@9) | lr=2.53e-04 | 776.8s
+  [pepban__full_model__exact_protein__f0__s43] ep=20/30 | AUROC=0.8095 (best=0.8206@16) | lr=9.08e-05 | 762.61s
+  [pepban__full_model__exact_protein__f0__s43] ep=30/30 | AUROC=0.8185 (best=0.8206@26) | lr=1.27e-10 | 772.15s
+[DONE] pepban__full_model__exact_protein__f0__s43 | best_ep=26 | Test AUROC=0.8135489452446449 | Test AUPRC=0.7984364751797063 | ProtFullAP=None | Cov_res=None | 23471.71s
+[START] iidl_peppi__full_model__component_protein__f0__s42 | mode=full | epochs=30 | batches/epoch=3098 | esm_cache=True | params=1,501,443/1,501,443 | pos_w=(p:20.00, q:1.00) | device=cuda
+  [iidl_peppi__full_model__component_protein__f0__s42] ep=1/30 | AUROC=0.5935 (best=0.5935@1) | lr=1.00e-04 | 783.34s
+  [iidl_peppi__full_model__component_protein__f0__s42] ep=10/30 | AUROC=0.7415 (best=0.7415@10) | lr=2.53e-04 | 546.37s
+  [iidl_peppi__full_model__component_protein__f0__s42] ep=20/30 | AUROC=0.7380 (best=0.7418@15) | lr=9.08e-05 | 528.78s
+  [iidl_peppi__full_model__component_protein__f0__s42] ep=30/30 | AUROC=0.7382 (best=0.7418@15) | lr=3.30e-10 | 550.37s
+[DONE] iidl_peppi__full_model__component_protein__f0__s42 | best_ep=15 | Test AUROC=0.7122821709511085 | Test AUPRC=0.7043059286882491 | ProtFullAP=None | Cov_res=0.848971071401158 | 17515.12s
+[START] iidl_peppi__full_model__component_protein__f2__s42 | mode=full | epochs=30 | batches/epoch=2658 | esm_cache=True | params=1,501,443/1,501,443 | pos_w=(p:20.00, q:1.00) | device=cuda
+  [iidl_peppi__full_model__component_protein__f2__s42] ep=1/30 | AUROC=0.5532 (best=0.5532@1) | lr=1.00e-04 | 530.24s
+  [iidl_peppi__full_model__component_protein__f2__s42] ep=10/30 | AUROC=0.6346 (best=0.6573@7) | lr=2.53e-04 | 519.46s
+  [iidl_peppi__full_model__component_protein__f2__s42] ep=20/30 | AUROC=0.6213 (best=0.6573@7) | lr=9.08e-05 | 526.35s
+  [iidl_peppi__full_model__component_protein__f2__s42] ep=30/30 | AUROC=0.6196 (best=0.6573@7) | lr=2.29e-10 | 628.06s
+[DONE] iidl_peppi__full_model__component_protein__f2__s42 | best_ep=7 | Test AUROC=0.730281907486168 | Test AUPRC=0.7256775561775427 | ProtFullAP=None | Cov_res=0.848971071401158 | 16635.9s
+[START] iidl_peppi__full_model__component_protein__f4__s42 | mode=full | epochs=30 | batches/epoch=2847 | esm_cache=True | params=1,501,443/1,501,443 | pos_w=(p:20.00, q:1.00) | device=cuda
+  [iidl_peppi__full_model__component_protein__f4__s42] ep=1/30 | AUROC=0.5504 (best=0.5504@1) | lr=1.00e-04 | 613.5s
+  [iidl_peppi__full_model__component_protein__f4__s42] ep=10/30 | AUROC=0.6611 (best=0.6826@7) | lr=2.53e-04 | 629.0s
+  [iidl_peppi__full_model__component_protein__f4__s42] ep=20/30 | AUROC=0.6671 (best=0.6850@11) | lr=9.09e-05 | 597.45s
+  [iidl_peppi__full_model__component_protein__f4__s42] ep=30/30 | AUROC=0.6610 (best=0.6850@11) | lr=2.88e-10 | 613.5s
+[DONE] iidl_peppi__full_model__component_protein__f4__s42 | best_ep=11 | Test AUROC=0.6859070721517557 | Test AUPRC=0.6941304240453225 | ProtFullAP=None | Cov_res=0.848971071401158 | 18753.91s
+[START] iidl_peppi__full_model__exact_protein__f0__s43 | mode=full | epochs=30 | batches/epoch=2849 | esm_cache=True | params=1,501,443/1,501,443 | pos_w=(p:20.00, q:1.00) | device=cuda
+  [iidl_peppi__full_model__exact_protein__f0__s43] ep=1/30 | AUROC=0.6315 (best=0.6315@1) | lr=1.00e-04 | 571.29s
+  [iidl_peppi__full_model__exact_protein__f0__s43] ep=10/30 | AUROC=0.7889 (best=0.7945@7) | lr=2.53e-04 | 646.05s
+  [iidl_peppi__full_model__exact_protein__f0__s43] ep=20/30 | AUROC=0.8036 (best=0.8048@13) | lr=9.08e-05 | 602.34s
+  [iidl_peppi__full_model__exact_protein__f0__s43] ep=30/30 | AUROC=0.8024 (best=0.8048@13) | lr=1.99e-10 | 331.61s
+[DONE] iidl_peppi__full_model__exact_protein__f0__s43 | best_ep=13 | Test AUROC=0.8044202746279686 | Test AUPRC=0.7947740453698885 | ProtFullAP=None | Cov_res=0.8232953698379231 | 18465.88s
+[START] sppider_seq__full_model__component_protein__f0__s42 | mode=full | epochs=30 | batches/epoch=1147 | esm_cache=True | params=711,810/711,810 | pos_w=(p:20.00, q:1.00) | device=cuda
+  [sppider_seq__full_model__component_protein__f0__s42] ep=1/30 | Prot_Full_AP=0.1374 (best=0.1374@1) | lr=9.93e-05 | 198.26s
+  [sppider_seq__full_model__component_protein__f0__s42] ep=10/30 | Prot_Full_AP=0.1998 (best=0.2061@7) | lr=2.53e-04 | 166.57s
+  [sppider_seq__full_model__component_protein__f0__s42] ep=20/30 | Prot_Full_AP=0.1886 (best=0.2061@7) | lr=9.09e-05 | 167.42s
+  [sppider_seq__full_model__component_protein__f0__s42] ep=30/30 | Prot_Full_AP=0.1833 (best=0.2061@7) | lr=7.83e-10 | 174.67s
+[DONE] sppider_seq__full_model__component_protein__f0__s42 | best_ep=7 | Test AUROC=None | Test AUPRC=None | ProtFullAP=0.3587011471065297 | Cov_res=1.0 | 5409.94s
+[START] sppider_seq__full_model__component_protein__f2__s42 | mode=full | epochs=30 | batches/epoch=996 | esm_cache=True | params=711,810/711,810 | pos_w=(p:20.00, q:1.00) | device=cuda
+  [sppider_seq__full_model__component_protein__f2__s42] ep=1/30 | Prot_Full_AP=0.2263 (best=0.2263@1) | lr=9.92e-05 | 201.32s
+  [sppider_seq__full_model__component_protein__f2__s42] ep=10/30 | Prot_Full_AP=0.3068 (best=0.3118@6) | lr=2.53e-04 | 220.67s
+  [sppider_seq__full_model__component_protein__f2__s42] ep=20/30 | Prot_Full_AP=0.2986 (best=0.3118@6) | lr=9.11e-05 | 189.42s
+  [sppider_seq__full_model__component_protein__f2__s42] ep=30/30 | Prot_Full_AP=0.2938 (best=0.3118@6) | lr=1.04e-09 | 202.74s
+[DONE] sppider_seq__full_model__component_protein__f2__s42 | best_ep=6 | Test AUROC=None | Test AUPRC=None | ProtFullAP=0.35714044849401755 | Cov_res=1.0 | 6329.61s
+[START] sppider_seq__full_model__component_protein__f4__s42 | mode=full | epochs=30 | batches/epoch=1052 | esm_cache=True | params=711,810/711,810 | pos_w=(p:20.00, q:1.00) | device=cuda
+  [sppider_seq__full_model__component_protein__f4__s42] ep=1/30 | Prot_Full_AP=0.2202 (best=0.2202@1) | lr=9.92e-05 | 171.88s
+  [sppider_seq__full_model__component_protein__f4__s42] ep=10/30 | Prot_Full_AP=0.2892 (best=0.3080@7) | lr=2.53e-04 | 194.25s
+  [sppider_seq__full_model__component_protein__f4__s42] ep=20/30 | Prot_Full_AP=0.2814 (best=0.3080@7) | lr=9.10e-05 | 205.72s
+  [sppider_seq__full_model__component_protein__f4__s42] ep=30/30 | Prot_Full_AP=0.2711 (best=0.3080@7) | lr=5.24e-10 | 186.27s
+[DONE] sppider_seq__full_model__component_protein__f4__s42 | best_ep=7 | Test AUROC=None | Test AUPRC=None | ProtFullAP=0.3359027028512636 | Cov_res=1.0 | 5929.02s
+[START] sppider_seq__full_model__exact_protein__f0__s43 | mode=full | epochs=30 | batches/epoch=1067 | esm_cache=True | params=711,810/711,810 | pos_w=(p:20.00, q:1.00) | device=cuda
+  [sppider_seq__full_model__exact_protein__f0__s43] ep=1/30 | Prot_Full_AP=0.2155 (best=0.2155@1) | lr=9.93e-05 | 176.13s
+  [sppider_seq__full_model__exact_protein__f0__s43] ep=10/30 | Prot_Full_AP=0.4089 (best=0.4089@10) | lr=2.53e-04 | 182.37s
+  [sppider_seq__full_model__exact_protein__f0__s43] ep=20/30 | Prot_Full_AP=0.4114 (best=0.4182@18) | lr=9.09e-05 | 171.71s
+  [sppider_seq__full_model__exact_protein__f0__s43] ep=30/30 | Prot_Full_AP=0.4054 (best=0.4182@18) | lr=5.09e-10 | 175.74s
+[DONE] sppider_seq__full_model__exact_protein__f0__s43 | best_ep=18 | Test AUROC=None | Test AUPRC=None | ProtFullAP=0.4752350434703131 | Cov_res=1.0 | 5590.48s
+[STEP 3/3] Shard 0/2 completed cleanly. Once all shards finish, run: bash run_all.sh package
+==================================================================
+[PepAnchor Master Run] Finished cleanly at: 2026-11-30T18:40:01Z
+==================================================================

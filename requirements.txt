@@ -1,0 +1,10 @@
+# Core PyTorch & Scientific Computing
+torch>=2.1.0
+numpy>=1.24.0
+scipy>=1.11.0
+scikit-learn>=1.3.0
+
+# Offline Frozen ESM-2 (650M) Embedding Extraction
+transformers>=4.38.0
+huggingface-hub>=0.20.0
+safetensors>=0.4.0

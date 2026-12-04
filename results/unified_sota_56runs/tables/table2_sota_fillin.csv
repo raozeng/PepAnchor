@@ -1,0 +1,8 @@
+model,display_name,tasks,cap,ProtHom_n_runs,ProtHom_AUROC_ens,ProtHom_AUPRC_ens,ProtHom_SiteAP_ens,ProtHom_Rec05Cov_ens,ProtHom_PepSiteAP_ens,ProtHom_CovRes,ProtHom_CovSite,ExactProt_n_runs,ExactProt_AUROC_ens,ExactProt_AUPRC_ens,ExactProt_Vis679AP_ens,ExactProt_SiteAP_ens,ExactProt_Rec05Cov_ens,Ext772_AUROC_ens,Ext772_AUPRC_ens,ProtHom_AUROC_mean_sd,ExactProt_AUROC_mean_sd
+camp,CAMP,B+L,<=800,5,0.7335,0.7369,N/A,N/A,0.8480,N/A,N/A,3,0.8251,0.8151,N/A,N/A,N/A,0.6829,0.6739,0.7141 +/- 0.0152,0.8062 +/- 0.0074
+pepbcl,PepBCL,P,Full,5,N/A,N/A,0.3851,0.6442,N/A,1.0000,1.0000,3,N/A,N/A,0.5056,0.4908,0.6699,N/A,N/A,N/A,N/A
+pepca,PepCA,P,Full,5,N/A,N/A,0.4172,0.6478,N/A,1.0000,1.0000,3,N/A,N/A,0.5379,0.5224,0.7024,N/A,N/A,N/A,N/A
+tpeppro,TPepPro,B,"<=1,200",5,0.7461,0.7386,N/A,N/A,N/A,N/A,N/A,3,0.8193,0.8114,N/A,N/A,N/A,0.6369,0.6292,0.7128 +/- 0.0112,0.7987 +/- 0.0074
+pepban,PepBAN,B,Full,5,0.7528,0.7422,N/A,N/A,N/A,N/A,N/A,3,0.8325,0.8230,N/A,N/A,N/A,0.6729,0.6625,0.7276 +/- 0.0109,0.8166 +/- 0.0036
+iidl_peppi,IIDL-PepPI,B+P+L,<=800 (Fixed),5,0.7412,0.7499,0.3351,0.7376,0.8348,0.8490,0.9545,3,0.8304,0.8284,0.4315,0.4316,0.7294,0.6907,0.6870,0.7053 +/- 0.0173,0.8116 +/- 0.0062
+sppider_seq,SPPIDER-seq,P+L,Chunked 1022/512,5,N/A,N/A,0.3904,0.6904,0.8526,1.0000,1.0000,3,N/A,N/A,0.5305,0.5147,0.7244,N/A,N/A,N/A,N/A

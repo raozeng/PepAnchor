@@ -1,0 +1,66 @@
+{
+  "version": 1,
+  "method": "connected_components_of_detected_amino_acid_search_matches",
+  "search_plan_id": "da65cd681e9551307724db2ea21d82dc6d60ba06b53e68ef5766ef4e93cf1076",
+  "script_sha256": "439148622de94e8999bd299a9c9253a5dff814ba310c8bb43213cc3907f7a43d",
+  "search_script_sha256": "fe8fb66ae31b6c664ef93d3d190c927972d43d664d92da07361834a4ff921493",
+  "sides": {
+    "prot_seq": {
+      "sequences": 4284,
+      "detected_undirected_edges": 160773,
+      "components": 2040,
+      "singleton_components": 1531,
+      "largest_component_sizes": [
+        791,
+        84,
+        52,
+        38,
+        35,
+        27,
+        26,
+        24,
+        24,
+        21
+      ],
+      "median_component_size": 1.0,
+      "cluster_tsv_sha256": "684dac5dc246442dcd6393707c1343be0d6d659f76ffa6f753370485b6c9e563",
+      "alignment_sha256": "d803213b53729862ae0bd85c384163fba6768349eb54ec1c485f611ac71bc9c2"
+    },
+    "pep_seq": {
+      "sequences": 6645,
+      "detected_undirected_edges": 3977,
+      "components": 5347,
+      "singleton_components": 4863,
+      "largest_component_sizes": [
+        59,
+        35,
+        33,
+        32,
+        26,
+        25,
+        23,
+        19,
+        17,
+        16
+      ],
+      "median_component_size": 1,
+      "cluster_tsv_sha256": "42d4111ae98feefbad452c368b5291294c17613cb2e0ecef059a19ee9a9cc49c",
+      "alignment_sha256": "c6e5b2319701a66c73ea888bccd08d500cd798d86fb4433f73e94f4e6cce05d9"
+    }
+  },
+  "edge_thresholds": {
+    "identity": 0.3,
+    "query_coverage": 0.8,
+    "target_coverage": 0.8,
+    "evalue_max": 0.001
+  },
+  "labels_or_model_scores_used_for_components": false,
+  "replaces_untrained_protocols": "data/protocol_v3_cluster30_80_20261021",
+  "limits": [
+    "MMseqs heuristic matches, not exhaustive homology or domain exclusion.",
+    "Short-peptide E-values and k-mer detection can be insensitive; many peptides remain singleton.",
+    "Connected components deliberately overgroup transitive matches; members need not be pairwise similar.",
+    "No clustered-model result from the superseded protocol is used; that batch never trained."
+  ],
+  "components_id": "b567ca217d235cb1b407093a16ae0b783327cf4e6ff750e9ff4e17a0f9bfc85d"
+}

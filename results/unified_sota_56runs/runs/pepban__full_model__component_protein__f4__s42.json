@@ -1,0 +1,326 @@
+{
+  "exp_id": "pepban__full_model__component_protein__f4__s42",
+  "status": "completed",
+  "mode": "full",
+  "model": "pepban",
+  "ablation": "full_model",
+  "split": "component_protein",
+  "fold": 4,
+  "seed": 42,
+  "use_esm_cache": true,
+  "input_dim": 1280,
+  "trainable_params": 922625,
+  "total_params": 922625,
+  "protein_pos_weight": 20.0,
+  "peptide_pos_weight": 1.0,
+  "temperature": 4.543078012665909,
+  "best_epoch": 9,
+  "epochs_completed": 30,
+  "best_val_score": 0.6875867393776238,
+  "selection_metric": "AUROC",
+  "val_metrics": {
+    "AUROC": 0.6875867393776238,
+    "AUPRC": 0.6777234870504814,
+    "AP": 0.6777234870504814,
+    "ACC": 0.6143457382953181,
+    "BalancedAccuracy": 0.6143457382953181,
+    "F1": 0.5737976782752903,
+    "MCC": 0.23294727997107187,
+    "BCE": 0.9357075127997,
+    "Brier": 0.27960442975771355,
+    "ECE15": 0.22102745561249187,
+    "N": 3332,
+    "Positives": 1666,
+    "length_stratified": {
+      "le_510": {
+        "N": 2346,
+        "AUROC": 0.6900566817037798,
+        "AUPRC": 0.6825706750394702,
+        "F1": 0.5651340996168582
+      },
+      "gt_510": {
+        "N": 986,
+        "AUROC": 0.6816320988771811,
+        "AUPRC": 0.6655385605809331,
+        "F1": 0.593311758360302
+      },
+      "le_679": {
+        "N": 2688,
+        "AUROC": 0.6880250961061509,
+        "AUPRC": 0.6788766748940166,
+        "F1": 0.5599329421626152
+      },
+      "gt_679": {
+        "N": 644,
+        "AUROC": 0.6876856602754523,
+        "AUPRC": 0.6730553317321404,
+        "F1": 0.6263910969793323
+      }
+    },
+    "Prot_Full_AP": null,
+    "Prot_PredictedScope_AP": null,
+    "Prot_Macro_AP": null,
+    "Prot_Visible679_AP": null,
+    "Prot_Visible510_AP": null,
+    "Cov_res": null,
+    "Cov_site": null,
+    "Rec_0.5_cov": null,
+    "Pep_Site_AP": null
+  },
+  "test_metrics": {
+    "AUROC": 0.7098558470397832,
+    "AUPRC": 0.6998133687733543,
+    "AP": 0.6998133687733543,
+    "ACC": 0.6303680981595092,
+    "BalancedAccuracy": 0.6303680981595092,
+    "F1": 0.5990016638935108,
+    "MCC": 0.26398661283841135,
+    "BCE": 0.9167162863074747,
+    "Brier": 0.2667043764155864,
+    "ECE15": 0.20928812969470684,
+    "N": 3260,
+    "Positives": 1630,
+    "Brier_calibrated": 0.21720775316916965,
+    "ECE15_calibrated": 0.020994973396431336,
+    "Calibration_Temperature": 4.543078012665909,
+    "length_stratified": {
+      "le_510": {
+        "N": 1896,
+        "AUROC": 0.7323712813117556,
+        "AUPRC": 0.7266640747643164,
+        "F1": 0.6071638285378743
+      },
+      "gt_510": {
+        "N": 1364,
+        "AUROC": 0.6772978818551612,
+        "AUPRC": 0.6616432377219252,
+        "F1": 0.5883256528417818
+      },
+      "le_679": {
+        "N": 2616,
+        "AUROC": 0.71438875328489,
+        "AUPRC": 0.7025169185752813,
+        "F1": 0.5931268561731013
+      },
+      "gt_679": {
+        "N": 644,
+        "AUROC": 0.6964960842560086,
+        "AUPRC": 0.695199638282947,
+        "F1": 0.6203703703703703
+      }
+    },
+    "bootstrap_AUROC": {
+      "ci95": [
+        0.6567342167196382,
+        0.7608436015123198
+      ],
+      "valid_replicates": 1000,
+      "group_count": 384
+    },
+    "bootstrap_AUPRC": {
+      "ci95": [
+        0.6437299465214077,
+        0.7524057565985269
+      ],
+      "valid_replicates": 1000,
+      "group_count": 384
+    },
+    "Prot_Full_AP": null,
+    "Prot_PredictedScope_AP": null,
+    "Prot_Macro_AP": null,
+    "Prot_Visible679_AP": null,
+    "Prot_Visible510_AP": null,
+    "Cov_res": null,
+    "Cov_site": null,
+    "Rec_0.5_cov": null,
+    "Pep_Site_AP": null
+  },
+  "external_metrics": {
+    "AUROC": 0.6410071411313056,
+    "AUPRC": 0.6104636993309576,
+    "AP": 0.6104636993309576,
+    "ACC": 0.6023316062176166,
+    "BalancedAccuracy": 0.6023316062176165,
+    "F1": 0.5933774834437087,
+    "MCC": 0.20486198908700265,
+    "BCE": 1.0281149914681647,
+    "Brier": 0.29452768110406297,
+    "ECE15": 0.23059031522232373,
+    "N": 772,
+    "Positives": 386,
+    "Brier_calibrated": 0.23607568535384527,
+    "ECE15_calibrated": 0.02055908103857063,
+    "Calibration_Temperature": 4.543078012665909,
+    "length_stratified": {
+      "le_510": {
+        "N": 674,
+        "AUROC": 0.638180313289718,
+        "AUPRC": 0.5985643092130712,
+        "F1": 0.5864197530864198
+      },
+      "gt_510": {
+        "N": 98,
+        "AUROC": 0.6713869221157851,
+        "AUPRC": 0.6886093511965232,
+        "F1": 0.6355140186915887
+      },
+      "le_679": {
+        "N": 714,
+        "AUROC": 0.6317664320630212,
+        "AUPRC": 0.5939539536323926,
+        "F1": 0.5870503597122302
+      },
+      "gt_679": {
+        "N": 58,
+        "AUROC": 0.7681331747919143,
+        "AUPRC": 0.7945107688383108,
+        "F1": 0.6666666666666666
+      }
+    },
+    "Prot_Full_AP": null,
+    "Prot_PredictedScope_AP": null,
+    "Prot_Macro_AP": null,
+    "Prot_Visible679_AP": null,
+    "Prot_Visible510_AP": null,
+    "Cov_res": null,
+    "Cov_site": null,
+    "Rec_0.5_cov": null,
+    "Pep_Site_AP": null
+  },
+  "faithfulness": null,
+  "checkpoint": "checkpoints/best_pepban__full_model__component_protein__f4__s42.pth",
+  "config": {
+    "full_protein": true,
+    "attention": true,
+    "site_pool": true,
+    "physicochemical": true,
+    "protein_site_weight": 0.0,
+    "peptide_site_weight": 0.0,
+    "window_readout": "mil",
+    "site_head": "linear_baseline",
+    "site_pos_gamma": 1.0,
+    "matching_residual": "baseline",
+    "auxiliary_weight": 0.0,
+    "auxiliary_mode": "aligned",
+    "auxiliary_labels": "real",
+    "netsurfp3_adapter": false,
+    "mode": "full",
+    "epochs": 30,
+    "batch_size": 4,
+    "accumulation_steps": 8,
+    "learning_rate": 0.0003,
+    "weight_decay": 0.01,
+    "warmup_epochs": 3,
+    "max_grad_norm": 1.0,
+    "patience": 0,
+    "min_delta": 0.0001,
+    "hidden_dim": 128,
+    "heads": 4,
+    "dropout": 0.15,
+    "window_size": 256,
+    "window_stride": 192,
+    "token_embed_dim": 64,
+    "max_protein_len": null,
+    "binary_weight": 1.0,
+    "contrastive_weight": 0.0
+  },
+  "history_tail": [
+    {
+      "epoch": 26,
+      "train_loss": {
+        "BCE": 0.0039542525787254635,
+        "ProteinSiteLoss": 0.0,
+        "PeptideSiteLoss": 0.0,
+        "ContrastiveLoss": 0.0
+      },
+      "val_score": 0.6792948872225961,
+      "selection_metric": "AUROC",
+      "val_AUROC": 0.6792948872225961,
+      "val_AUPRC": 0.6560083097148333,
+      "val_Prot_Full_AP": null,
+      "val_Pep_Site_AP": null,
+      "lr": 1.6065297267266263e-05,
+      "aux_gate_mean": null,
+      "aux_val": null,
+      "epoch_sec": 799.4
+    },
+    {
+      "epoch": 27,
+      "train_loss": {
+        "BCE": 0.002127183768911207,
+        "ProteinSiteLoss": 0.0,
+        "PeptideSiteLoss": 0.0,
+        "ContrastiveLoss": 0.0
+      },
+      "val_score": 0.6777606000383346,
+      "selection_metric": "AUROC",
+      "val_AUROC": 0.6777606000383346,
+      "val_AUPRC": 0.6539219879210943,
+      "val_Prot_Full_AP": null,
+      "val_Pep_Site_AP": null,
+      "lr": 9.130134635117698e-06,
+      "aux_gate_mean": null,
+      "aux_val": null,
+      "epoch_sec": 787.71
+    },
+    {
+      "epoch": 28,
+      "train_loss": {
+        "BCE": 0.0015729765123108045,
+        "ProteinSiteLoss": 0.0,
+        "PeptideSiteLoss": 0.0,
+        "ContrastiveLoss": 0.0
+      },
+      "val_score": 0.6778721092278448,
+      "selection_metric": "AUROC",
+      "val_AUROC": 0.6778721092278448,
+      "val_AUPRC": 0.6544860847038514,
+      "val_Prot_Full_AP": null,
+      "val_Pep_Site_AP": null,
+      "lr": 4.09999527204512e-06,
+      "aux_gate_mean": null,
+      "aux_val": null,
+      "epoch_sec": 793.79
+    },
+    {
+      "epoch": 29,
+      "train_loss": {
+        "BCE": 0.0009573537352763666,
+        "ProteinSiteLoss": 0.0,
+        "PeptideSiteLoss": 0.0,
+        "ContrastiveLoss": 0.0
+      },
+      "val_score": 0.6776973694639922,
+      "selection_metric": "AUROC",
+      "val_AUROC": 0.6776973694639922,
+      "val_AUPRC": 0.6546809178692347,
+      "val_Prot_Full_AP": null,
+      "val_Pep_Site_AP": null,
+      "lr": 1.0429031838110391e-06,
+      "aux_gate_mean": null,
+      "aux_val": null,
+      "epoch_sec": 797.96
+    },
+    {
+      "epoch": 30,
+      "train_loss": {
+        "BCE": 0.0008849675735866721,
+        "ProteinSiteLoss": 0.0,
+        "PeptideSiteLoss": 0.0,
+        "ContrastiveLoss": 0.0
+      },
+      "val_score": 0.6776287345670561,
+      "selection_metric": "AUROC",
+      "val_AUROC": 0.6776287345670561,
+      "val_AUPRC": 0.654668116472317,
+      "val_Prot_Full_AP": null,
+      "val_Pep_Site_AP": null,
+      "lr": 2.0029651663922008e-10,
+      "aux_gate_mean": null,
+      "aux_val": null,
+      "epoch_sec": 793.75
+    }
+  ],
+  "elapsed_sec": 23966.12,
+  "completed_at": "2026-11-29T17:51:38.889576+08:00"
+}

@@ -1,0 +1,1791 @@
+{
+  "framework": "PepAnchor",
+  "mode": "full",
+  "generated_at": "2026-12-01T22:07:54.710571+08:00",
+  "models": [
+    {
+      "model": "camp",
+      "provenance": {
+        "display_name": "CAMP",
+        "citation": "Lei et al. (2021)",
+        "year": 2021,
+        "venue": "Nat. Commun.",
+        "official_repo": "https://github.com/twopin/CAMP",
+        "tasks": "B+L",
+        "length_cap": "<=800",
+        "protocol_note": "Multi-scale 1D-CNN (k=3,5,7) + peptide self-attention + [mean,max] dense readout for binary PepPI and peptide sites on shared ESM-2 splits."
+      },
+      "component_protein": {
+        "num_runs": 5,
+        "ensemble": {
+          "AUROC": 0.7335311829575822,
+          "AUPRC": 0.7368703683574005,
+          "AP": 0.7368703683574005,
+          "ACC": 0.657361963190184,
+          "BalancedAccuracy": 0.657361963190184,
+          "F1": 0.6059964726631394,
+          "MCC": 0.3260002465730144,
+          "BCE": 0.7131628729078187,
+          "Brier": 0.23265879268378026,
+          "ECE15": 0.14171860340023346,
+          "N": 3260,
+          "Positives": 1630,
+          "num_ensemble_members": 5,
+          "Brier_calibrated": 0.20939220198533623,
+          "ECE15_calibrated": 0.03509555129418611,
+          "bootstrap_AUROC": {
+            "ci95": [
+              0.6912883212075986,
+              0.7768468740695459
+            ],
+            "valid_replicates": 1000,
+            "group_count": 630
+          },
+          "bootstrap_AUPRC": {
+            "ci95": [
+              0.6977318448830886,
+              0.7767568889044413
+            ],
+            "valid_replicates": 1000,
+            "group_count": 630
+          },
+          "Prot_Full_AP": null,
+          "Prot_PredictedScope_AP": null,
+          "Prot_Macro_AP": null,
+          "Prot_Visible679_AP": null,
+          "Prot_Visible510_AP": null,
+          "Pep_Site_AP": 0.8479876232409262,
+          "Cov_res": null,
+          "Cov_site": null,
+          "Rec_0.5_cov": null,
+          "num_site_ensemble_members": 5
+        },
+        "single_run_mean_sd": {
+          "AUROC": {
+            "mean": 0.7140563814972336,
+            "std": 0.015168387980903376
+          },
+          "AUPRC": {
+            "mean": 0.7002745905815477,
+            "std": 0.011912223477309502
+          },
+          "ACC": {
+            "mean": 0.6380368098159509,
+            "std": 0.012304399460203426
+          },
+          "F1": {
+            "mean": 0.6002363219329963,
+            "std": 0.04279544243370591
+          },
+          "MCC": {
+            "mean": 0.2839300753559313,
+            "std": 0.02175924532375042
+          },
+          "Brier": {
+            "mean": 0.2978692077382571,
+            "std": 0.04973306887756795
+          },
+          "ECE15": {
+            "mean": 0.25448537839310964,
+            "std": 0.09163900261760538
+          },
+          "Prot_Full_AP": {
+            "mean": null,
+            "std": null
+          },
+          "Prot_PredictedScope_AP": {
+            "mean": null,
+            "std": null
+          },
+          "Prot_Visible679_AP": {
+            "mean": null,
+            "std": null
+          },
+          "Prot_Visible510_AP": {
+            "mean": null,
+            "std": null
+          },
+          "Pep_Site_AP": {
+            "mean": 0.8260104247755272,
+            "std": 0.016797941088348704
+          },
+          "Cov_res": {
+            "mean": null,
+            "std": null
+          },
+          "Cov_site": {
+            "mean": null,
+            "std": null
+          },
+          "Rec_0.5_cov": {
+            "mean": null,
+            "std": null
+          }
+        }
+      },
+      "exact_protein": {
+        "num_runs": 3,
+        "ensemble": {
+          "AUROC": 0.8251203898601174,
+          "AUPRC": 0.8151413152764828,
+          "AP": 0.8151413152764828,
+          "ACC": 0.7362780972294825,
+          "BalancedAccuracy": 0.7362780972294825,
+          "F1": 0.7231824417009602,
+          "MCC": 0.474685699185145,
+          "BCE": 1.0777192762452317,
+          "Brier": 0.20204851879100502,
+          "ECE15": 0.1512466246986779,
+          "N": 3826,
+          "Positives": 1913,
+          "num_ensemble_members": 3,
+          "Brier_calibrated": 0.17302000650838292,
+          "ECE15_calibrated": 0.03827548589613237,
+          "bootstrap_AUROC": {
+            "ci95": [
+              0.8032951477240785,
+              0.8457649736807755
+            ],
+            "valid_replicates": 1000,
+            "group_count": 797
+          },
+          "bootstrap_AUPRC": {
+            "ci95": [
+              0.791911571540444,
+              0.8375427562116387
+            ],
+            "valid_replicates": 1000,
+            "group_count": 797
+          },
+          "Prot_Full_AP": null,
+          "Prot_PredictedScope_AP": null,
+          "Prot_Macro_AP": null,
+          "Prot_Visible679_AP": null,
+          "Prot_Visible510_AP": null,
+          "Pep_Site_AP": 0.8864661468684297,
+          "Cov_res": null,
+          "Cov_site": null,
+          "Rec_0.5_cov": null,
+          "num_site_ensemble_members": 3
+        },
+        "single_run_mean_sd": {
+          "AUROC": {
+            "mean": 0.8062310980701097,
+            "std": 0.007398133854564581
+          },
+          "AUPRC": {
+            "mean": 0.7911936001881248,
+            "std": 0.01303923292111219
+          },
+          "ACC": {
+            "mean": 0.7230353720160306,
+            "std": 0.0058229325009607645
+          },
+          "F1": {
+            "mean": 0.7100546590013406,
+            "std": 0.0035515438102972164
+          },
+          "MCC": {
+            "mean": 0.448191275614819,
+            "std": 0.013318514977228637
+          },
+          "Brier": {
+            "mean": 0.2562720070933457,
+            "std": 0.00730827878544104
+          },
+          "ECE15": {
+            "mean": 0.2473115467118834,
+            "std": 0.011198870646166155
+          },
+          "Prot_Full_AP": {
+            "mean": null,
+            "std": null
+          },
+          "Prot_PredictedScope_AP": {
+            "mean": null,
+            "std": null
+          },
+          "Prot_Visible679_AP": {
+            "mean": null,
+            "std": null
+          },
+          "Prot_Visible510_AP": {
+            "mean": null,
+            "std": null
+          },
+          "Pep_Site_AP": {
+            "mean": 0.8714845605776911,
+            "std": 0.0093620481815278
+          },
+          "Cov_res": {
+            "mean": null,
+            "std": null
+          },
+          "Cov_site": {
+            "mean": null,
+            "std": null
+          },
+          "Rec_0.5_cov": {
+            "mean": null,
+            "std": null
+          }
+        }
+      },
+      "external_772": {
+        "source_split": "component_protein",
+        "ensemble": {
+          "AUROC": 0.6829243738086929,
+          "AUPRC": 0.673909365004399,
+          "AP": 0.673909365004399,
+          "ACC": 0.6230569948186528,
+          "BalancedAccuracy": 0.6230569948186528,
+          "F1": 0.5739385065885798,
+          "MCC": 0.2529289702131094,
+          "BCE": 0.7646548692936161,
+          "Brier": 0.24882442619560127,
+          "ECE15": 0.136108023479124,
+          "N": 772,
+          "Positives": 386,
+          "num_ensemble_members": 5,
+          "Brier_calibrated": 0.22878066581636358,
+          "ECE15_calibrated": 0.03387641783591387,
+          "bootstrap_AUROC": {
+            "ci95": [
+              0.6449270601195995,
+              0.7230229716744844
+            ],
+            "valid_replicates": 1000,
+            "group_count": 259
+          },
+          "bootstrap_AUPRC": {
+            "ci95": [
+              0.6341711293679514,
+              0.7188927159271887
+            ],
+            "valid_replicates": 1000,
+            "group_count": 259
+          }
+        },
+        "single_run_mean_sd": {
+          "AUROC": {
+            "mean": 0.6452898064377568,
+            "std": 0.00990649872254539
+          },
+          "AUPRC": {
+            "mean": 0.6446234752609976,
+            "std": 0.017741981821384645
+          },
+          "ACC": {
+            "mean": 0.5984455958549222,
+            "std": 0.010720819531895631
+          },
+          "F1": {
+            "mean": 0.5543121281516248,
+            "std": 0.04474947923862247
+          },
+          "MCC": {
+            "mean": 0.20296847538797752,
+            "std": 0.02030465359182917
+          },
+          "Brier": {
+            "mean": 0.32492654903652296,
+            "std": 0.04255170541342277
+          },
+          "ECE15": {
+            "mean": 0.27855659867883653,
+            "std": 0.08502658912259291
+          },
+          "Prot_Full_AP": {
+            "mean": null,
+            "std": null
+          },
+          "Prot_PredictedScope_AP": {
+            "mean": null,
+            "std": null
+          },
+          "Prot_Visible679_AP": {
+            "mean": null,
+            "std": null
+          },
+          "Prot_Visible510_AP": {
+            "mean": null,
+            "std": null
+          },
+          "Pep_Site_AP": {
+            "mean": null,
+            "std": null
+          },
+          "Cov_res": {
+            "mean": null,
+            "std": null
+          },
+          "Cov_site": {
+            "mean": null,
+            "std": null
+          },
+          "Rec_0.5_cov": {
+            "mean": null,
+            "std": null
+          }
+        }
+      }
+    },
+    {
+      "model": "pepbcl",
+      "provenance": {
+        "display_name": "PepBCL",
+        "citation": "Wang et al. (2022)",
+        "year": 2022,
+        "venue": "Bioinformatics",
+        "official_repo": "https://github.com/Ruheng-W/PepBCL",
+        "tasks": "P",
+        "length_cap": "Full",
+        "protocol_note": "Partner-agnostic receptor sequence Conv/BiGRU + 64-d supervised residue contrastive learning head on shared ESM-2 splits."
+      },
+      "component_protein": {
+        "num_runs": 5,
+        "ensemble": {
+          "Prot_Full_AP": 0.38507538738788255,
+          "Prot_PredictedScope_AP": 0.38507538738788255,
+          "Prot_Macro_AP": 0.4545720074374175,
+          "Prot_Visible679_AP": 0.4023723322322479,
+          "Prot_Visible510_AP": 0.4067787380780858,
+          "Pep_Site_AP": null,
+          "Cov_res": 1.0,
+          "Cov_site": 1.0,
+          "Rec_0.5_cov": 0.644188250157928,
+          "num_site_ensemble_members": 5
+        },
+        "single_run_mean_sd": {
+          "AUROC": {
+            "mean": null,
+            "std": null
+          },
+          "AUPRC": {
+            "mean": null,
+            "std": null
+          },
+          "ACC": {
+            "mean": null,
+            "std": null
+          },
+          "F1": {
+            "mean": null,
+            "std": null
+          },
+          "MCC": {
+            "mean": null,
+            "std": null
+          },
+          "Brier": {
+            "mean": null,
+            "std": null
+          },
+          "ECE15": {
+            "mean": null,
+            "std": null
+          },
+          "Prot_Full_AP": {
+            "mean": 0.3435360519059232,
+            "std": 0.010472814093599476
+          },
+          "Prot_PredictedScope_AP": {
+            "mean": 0.3435360519059232,
+            "std": 0.010472814093599476
+          },
+          "Prot_Visible679_AP": {
+            "mean": 0.36162158793047594,
+            "std": 0.009416369237618157
+          },
+          "Prot_Visible510_AP": {
+            "mean": 0.36764761880923763,
+            "std": 0.008640536975244207
+          },
+          "Pep_Site_AP": {
+            "mean": null,
+            "std": null
+          },
+          "Cov_res": {
+            "mean": 1.0,
+            "std": 0.0
+          },
+          "Cov_site": {
+            "mean": 1.0,
+            "std": 0.0
+          },
+          "Rec_0.5_cov": {
+            "mean": 0.6533796588755528,
+            "std": 0.08708697582942282
+          }
+        }
+      },
+      "exact_protein": {
+        "num_runs": 3,
+        "ensemble": {
+          "Prot_Full_AP": 0.4907517835377556,
+          "Prot_PredictedScope_AP": 0.4907517835377556,
+          "Prot_Macro_AP": 0.5412542647054529,
+          "Prot_Visible679_AP": 0.505574747257178,
+          "Prot_Visible510_AP": 0.5146060837079437,
+          "Pep_Site_AP": null,
+          "Cov_res": 1.0,
+          "Cov_site": 1.0,
+          "Rec_0.5_cov": 0.66988964792433,
+          "num_site_ensemble_members": 3
+        },
+        "single_run_mean_sd": {
+          "AUROC": {
+            "mean": null,
+            "std": null
+          },
+          "AUPRC": {
+            "mean": null,
+            "std": null
+          },
+          "ACC": {
+            "mean": null,
+            "std": null
+          },
+          "F1": {
+            "mean": null,
+            "std": null
+          },
+          "MCC": {
+            "mean": null,
+            "std": null
+          },
+          "Brier": {
+            "mean": null,
+            "std": null
+          },
+          "ECE15": {
+            "mean": null,
+            "std": null
+          },
+          "Prot_Full_AP": {
+            "mean": 0.4544410650595705,
+            "std": 0.006874166798577251
+          },
+          "Prot_PredictedScope_AP": {
+            "mean": 0.4544410650595705,
+            "std": 0.006874166798577251
+          },
+          "Prot_Visible679_AP": {
+            "mean": 0.4714295734049765,
+            "std": 0.0066520743340717555
+          },
+          "Prot_Visible510_AP": {
+            "mean": 0.48076057841394076,
+            "std": 0.006749713160849427
+          },
+          "Pep_Site_AP": {
+            "mean": null,
+            "std": null
+          },
+          "Cov_res": {
+            "mean": 1.0,
+            "std": 0.0
+          },
+          "Cov_site": {
+            "mean": 1.0,
+            "std": 0.0
+          },
+          "Rec_0.5_cov": {
+            "mean": 0.6713493314649384,
+            "std": 0.02397377137082056
+          }
+        }
+      },
+      "external_772": {
+        "source_split": "exact_protein",
+        "ensemble": {},
+        "single_run_mean_sd": {}
+      }
+    },
+    {
+      "model": "pepca",
+      "provenance": {
+        "display_name": "PepCA",
+        "citation": "Huang et al. (2024)",
+        "year": 2024,
+        "venue": "iScience",
+        "official_repo": "https://github.com/cloudaner115/PepCA",
+        "tasks": "P",
+        "length_cap": "Full",
+        "protocol_note": "Partner-aware multi-input 2-layer reciprocal co-attention encoder-decoder for full-length receptor binding sites on shared ESM-2 splits."
+      },
+      "component_protein": {
+        "num_runs": 5,
+        "ensemble": {
+          "Prot_Full_AP": 0.41724428414881076,
+          "Prot_PredictedScope_AP": 0.41724428414881076,
+          "Prot_Macro_AP": 0.4685400001273712,
+          "Prot_Visible679_AP": 0.4386063943970886,
+          "Prot_Visible510_AP": 0.44183190770538194,
+          "Pep_Site_AP": null,
+          "Cov_res": 1.0,
+          "Cov_site": 1.0,
+          "Rec_0.5_cov": 0.647820593809223,
+          "num_site_ensemble_members": 5
+        },
+        "single_run_mean_sd": {
+          "AUROC": {
+            "mean": null,
+            "std": null
+          },
+          "AUPRC": {
+            "mean": null,
+            "std": null
+          },
+          "ACC": {
+            "mean": null,
+            "std": null
+          },
+          "F1": {
+            "mean": null,
+            "std": null
+          },
+          "MCC": {
+            "mean": null,
+            "std": null
+          },
+          "Brier": {
+            "mean": null,
+            "std": null
+          },
+          "ECE15": {
+            "mean": null,
+            "std": null
+          },
+          "Prot_Full_AP": {
+            "mean": 0.37097996512554426,
+            "std": 0.013419343133293385
+          },
+          "Prot_PredictedScope_AP": {
+            "mean": 0.37097996512554426,
+            "std": 0.013419343133293385
+          },
+          "Prot_Visible679_AP": {
+            "mean": 0.3916835603650661,
+            "std": 0.012893239725490427
+          },
+          "Prot_Visible510_AP": {
+            "mean": 0.3956535668806044,
+            "std": 0.013241098106442962
+          },
+          "Pep_Site_AP": {
+            "mean": null,
+            "std": null
+          },
+          "Cov_res": {
+            "mean": 1.0,
+            "std": 0.0
+          },
+          "Cov_site": {
+            "mean": 1.0,
+            "std": 0.0
+          },
+          "Rec_0.5_cov": {
+            "mean": 0.6477416298168035,
+            "std": 0.0554859162997279
+          }
+        }
+      },
+      "exact_protein": {
+        "num_runs": 3,
+        "ensemble": {
+          "Prot_Full_AP": 0.5224107028929874,
+          "Prot_PredictedScope_AP": 0.5224107028929874,
+          "Prot_Macro_AP": 0.5612450944436069,
+          "Prot_Visible679_AP": 0.5379194418166842,
+          "Prot_Visible510_AP": 0.5464527334937123,
+          "Pep_Site_AP": null,
+          "Cov_res": 1.0,
+          "Cov_site": 1.0,
+          "Rec_0.5_cov": 0.7023646873357856,
+          "num_site_ensemble_members": 3
+        },
+        "single_run_mean_sd": {
+          "AUROC": {
+            "mean": null,
+            "std": null
+          },
+          "AUPRC": {
+            "mean": null,
+            "std": null
+          },
+          "ACC": {
+            "mean": null,
+            "std": null
+          },
+          "F1": {
+            "mean": null,
+            "std": null
+          },
+          "MCC": {
+            "mean": null,
+            "std": null
+          },
+          "Brier": {
+            "mean": null,
+            "std": null
+          },
+          "ECE15": {
+            "mean": null,
+            "std": null
+          },
+          "Prot_Full_AP": {
+            "mean": 0.4838472808433032,
+            "std": 0.009023267730916606
+          },
+          "Prot_PredictedScope_AP": {
+            "mean": 0.4838472808433032,
+            "std": 0.009023267730916606
+          },
+          "Prot_Visible679_AP": {
+            "mean": 0.5005930502845496,
+            "std": 0.009865511480403232
+          },
+          "Prot_Visible510_AP": {
+            "mean": 0.5096275777219456,
+            "std": 0.010414186768754316
+          },
+          "Pep_Site_AP": {
+            "mean": null,
+            "std": null
+          },
+          "Cov_res": {
+            "mean": 1.0,
+            "std": 0.0
+          },
+          "Cov_site": {
+            "mean": 1.0,
+            "std": 0.0
+          },
+          "Rec_0.5_cov": {
+            "mean": 0.7073859987154786,
+            "std": 0.02884267778228816
+          }
+        }
+      },
+      "external_772": {
+        "source_split": "exact_protein",
+        "ensemble": {},
+        "single_run_mean_sd": {}
+      }
+    },
+    {
+      "model": "tpeppro",
+      "provenance": {
+        "display_name": "TPepPro",
+        "citation": "Jin et al. (2025)",
+        "year": 2025,
+        "venue": "Bioinformatics",
+        "official_repo": "https://github.com/wanglabhku/TPepPro",
+        "tasks": "B",
+        "length_cap": "<=1,200",
+        "protocol_note": "Sequence-only <=1,200-aa TextCNN (k=3,5,7) + 2-layer Transformer Encoder binary classifier on shared ESM-2 splits."
+      },
+      "component_protein": {
+        "num_runs": 5,
+        "ensemble": {
+          "AUROC": 0.7460611991418571,
+          "AUPRC": 0.7386308974608884,
+          "AP": 0.7386308974608884,
+          "ACC": 0.6638036809815951,
+          "BalancedAccuracy": 0.663803680981595,
+          "F1": 0.621808143547274,
+          "MCC": 0.335998209597949,
+          "BCE": 0.6874835619445752,
+          "Brier": 0.22452108612982374,
+          "ECE15": 0.12974427119477316,
+          "N": 3260,
+          "Positives": 1630,
+          "num_ensemble_members": 5,
+          "Brier_calibrated": 0.2088243235165053,
+          "ECE15_calibrated": 0.03986411017360038,
+          "bootstrap_AUROC": {
+            "ci95": [
+              0.7124595111486105,
+              0.7809258288862285
+            ],
+            "valid_replicates": 1000,
+            "group_count": 630
+          },
+          "bootstrap_AUPRC": {
+            "ci95": [
+              0.7060333108488384,
+              0.7725577933296839
+            ],
+            "valid_replicates": 1000,
+            "group_count": 630
+          }
+        },
+        "single_run_mean_sd": {
+          "AUROC": {
+            "mean": 0.712762806277993,
+            "std": 0.011159487873267928
+          },
+          "AUPRC": {
+            "mean": 0.6891824826913016,
+            "std": 0.012951724835197348
+          },
+          "ACC": {
+            "mean": 0.6419018404907976,
+            "std": 0.006425629925288923
+          },
+          "F1": {
+            "mean": 0.6085084934748413,
+            "std": 0.014264443364920974
+          },
+          "MCC": {
+            "mean": 0.2885210566820339,
+            "std": 0.014305549078553132
+          },
+          "Brier": {
+            "mean": 0.2831504144072856,
+            "std": 0.02940651315297651
+          },
+          "ECE15": {
+            "mean": 0.2379891786789486,
+            "std": 0.056460769482965634
+          },
+          "Prot_Full_AP": {
+            "mean": null,
+            "std": null
+          },
+          "Prot_PredictedScope_AP": {
+            "mean": null,
+            "std": null
+          },
+          "Prot_Visible679_AP": {
+            "mean": null,
+            "std": null
+          },
+          "Prot_Visible510_AP": {
+            "mean": null,
+            "std": null
+          },
+          "Pep_Site_AP": {
+            "mean": null,
+            "std": null
+          },
+          "Cov_res": {
+            "mean": null,
+            "std": null
+          },
+          "Cov_site": {
+            "mean": null,
+            "std": null
+          },
+          "Rec_0.5_cov": {
+            "mean": null,
+            "std": null
+          }
+        }
+      },
+      "exact_protein": {
+        "num_runs": 3,
+        "ensemble": {
+          "AUROC": 0.8192740729850974,
+          "AUPRC": 0.8113693144606274,
+          "AP": 0.8113693144606274,
+          "ACC": 0.7339257710402509,
+          "BalancedAccuracy": 0.7339257710402509,
+          "F1": 0.7169076751946607,
+          "MCC": 0.4712701056798789,
+          "BCE": 0.7905908208933838,
+          "Brier": 0.20016543452077168,
+          "ECE15": 0.13528309337126343,
+          "N": 3826,
+          "Positives": 1913,
+          "num_ensemble_members": 3,
+          "Brier_calibrated": 0.17916197923710278,
+          "ECE15_calibrated": 0.037971187781799434,
+          "bootstrap_AUROC": {
+            "ci95": [
+              0.7882036748681134,
+              0.8472209756798164
+            ],
+            "valid_replicates": 1000,
+            "group_count": 797
+          },
+          "bootstrap_AUPRC": {
+            "ci95": [
+              0.7787052398695009,
+              0.8413655847755922
+            ],
+            "valid_replicates": 1000,
+            "group_count": 797
+          }
+        },
+        "single_run_mean_sd": {
+          "AUROC": {
+            "mean": 0.7987413271890761,
+            "std": 0.007447535922078545
+          },
+          "AUPRC": {
+            "mean": 0.7771169785193331,
+            "std": 0.0061637808176584425
+          },
+          "ACC": {
+            "mean": 0.7178079804844049,
+            "std": 0.008103861964964938
+          },
+          "F1": {
+            "mean": 0.6990663815948263,
+            "std": 0.008271165172572294
+          },
+          "MCC": {
+            "mean": 0.43905018894164766,
+            "std": 0.016479298799477394
+          },
+          "Brier": {
+            "mean": 0.24257254430359984,
+            "std": 0.008950456099320804
+          },
+          "ECE15": {
+            "mean": 0.21667032697865762,
+            "std": 0.019878613832326145
+          },
+          "Prot_Full_AP": {
+            "mean": null,
+            "std": null
+          },
+          "Prot_PredictedScope_AP": {
+            "mean": null,
+            "std": null
+          },
+          "Prot_Visible679_AP": {
+            "mean": null,
+            "std": null
+          },
+          "Prot_Visible510_AP": {
+            "mean": null,
+            "std": null
+          },
+          "Pep_Site_AP": {
+            "mean": null,
+            "std": null
+          },
+          "Cov_res": {
+            "mean": null,
+            "std": null
+          },
+          "Cov_site": {
+            "mean": null,
+            "std": null
+          },
+          "Rec_0.5_cov": {
+            "mean": null,
+            "std": null
+          }
+        }
+      },
+      "external_772": {
+        "source_split": "component_protein",
+        "ensemble": {
+          "AUROC": 0.6369097156970656,
+          "AUPRC": 0.6291883443229206,
+          "AP": 0.6291883443229206,
+          "ACC": 0.5932642487046632,
+          "BalancedAccuracy": 0.5932642487046632,
+          "F1": 0.5213414634146342,
+          "MCC": 0.19556843291336984,
+          "BCE": 0.8190020659147718,
+          "Brier": 0.2696850245953475,
+          "ECE15": 0.15059945603090438,
+          "N": 772,
+          "Positives": 386,
+          "num_ensemble_members": 5,
+          "Brier_calibrated": 0.23984018754341827,
+          "ECE15_calibrated": 0.03212149078967382,
+          "bootstrap_AUROC": {
+            "ci95": [
+              0.5910897649214555,
+              0.6796945930182641
+            ],
+            "valid_replicates": 1000,
+            "group_count": 259
+          },
+          "bootstrap_AUPRC": {
+            "ci95": [
+              0.5849661551808527,
+              0.6786596923524527
+            ],
+            "valid_replicates": 1000,
+            "group_count": 259
+          }
+        },
+        "single_run_mean_sd": {
+          "AUROC": {
+            "mean": 0.6058645869687778,
+            "std": 0.010957861502725593
+          },
+          "AUPRC": {
+            "mean": 0.591142806507688,
+            "std": 0.010248548240745736
+          },
+          "ACC": {
+            "mean": 0.5689119170984457,
+            "std": 0.014865365339839155
+          },
+          "F1": {
+            "mean": 0.5040755998665103,
+            "std": 0.04852964271307984
+          },
+          "MCC": {
+            "mean": 0.14340412775041436,
+            "std": 0.028734223026928105
+          },
+          "Brier": {
+            "mean": 0.3414965974824614,
+            "std": 0.036462435680040484
+          },
+          "ECE15": {
+            "mean": 0.2930667468450926,
+            "std": 0.06337019628574904
+          },
+          "Prot_Full_AP": {
+            "mean": null,
+            "std": null
+          },
+          "Prot_PredictedScope_AP": {
+            "mean": null,
+            "std": null
+          },
+          "Prot_Visible679_AP": {
+            "mean": null,
+            "std": null
+          },
+          "Prot_Visible510_AP": {
+            "mean": null,
+            "std": null
+          },
+          "Pep_Site_AP": {
+            "mean": null,
+            "std": null
+          },
+          "Cov_res": {
+            "mean": null,
+            "std": null
+          },
+          "Cov_site": {
+            "mean": null,
+            "std": null
+          },
+          "Rec_0.5_cov": {
+            "mean": null,
+            "std": null
+          }
+        }
+      }
+    },
+    {
+      "model": "pepban",
+      "provenance": {
+        "display_name": "PepBAN",
+        "citation": "Li et al. (2025)",
+        "year": 2025,
+        "venue": "J. Chem. Inf. Model.",
+        "official_repo": "https://github.com/SyLi22/PepBAN",
+        "tasks": "B",
+        "length_cap": "Full",
+        "protocol_note": "2-layer 1D-CNN + 2-glimpse low-rank Bilinear Attention Network (BAN) binary interaction classifier on shared ESM-2 splits."
+      },
+      "component_protein": {
+        "num_runs": 5,
+        "ensemble": {
+          "AUROC": 0.7528002559373705,
+          "AUPRC": 0.7422110123282795,
+          "AP": 0.7422110123282795,
+          "ACC": 0.6717791411042945,
+          "BalancedAccuracy": 0.6717791411042945,
+          "F1": 0.6365489130434783,
+          "MCC": 0.35020224547710643,
+          "BCE": 0.6992030643931291,
+          "Brier": 0.22178082487431294,
+          "ECE15": 0.11719749230482757,
+          "N": 3260,
+          "Positives": 1630,
+          "num_ensemble_members": 5,
+          "Brier_calibrated": 0.20612792612224812,
+          "ECE15_calibrated": 0.030208922093877027,
+          "bootstrap_AUROC": {
+            "ci95": [
+              0.7182934035941173,
+              0.78664414741391
+            ],
+            "valid_replicates": 1000,
+            "group_count": 630
+          },
+          "bootstrap_AUPRC": {
+            "ci95": [
+              0.7102010963244051,
+              0.7742538200369863
+            ],
+            "valid_replicates": 1000,
+            "group_count": 630
+          }
+        },
+        "single_run_mean_sd": {
+          "AUROC": {
+            "mean": 0.7275546313372728,
+            "std": 0.010861357147935097
+          },
+          "AUPRC": {
+            "mean": 0.7091422160635458,
+            "std": 0.010089666271153711
+          },
+          "ACC": {
+            "mean": 0.6493865030674847,
+            "std": 0.014587494186410616
+          },
+          "F1": {
+            "mean": 0.6153386802631523,
+            "std": 0.03832633027302939
+          },
+          "MCC": {
+            "mean": 0.30542610986057195,
+            "std": 0.02824039114732795
+          },
+          "Brier": {
+            "mean": 0.2712567636449612,
+            "std": 0.03515303999349218
+          },
+          "ECE15": {
+            "mean": 0.2181023827146665,
+            "std": 0.06707063856728286
+          },
+          "Prot_Full_AP": {
+            "mean": null,
+            "std": null
+          },
+          "Prot_PredictedScope_AP": {
+            "mean": null,
+            "std": null
+          },
+          "Prot_Visible679_AP": {
+            "mean": null,
+            "std": null
+          },
+          "Prot_Visible510_AP": {
+            "mean": null,
+            "std": null
+          },
+          "Pep_Site_AP": {
+            "mean": null,
+            "std": null
+          },
+          "Cov_res": {
+            "mean": null,
+            "std": null
+          },
+          "Cov_site": {
+            "mean": null,
+            "std": null
+          },
+          "Rec_0.5_cov": {
+            "mean": null,
+            "std": null
+          }
+        }
+      },
+      "exact_protein": {
+        "num_runs": 3,
+        "ensemble": {
+          "AUROC": 0.8324619647832846,
+          "AUPRC": 0.8229549164078246,
+          "AP": 0.8229549164078246,
+          "ACC": 0.7498693152117094,
+          "BalancedAccuracy": 0.7498693152117093,
+          "F1": 0.741001353179973,
+          "MCC": 0.5009144922448335,
+          "BCE": 1.387246484803256,
+          "Brier": 0.2009377492412287,
+          "ECE15": 0.16161786592402916,
+          "N": 3826,
+          "Positives": 1913,
+          "num_ensemble_members": 3,
+          "Brier_calibrated": 0.1712220735559194,
+          "ECE15_calibrated": 0.03039443776040919,
+          "bootstrap_AUROC": {
+            "ci95": [
+              0.8052931431274085,
+              0.8563090743302803
+            ],
+            "valid_replicates": 1000,
+            "group_count": 797
+          },
+          "bootstrap_AUPRC": {
+            "ci95": [
+              0.7967592626511036,
+              0.847663797417982
+            ],
+            "valid_replicates": 1000,
+            "group_count": 797
+          }
+        },
+        "single_run_mean_sd": {
+          "AUROC": {
+            "mean": 0.816577762754758,
+            "std": 0.0035810296847899803
+          },
+          "AUPRC": {
+            "mean": 0.8034879922284599,
+            "std": 0.004431508254504662
+          },
+          "ACC": {
+            "mean": 0.7398501481094267,
+            "std": 0.004225250271121162
+          },
+          "F1": {
+            "mean": 0.7310716088716034,
+            "std": 0.003932650545019366
+          },
+          "MCC": {
+            "mean": 0.48086941783355713,
+            "std": 0.00891292514742088
+          },
+          "Brier": {
+            "mean": 0.24113401323301184,
+            "std": 0.0032197761355700384
+          },
+          "ECE15": {
+            "mean": 0.23330651538211897,
+            "std": 0.0044547043262343055
+          },
+          "Prot_Full_AP": {
+            "mean": null,
+            "std": null
+          },
+          "Prot_PredictedScope_AP": {
+            "mean": null,
+            "std": null
+          },
+          "Prot_Visible679_AP": {
+            "mean": null,
+            "std": null
+          },
+          "Prot_Visible510_AP": {
+            "mean": null,
+            "std": null
+          },
+          "Pep_Site_AP": {
+            "mean": null,
+            "std": null
+          },
+          "Cov_res": {
+            "mean": null,
+            "std": null
+          },
+          "Cov_site": {
+            "mean": null,
+            "std": null
+          },
+          "Rec_0.5_cov": {
+            "mean": null,
+            "std": null
+          }
+        }
+      },
+      "external_772": {
+        "source_split": "component_protein",
+        "ensemble": {
+          "AUROC": 0.6729375285242556,
+          "AUPRC": 0.662493498096548,
+          "AP": 0.662493498096548,
+          "ACC": 0.6113989637305699,
+          "BalancedAccuracy": 0.6113989637305699,
+          "F1": 0.5810055865921788,
+          "MCC": 0.22518027575369368,
+          "BCE": 0.7513087357686149,
+          "Brier": 0.25008595881593715,
+          "ECE15": 0.1359117820439214,
+          "N": 772,
+          "Positives": 386,
+          "num_ensemble_members": 5,
+          "Brier_calibrated": 0.22885644266491043,
+          "ECE15_calibrated": 0.031642126006802884,
+          "bootstrap_AUROC": {
+            "ci95": [
+              0.6268594690848418,
+              0.7139470855874405
+            ],
+            "valid_replicates": 1000,
+            "group_count": 259
+          },
+          "bootstrap_AUPRC": {
+            "ci95": [
+              0.6153491754591046,
+              0.7090969108152431
+            ],
+            "valid_replicates": 1000,
+            "group_count": 259
+          }
+        },
+        "single_run_mean_sd": {
+          "AUROC": {
+            "mean": 0.6417635372761685,
+            "std": 0.02169438855249236
+          },
+          "AUPRC": {
+            "mean": 0.6327260932034484,
+            "std": 0.02106018706027403
+          },
+          "ACC": {
+            "mean": 0.5968911917098445,
+            "std": 0.01855544516007251
+          },
+          "F1": {
+            "mean": 0.5664313784115622,
+            "std": 0.058373686628765194
+          },
+          "MCC": {
+            "mean": 0.19795277401729555,
+            "std": 0.0347978566600601
+          },
+          "Brier": {
+            "mean": 0.3100281784692197,
+            "std": 0.02932451780024293
+          },
+          "ECE15": {
+            "mean": 0.24933972527258447,
+            "std": 0.06490731640539533
+          },
+          "Prot_Full_AP": {
+            "mean": null,
+            "std": null
+          },
+          "Prot_PredictedScope_AP": {
+            "mean": null,
+            "std": null
+          },
+          "Prot_Visible679_AP": {
+            "mean": null,
+            "std": null
+          },
+          "Prot_Visible510_AP": {
+            "mean": null,
+            "std": null
+          },
+          "Pep_Site_AP": {
+            "mean": null,
+            "std": null
+          },
+          "Cov_res": {
+            "mean": null,
+            "std": null
+          },
+          "Cov_site": {
+            "mean": null,
+            "std": null
+          },
+          "Rec_0.5_cov": {
+            "mean": null,
+            "std": null
+          }
+        }
+      }
+    },
+    {
+      "model": "iidl_peppi",
+      "provenance": {
+        "display_name": "IIDL-PepPI",
+        "citation": "Chen et al. (2025)",
+        "year": 2025,
+        "venue": "IEEE Trans. Neural Netw. Learn. Syst.",
+        "official_repo": "https://github.com/ShutaoChen97/IIDL-PepPI",
+        "tasks": "B+P+L",
+        "length_cap": "<=800 (Fixed)",
+        "protocol_note": "Dual-view multi-scale CNN + 2-layer bidirectional pragmatic attention with gated fusion for joint binary + dual-chain site prediction (single-sequence ESM-2 adaptation)."
+      },
+      "component_protein": {
+        "num_runs": 5,
+        "ensemble": {
+          "AUROC": 0.7412070458052618,
+          "AUPRC": 0.7499385758995196,
+          "AP": 0.7499385758995196,
+          "ACC": 0.6665644171779141,
+          "BalancedAccuracy": 0.6665644171779141,
+          "F1": 0.6331420857239285,
+          "MCC": 0.33880038685616704,
+          "BCE": 0.6821251142053365,
+          "Brier": 0.22034832364438284,
+          "ECE15": 0.1111999451546429,
+          "N": 3260,
+          "Positives": 1630,
+          "num_ensemble_members": 5,
+          "Brier_calibrated": 0.2113413725191915,
+          "ECE15_calibrated": 0.052118463794775055,
+          "bootstrap_AUROC": {
+            "ci95": [
+              0.7006644567240984,
+              0.7847775803152381
+            ],
+            "valid_replicates": 1000,
+            "group_count": 630
+          },
+          "bootstrap_AUPRC": {
+            "ci95": [
+              0.7135569272629849,
+              0.7893130931643791
+            ],
+            "valid_replicates": 1000,
+            "group_count": 630
+          },
+          "Prot_Full_AP": null,
+          "Prot_PredictedScope_AP": 0.33514549403968913,
+          "Prot_Macro_AP": 0.42078329763989725,
+          "Prot_Visible679_AP": 0.3397962035331147,
+          "Prot_Visible510_AP": 0.34516571465415846,
+          "Pep_Site_AP": 0.834753422112545,
+          "Cov_res": 0.848971071401158,
+          "Cov_site": 0.9544772583701832,
+          "Rec_0.5_cov": 0.7375631711939356,
+          "num_site_ensemble_members": 5
+        },
+        "single_run_mean_sd": {
+          "AUROC": {
+            "mean": 0.7053403590650758,
+            "std": 0.017344199152039077
+          },
+          "AUPRC": {
+            "mean": 0.7053455507466557,
+            "std": 0.012644669500279506
+          },
+          "ACC": {
+            "mean": 0.641963190184049,
+            "std": 0.01231089789304141
+          },
+          "F1": {
+            "mean": 0.6169077714521485,
+            "std": 0.041692898464909485
+          },
+          "MCC": {
+            "mean": 0.2907840267496349,
+            "std": 0.02464204820134489
+          },
+          "Brier": {
+            "mean": 0.2854083338164747,
+            "std": 0.03113353420837359
+          },
+          "ECE15": {
+            "mean": 0.23842721789318552,
+            "std": 0.055968096955919686
+          },
+          "Prot_Full_AP": {
+            "mean": null,
+            "std": null
+          },
+          "Prot_PredictedScope_AP": {
+            "mean": 0.29970709139301965,
+            "std": 0.02467539855613769
+          },
+          "Prot_Visible679_AP": {
+            "mean": 0.3043375451420326,
+            "std": 0.0250804233315853
+          },
+          "Prot_Visible510_AP": {
+            "mean": 0.310006421388289,
+            "std": 0.025414514705252265
+          },
+          "Pep_Site_AP": {
+            "mean": 0.8194310004344768,
+            "std": 0.009202902905464836
+          },
+          "Cov_res": {
+            "mean": 0.8489710714011579,
+            "std": 1.2412670766236366e-16
+          },
+          "Cov_site": {
+            "mean": 0.9544772583701832,
+            "std": 0.0
+          },
+          "Rec_0.5_cov": {
+            "mean": 0.7234680985470625,
+            "std": 0.04329705407184251
+          }
+        }
+      },
+      "exact_protein": {
+        "num_runs": 3,
+        "ensemble": {
+          "AUROC": 0.8304348134985295,
+          "AUPRC": 0.82837747191824,
+          "AP": 0.82837747191824,
+          "ACC": 0.7446419236800836,
+          "BalancedAccuracy": 0.7446419236800836,
+          "F1": 0.7286864759788948,
+          "MCC": 0.49270364724464466,
+          "BCE": 1.056994393904286,
+          "Brier": 0.1948935613860464,
+          "ECE15": 0.14320065346712102,
+          "N": 3826,
+          "Positives": 1913,
+          "num_ensemble_members": 3,
+          "Brier_calibrated": 0.17023177053586255,
+          "ECE15_calibrated": 0.03778215578417573,
+          "bootstrap_AUROC": {
+            "ci95": [
+              0.8073982520135411,
+              0.8518433023224607
+            ],
+            "valid_replicates": 1000,
+            "group_count": 797
+          },
+          "bootstrap_AUPRC": {
+            "ci95": [
+              0.8048746471788413,
+              0.8492899967031933
+            ],
+            "valid_replicates": 1000,
+            "group_count": 797
+          },
+          "Prot_Full_AP": null,
+          "Prot_PredictedScope_AP": 0.43161811459174204,
+          "Prot_Macro_AP": 0.4966283590399796,
+          "Prot_Visible679_AP": 0.43152752622342805,
+          "Prot_Visible510_AP": 0.4364176632152842,
+          "Pep_Site_AP": 0.8776582052844033,
+          "Cov_res": 0.8232953698379231,
+          "Cov_site": 0.9355403748467332,
+          "Rec_0.5_cov": 0.7293746715712034,
+          "num_site_ensemble_members": 3
+        },
+        "single_run_mean_sd": {
+          "AUROC": {
+            "mean": 0.8115590934342268,
+            "std": 0.006234465270610245
+          },
+          "AUPRC": {
+            "mean": 0.8030697523532266,
+            "std": 0.007187433636406015
+          },
+          "ACC": {
+            "mean": 0.7319219376197944,
+            "std": 0.007458579796419065
+          },
+          "F1": {
+            "mean": 0.7168379151294356,
+            "std": 0.014321540228072074
+          },
+          "MCC": {
+            "mean": 0.46671551098431246,
+            "std": 0.012880598103794024
+          },
+          "Brier": {
+            "mean": 0.24582143866163353,
+            "std": 0.002171205498508437
+          },
+          "ECE15": {
+            "mean": 0.23501108365064396,
+            "std": 0.008157700362444993
+          },
+          "Prot_Full_AP": {
+            "mean": null,
+            "std": null
+          },
+          "Prot_PredictedScope_AP": {
+            "mean": 0.3988584792274113,
+            "std": 0.02694793118691253
+          },
+          "Prot_Visible679_AP": {
+            "mean": 0.3995149800390294,
+            "std": 0.026283654933363494
+          },
+          "Prot_Visible510_AP": {
+            "mean": 0.4059897797451648,
+            "std": 0.026801117132451625
+          },
+          "Pep_Site_AP": {
+            "mean": 0.8683679753704011,
+            "std": 0.007065177277685713
+          },
+          "Cov_res": {
+            "mean": 0.8232953698379232,
+            "std": 1.3597399555105182e-16
+          },
+          "Cov_site": {
+            "mean": 0.9355403748467332,
+            "std": 0.0
+          },
+          "Rec_0.5_cov": {
+            "mean": 0.7237344543702925,
+            "std": 0.011388549393237756
+          }
+        }
+      },
+      "external_772": {
+        "source_split": "component_protein",
+        "ensemble": {
+          "AUROC": 0.6906762597653628,
+          "AUPRC": 0.6870451035565858,
+          "AP": 0.6870451035565858,
+          "ACC": 0.6424870466321243,
+          "BalancedAccuracy": 0.6424870466321243,
+          "F1": 0.6424870466321243,
+          "MCC": 0.2849740932642487,
+          "BCE": 0.6781757140827746,
+          "Brier": 0.23181073047505535,
+          "ECE15": 0.083865300101125,
+          "N": 772,
+          "Positives": 386,
+          "num_ensemble_members": 5,
+          "Brier_calibrated": 0.22706354979059157,
+          "ECE15_calibrated": 0.0665331792921175,
+          "bootstrap_AUROC": {
+            "ci95": [
+              0.6522325321477517,
+              0.7295219199926531
+            ],
+            "valid_replicates": 1000,
+            "group_count": 259
+          },
+          "bootstrap_AUPRC": {
+            "ci95": [
+              0.6447093267826003,
+              0.7302033052331294
+            ],
+            "valid_replicates": 1000,
+            "group_count": 259
+          }
+        },
+        "single_run_mean_sd": {
+          "AUROC": {
+            "mean": 0.6400400010738544,
+            "std": 0.014384934329193504
+          },
+          "AUPRC": {
+            "mean": 0.635296105154931,
+            "std": 0.018367049754569764
+          },
+          "ACC": {
+            "mean": 0.6020725388601036,
+            "std": 0.01642066110393339
+          },
+          "F1": {
+            "mean": 0.5963272246553838,
+            "std": 0.058218367337175975
+          },
+          "MCC": {
+            "mean": 0.21034099902640904,
+            "std": 0.03318698473245244
+          },
+          "Brier": {
+            "mean": 0.3112472526101441,
+            "std": 0.02985314142612359
+          },
+          "ECE15": {
+            "mean": 0.2546175682046477,
+            "std": 0.06502562174392959
+          },
+          "Prot_Full_AP": {
+            "mean": null,
+            "std": null
+          },
+          "Prot_PredictedScope_AP": {
+            "mean": null,
+            "std": null
+          },
+          "Prot_Visible679_AP": {
+            "mean": null,
+            "std": null
+          },
+          "Prot_Visible510_AP": {
+            "mean": null,
+            "std": null
+          },
+          "Pep_Site_AP": {
+            "mean": null,
+            "std": null
+          },
+          "Cov_res": {
+            "mean": null,
+            "std": null
+          },
+          "Cov_site": {
+            "mean": null,
+            "std": null
+          },
+          "Rec_0.5_cov": {
+            "mean": null,
+            "std": null
+          }
+        }
+      }
+    },
+    {
+      "model": "sppider_seq",
+      "provenance": {
+        "display_name": "SPPIDER-seq",
+        "citation": "Porollo et al. (2026)",
+        "year": 2026,
+        "venue": "Bioinformatics",
+        "official_repo": "https://github.com/aporollo-lab/SPPIDER-seq",
+        "tasks": "P+L",
+        "length_cap": "Chunked 1022/512",
+        "protocol_note": "Overlapping 1,022/512 chunked 2-layer partner-aware cross-attention dual-chain binding-site predictor on shared ESM-2 splits."
+      },
+      "component_protein": {
+        "num_runs": 5,
+        "ensemble": {
+          "Prot_Full_AP": 0.3904119262722595,
+          "Prot_PredictedScope_AP": 0.3904119262722595,
+          "Prot_Macro_AP": 0.44463402221439974,
+          "Prot_Visible679_AP": 0.4116717615475502,
+          "Prot_Visible510_AP": 0.4173574733527985,
+          "Pep_Site_AP": 0.8526379506257566,
+          "Cov_res": 1.0,
+          "Cov_site": 1.0,
+          "Rec_0.5_cov": 0.6904216677195198,
+          "num_site_ensemble_members": 5
+        },
+        "single_run_mean_sd": {
+          "AUROC": {
+            "mean": null,
+            "std": null
+          },
+          "AUPRC": {
+            "mean": null,
+            "std": null
+          },
+          "ACC": {
+            "mean": null,
+            "std": null
+          },
+          "F1": {
+            "mean": null,
+            "std": null
+          },
+          "MCC": {
+            "mean": null,
+            "std": null
+          },
+          "Brier": {
+            "mean": null,
+            "std": null
+          },
+          "ECE15": {
+            "mean": null,
+            "std": null
+          },
+          "Prot_Full_AP": {
+            "mean": 0.3550459288625301,
+            "std": 0.011116106356737016
+          },
+          "Prot_PredictedScope_AP": {
+            "mean": 0.3550459288625301,
+            "std": 0.011116106356737016
+          },
+          "Prot_Visible679_AP": {
+            "mean": 0.37682173071564445,
+            "std": 0.012320780947155054
+          },
+          "Prot_Visible510_AP": {
+            "mean": 0.3831431320401003,
+            "std": 0.012597780471350857
+          },
+          "Pep_Site_AP": {
+            "mean": 0.8405692241015428,
+            "std": 0.0021175127234526105
+          },
+          "Cov_res": {
+            "mean": 1.0,
+            "std": 0.0
+          },
+          "Cov_site": {
+            "mean": 1.0,
+            "std": 0.0
+          },
+          "Rec_0.5_cov": {
+            "mean": 0.6805037902716362,
+            "std": 0.025953135162376108
+          }
+        }
+      },
+      "exact_protein": {
+        "num_runs": 3,
+        "ensemble": {
+          "Prot_Full_AP": 0.5147311817329188,
+          "Prot_PredictedScope_AP": 0.5147311817329188,
+          "Prot_Macro_AP": 0.5466685788800146,
+          "Prot_Visible679_AP": 0.5305225144095748,
+          "Prot_Visible510_AP": 0.5380064022759182,
+          "Pep_Site_AP": 0.8940760995972185,
+          "Cov_res": 1.0,
+          "Cov_site": 1.0,
+          "Rec_0.5_cov": 0.72440007006481,
+          "num_site_ensemble_members": 3
+        },
+        "single_run_mean_sd": {
+          "AUROC": {
+            "mean": null,
+            "std": null
+          },
+          "AUPRC": {
+            "mean": null,
+            "std": null
+          },
+          "ACC": {
+            "mean": null,
+            "std": null
+          },
+          "F1": {
+            "mean": null,
+            "std": null
+          },
+          "MCC": {
+            "mean": null,
+            "std": null
+          },
+          "Brier": {
+            "mean": null,
+            "std": null
+          },
+          "ECE15": {
+            "mean": null,
+            "std": null
+          },
+          "Prot_Full_AP": {
+            "mean": 0.4716496360871462,
+            "std": 0.0031471543357125212
+          },
+          "Prot_PredictedScope_AP": {
+            "mean": 0.4716496360871462,
+            "std": 0.0031471543357125212
+          },
+          "Prot_Visible679_AP": {
+            "mean": 0.48865793226991777,
+            "std": 0.0028016380449283856
+          },
+          "Prot_Visible510_AP": {
+            "mean": 0.497498415576986,
+            "std": 0.0033660127651391133
+          },
+          "Pep_Site_AP": {
+            "mean": 0.8801411163639737,
+            "std": 0.0013979204678489267
+          },
+          "Cov_res": {
+            "mean": 1.0,
+            "std": 0.0
+          },
+          "Cov_site": {
+            "mean": 1.0,
+            "std": 0.0
+          },
+          "Rec_0.5_cov": {
+            "mean": 0.72879079815496,
+            "std": 0.024410934062836558
+          }
+        }
+      },
+      "external_772": {
+        "source_split": "exact_protein",
+        "ensemble": {},
+        "single_run_mean_sd": {}
+      }
+    }
+  ]
+}

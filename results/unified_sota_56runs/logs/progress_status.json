@@ -1,0 +1,15 @@
+{
+  "state": "running",
+  "current_task": "camp__full_model__exact_protein__f0__s44",
+  "task_index": 8,
+  "completed_tasks": 7,
+  "total_tasks": 56,
+  "epoch": 30,
+  "total_epochs": 30,
+  "best_val_metric": 0.8013712264677569,
+  "selection_metric": "AUROC",
+  "device": "cuda",
+  "elapsed_sec": 1471.45,
+  "eta_task_sec": 0.0,
+  "updated_at": "2026-11-26T18:43:11.308211+08:00"
+}

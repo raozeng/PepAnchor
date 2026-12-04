@@ -1,0 +1,85 @@
+{
+  "version": 1,
+  "selection_id": "e7802b666876c50747703831be432cdc4d3ad4b30576d40e40fad554f6dab8df",
+  "protocol_id": "df906002cd4e2980be11c7297e576e6c1b3f4fbe4d6db7f1810a1843825d0dfb",
+  "implementation_id": "67eba40523dad2bbb08b74c0fc3d6401a36e85dea2c8951da74bd8f9b1b14697",
+  "calibration_script_sha256": "f0dd4cf82c9f721112b6bd2a3982135171eb6e3ee11c3c05c202eda4b9e6353e",
+  "mapping": {
+    "scale": 0.1251149664582779,
+    "intercept": 0.18516212864660622,
+    "score_epsilon": 1e-07,
+    "bounds": {
+      "scale": [
+        0.01,
+        1.0
+      ],
+      "intercept": [
+        -5.0,
+        5.0
+      ]
+    },
+    "optimizer_iterations": 11
+  },
+  "oof_rows": 14152,
+  "training_seeds": [
+    42
+  ],
+  "sources": [
+    {
+      "path": "/home/zeng/PPI_v3/runs_v3/interface_probe/protein/full/seed_42/fold_1/best_validation.csv",
+      "sha256": "5ed8b9b836a42877e8f31c881a603afd6ad498012e7f959043343a5cca646a6b",
+      "seed": 42,
+      "fold": 0
+    },
+    {
+      "path": "/home/zeng/PPI_v3/runs_v3/goal_campaign_20261021/protein_remaining_folds/full/seed_42/fold_2/best_validation.csv",
+      "sha256": "6cb0c42ac235a97c6229657195fc1bf98eb79b45880f43282e4f0e556be30adf",
+      "seed": 42,
+      "fold": 1
+    },
+    {
+      "path": "/home/zeng/PPI_v3/runs_v3/goal_campaign_20261021/protein_remaining_folds/full/seed_42/fold_3/best_validation.csv",
+      "sha256": "844af1b867091c9fc5e59286760891fd988bc9cdd86e40c70ca682f8833c860c",
+      "seed": 42,
+      "fold": 2
+    },
+    {
+      "path": "/home/zeng/PPI_v3/runs_v3/goal_campaign_20261021/protein_remaining_folds/full/seed_42/fold_4/best_validation.csv",
+      "sha256": "624315d0b59ff5f6366c2c3d3271486741305adc9655369ffeccdefed8da8fef",
+      "seed": 42,
+      "fold": 3
+    },
+    {
+      "path": "/home/zeng/PPI_v3/runs_v3/goal_campaign_20261021/protein_remaining_folds/full/seed_42/fold_5/best_validation.csv",
+      "sha256": "d89bf587a0dfbd11fa38c7fcc9d854998dc3a9c3259c3d10cd394d1d94f79a83",
+      "seed": 42,
+      "fold": 4
+    }
+  ],
+  "development_metrics_raw": {
+    "AUROC": 0.8207274883754223,
+    "AUPRC": 0.8123264559215005,
+    "MCC": 0.4792202934667618,
+    "BalancedAccuracy": 0.738552854720181,
+    "BCE": 1.8441993237012584,
+    "Brier": 0.2358992773377147
+  },
+  "development_metrics_calibrated": {
+    "AUROC": 0.8191171556269795,
+    "AUPRC": 0.8107180844097875,
+    "MCC": 0.48013690164976763,
+    "BalancedAccuracy": 0.7400367439231204,
+    "BCE": 0.5234125311218261,
+    "Brier": 0.17381098436253192
+  },
+  "clipped_oof_scores": 3369,
+  "main_test_predictions_accessed": false,
+  "limits": [
+    "OOF checkpoint epochs were themselves chosen by validation AUROC; calibration fit metrics are optimistic development statistics.",
+    "OOF scores average only seeds from the matching held-out fold, never models trained on the row.",
+    "Final full-fold ensemble scores may have a different distribution from OOF scores; held-out calibration benefit is not guaranteed.",
+    "Clipping can merge extreme scores and calibrated thresholds can change decisions; report raw primary metrics separately.",
+    "Calibration concerns the sampled benchmark, not clinical binding prevalence, assay temperature or a physical constraint."
+  ],
+  "calibration_id": "e145841d2bc01bb21f8f445b4f4dbb71f3430a901eb48b35e3d54fb42f1cdcc4"
+}

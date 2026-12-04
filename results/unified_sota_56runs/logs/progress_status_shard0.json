@@ -1,0 +1,11 @@
+{
+  "state": "completed",
+  "mode": "full",
+  "suite": "sota_pending",
+  "completed_tasks": 28,
+  "total_tasks": 28,
+  "total_elapsed_sec": 273670.52,
+  "updated_at": "2026-12-01T02:40:00.521262+08:00",
+  "shard_index": 0,
+  "num_shards": 2
+}

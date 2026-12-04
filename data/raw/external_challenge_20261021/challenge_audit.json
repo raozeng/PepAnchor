@@ -1,0 +1,25 @@
+{
+  "selection_id": "3b200f1146765e58f94e11bf684e80d01d4db45a77e5751a214e41941660db7b",
+  "source_rows": 7358,
+  "before_homology_search": 1333,
+  "search_hits": 10624,
+  "excluded_query_proteins": 573,
+  "retained_positive_pairs": 386,
+  "synthetic_negative_pairs": 386,
+  "proteins": 259,
+  "peptides": 360,
+  "long_protein_positive_pairs": 49,
+  "negative_permutation_attempts": 31,
+  "seed": 42,
+  "positive_only_sha256": "1cb33a87573ce35ff73c078d51e8c476880e0dfa6c9c1ebb055af3d6d903c916",
+  "decoy_challenge_sha256": "28a0727044abb9d5797a362359955cde54027436220c0fe4f18fa53811794353",
+  "main_test_predictions_accessed": false,
+  "limits": [
+    "Negative pairs are unverified synthetic decoys; false negatives remain possible.",
+    "Positive-only recall and decoy-discrimination AUROC answer different questions.",
+    "Absence of detected MMseqs hits at identity30/coverage80 is not a proof of no evolutionary homology.",
+    "Peptides are exact-sequence-unseen, not established homology-unseen.",
+    "Protein/peptide marginals are preserved between labels, but pairwise sampling biases remain.",
+    "Underlying sources can share PDB structures; this is a filtered public-data challenge, not a new prospective experiment."
+  ]
+}

@@ -1,0 +1,2739 @@
+{
+  "sources": {
+    "训练结果/实验记录/最终确认/PepNN原生有限对照/确认结果.json": "f7ea4bed53df262df41fd9a273f1e31c83d698f3aca5d58a53330a1e271e3183",
+    "训练结果/实验记录/最终确认/PepNN原生有限对照/独立结果核验.json": "728015410bea2b8cbc4304c6c6b2a247f70633a138e6bfb900f9735ded93898f",
+    "训练结果/实验记录/最终确认/外部挑战/确认结果.json": "9eee9f9a66c16fad37178e7447bf0f93bea8f153f78b0af1a709de6edbd8db99",
+    "训练结果/实验记录/最终确认/外部挑战/结果核验.json": "19811e68e2a297890afe27be8e74a02846f0ab3a635b7288e9ac7b648dd32585",
+    "训练结果/实验记录/最终确认/UMPPI同协议留出确认/确认结果.json": "9a1b1013c4426eb514685cf563694a54c94e078b672797a9b50663b3b25cc725",
+    "训练结果/实验记录/最终确认/UMPPI同协议留出确认/独立结果核验.json": "4e98631ab6c4fe9966a3c39b118b1de637e8b063c529ca81ca4cf65ee48f284e",
+    "训练结果/实验记录/最终确认/UMPPI有限外层参照/开发结果.json": "97a7aceba5f112a002a419c9b6794b8d318767f792c652bdcf25a288d652287d",
+    "训练结果/实验记录/最终确认/UMPPI有限外层参照/独立结果核验.json": "78fa06f88791f01bbf4e0d728a6acfdb05c0817b060c8c395b47fc99d4f5d640"
+  },
+  "pepnn_primary_site_comparison": {
+    "supported_pairs": 3257,
+    "our": {
+      "micro": {
+        "rows": 664010,
+        "positives": 25307,
+        "AUROC": 0.8826974722986789,
+        "AUPRC": 0.2884099659945221,
+        "MCC": 0.2878049697081412,
+        "Brier": 0.12413007252848837,
+        "ECE15": 0.01010488028684365,
+        "positive_prediction_rate": 0.19580428005602324,
+        "mean_probability": 0.26522091031074524
+      },
+      "macro_AP": 0.38101488605949896,
+      "macro_AUROC": 0.843528592712699,
+      "macro_included_rows": 1227,
+      "unannotated_rows": 2030,
+      "single_class_excluded_rows": 0,
+      "observed_residues": 1744334,
+      "original_residues": 1744334,
+      "residue_coverage": 1.0,
+      "annotated_positives_observed": 25307,
+      "annotated_positives_original": 25307,
+      "positive_coverage": 1.0,
+      "coverage_sensitive_recall": 0.7695499268976963
+    },
+    "native": {
+      "micro": {
+        "rows": 664010,
+        "positives": 25307,
+        "AUROC": 0.8343434678085213,
+        "AUPRC": 0.2344412083878952,
+        "MCC": 0.2539263693476007,
+        "Brier": 0.1254749735872614,
+        "ECE15": 0.05888446917029543,
+        "positive_prediction_rate": 0.18220809927561332,
+        "mean_probability": 0.2892058193683624
+      },
+      "macro_AP": 0.2692203385211608,
+      "macro_AUROC": 0.7742503860459453,
+      "macro_included_rows": 1227,
+      "unannotated_rows": 2030,
+      "single_class_excluded_rows": 0,
+      "observed_residues": 1744334,
+      "original_residues": 1744334,
+      "residue_coverage": 1.0,
+      "annotated_positives_observed": 25307,
+      "annotated_positives_original": 25307,
+      "positive_coverage": 1.0,
+      "coverage_sensitive_recall": 0.6746354763504169
+    },
+    "same_supported_annotated_residues": true,
+    "delta_micro_AP": 0.05396875760662692,
+    "delta_macro_AP": 0.11179454753833817,
+    "fixed_model_paired_uncertainty": {
+      "attempts": 2000,
+      "valid_bootstrap_replicates": 2000,
+      "skipped_single_class_replicates": 0,
+      "clusters": 384,
+      "seed": 20261029,
+      "delta_micro_AP_percentile95": [
+        0.007024231772135977,
+        0.11202032523768947
+      ],
+      "scope": "Shared protein homology component bootstrap of fixed predictions; not repeated training or a project-wide unseen claim"
+    }
+  },
+  "external_groups": {
+    "full": {
+      "raw_ensemble": {
+        "synthetic_decoy_772": {
+          "rows": 772,
+          "positives": 386,
+          "AUROC": 0.7059853955810894,
+          "AUPRC": 0.6947163068507551,
+          "MCC": 0.3164322919316554,
+          "Brier": 0.2427901755394704,
+          "ECE15": 0.127691314473671,
+          "positive_prediction_rate": 0.3873056994818653,
+          "mean_probability": 0.4061184525489807
+        },
+        "positive_only_386": {
+          "rows": 386,
+          "positives": 386,
+          "AUROC": null,
+          "AUPRC": null,
+          "MCC": null,
+          "Brier": 0.3239080869153826,
+          "ECE15": 0.21764062337307113,
+          "positive_prediction_rate": 0.5414507772020726,
+          "mean_probability": 0.5136174559593201,
+          "fixed_model_cluster_intervals": {
+            "replicates": 2000,
+            "clusters": 259,
+            "seed": 20261029,
+            "positive_prediction_rate_95": [
+              0.48265357142857146,
+              0.5979662475677293
+            ],
+            "mean_probability_95": [
+              0.4783357888460159,
+              0.5483025953173637
+            ]
+          }
+        },
+        "positive_only_short": {
+          "rows": 337,
+          "positives": 337,
+          "AUROC": null,
+          "AUPRC": null,
+          "MCC": null,
+          "Brier": 0.3299235043326754,
+          "ECE15": 0.2293563902554951,
+          "positive_prediction_rate": 0.5281899109792285,
+          "mean_probability": 0.5073381662368774,
+          "fixed_model_cluster_intervals": {
+            "replicates": 2000,
+            "clusters": 226,
+            "seed": 20261029,
+            "positive_prediction_rate_95": [
+              0.4683476972798276,
+              0.5898203592814372
+            ],
+            "mean_probability_95": [
+              0.4713552474975586,
+              0.5451218172907829
+            ]
+          }
+        },
+        "positive_only_long": {
+          "rows": 49,
+          "positives": 49,
+          "AUROC": null,
+          "AUPRC": null,
+          "MCC": null,
+          "Brier": 0.28253674671889883,
+          "ECE15": 0.19474873129202394,
+          "positive_prediction_rate": 0.6326530612244898,
+          "mean_probability": 0.5568040609359741,
+          "fixed_model_cluster_intervals": {
+            "replicates": 2000,
+            "clusters": 33,
+            "seed": 20261029,
+            "positive_prediction_rate_95": [
+              0.45098039215686275,
+              0.7962962962962963
+            ],
+            "mean_probability_95": [
+              0.44630265757441523,
+              0.6589813187718391
+            ]
+          }
+        }
+      },
+      "own_frozen_oof_calibrated_ensemble": {
+        "synthetic_decoy_772": {
+          "rows": 772,
+          "positives": 386,
+          "AUROC": 0.7059853955810894,
+          "AUPRC": 0.6947163068507551,
+          "MCC": 0.25871540282345123,
+          "Brier": 0.22975111971823514,
+          "ECE15": 0.08829407108262409,
+          "positive_prediction_rate": 0.6541450777202072,
+          "mean_probability": 0.5170706510543823
+        },
+        "positive_only_386": {
+          "rows": 386,
+          "positives": 386,
+          "AUROC": null,
+          "AUPRC": null,
+          "MCC": null,
+          "Brier": 0.21286332814745068,
+          "ECE15": 0.21825936714602254,
+          "positive_prediction_rate": 0.7772020725388601,
+          "mean_probability": 0.5437523126602173,
+          "fixed_model_cluster_intervals": {
+            "replicates": 2000,
+            "clusters": 259,
+            "seed": 20261029,
+            "positive_prediction_rate_95": [
+              0.7316369788562012,
+              0.8209421903949039
+            ],
+            "mean_probability_95": [
+              0.5355709791183472,
+              0.5514153525233269
+            ]
+          }
+        },
+        "positive_only_short": {
+          "rows": 337,
+          "positives": 337,
+          "AUROC": null,
+          "AUPRC": null,
+          "MCC": null,
+          "Brier": 0.21366513979384708,
+          "ECE15": 0.2145891866981099,
+          "positive_prediction_rate": 0.771513353115727,
+          "mean_probability": 0.5429717302322388,
+          "fixed_model_cluster_intervals": {
+            "replicates": 2000,
+            "clusters": 226,
+            "seed": 20261029,
+            "positive_prediction_rate_95": [
+              0.7216200032367697,
+              0.8201917889635624
+            ],
+            "mean_probability_95": [
+              0.5343623742461204,
+              0.5514612749218941
+            ]
+          }
+        },
+        "positive_only_long": {
+          "rows": 49,
+          "positives": 49,
+          "AUROC": null,
+          "AUPRC": null,
+          "MCC": null,
+          "Brier": 0.207348827640602,
+          "ECE15": 0.24350112919904746,
+          "positive_prediction_rate": 0.8163265306122449,
+          "mean_probability": 0.5491204261779785,
+          "fixed_model_cluster_intervals": {
+            "replicates": 2000,
+            "clusters": 33,
+            "seed": 20261029,
+            "positive_prediction_rate_95": [
+              0.6818181818181818,
+              0.9272727272727272
+            ],
+            "mean_probability_95": [
+              0.526180376112461,
+              0.5699000403285026
+            ]
+          }
+        }
+      },
+      "mapping": {
+        "scale": 0.14211678045864634,
+        "intercept": 0.18296366313187745,
+        "bounds": [
+          [
+            0.01,
+            1.0
+          ],
+          [
+            -5.0,
+            5.0
+          ]
+        ],
+        "oof_rows": 14718
+      },
+      "site_metric_status": "No target annotations; no site AP invented"
+    },
+    "window_mean": {
+      "raw_ensemble": {
+        "synthetic_decoy_772": {
+          "rows": 772,
+          "positives": 386,
+          "AUROC": 0.713113103707482,
+          "AUPRC": 0.6827697631316534,
+          "MCC": 0.35820601378097106,
+          "Brier": 0.23099430071497812,
+          "ECE15": 0.11507395643335548,
+          "positive_prediction_rate": 0.4689119170984456,
+          "mean_probability": 0.46650227904319763
+        },
+        "positive_only_386": {
+          "rows": 386,
+          "positives": 386,
+          "AUROC": null,
+          "AUPRC": null,
+          "MCC": null,
+          "Brier": 0.25865351036033346,
+          "ECE15": 0.14048417491616363,
+          "positive_prediction_rate": 0.6476683937823834,
+          "mean_probability": 0.5776954293251038,
+          "fixed_model_cluster_intervals": {
+            "replicates": 2000,
+            "clusters": 259,
+            "seed": 20261029,
+            "positive_prediction_rate_95": [
+              0.5901058867431663,
+              0.7044198895027625
+            ],
+            "mean_probability_95": [
+              0.5417324081063271,
+              0.6128216058015823
+            ]
+          }
+        },
+        "positive_only_short": {
+          "rows": 337,
+          "positives": 337,
+          "AUROC": null,
+          "AUPRC": null,
+          "MCC": null,
+          "Brier": 0.257994436267701,
+          "ECE15": 0.1460423094582487,
+          "positive_prediction_rate": 0.6498516320474778,
+          "mean_probability": 0.5782731175422668,
+          "fixed_model_cluster_intervals": {
+            "replicates": 2000,
+            "clusters": 226,
+            "seed": 20261029,
+            "positive_prediction_rate_95": [
+              0.5914601110020388,
+              0.7129344841687113
+            ],
+            "mean_probability_95": [
+              0.5424775287508965,
+              0.6160981059074402
+            ]
+          }
+        },
+        "positive_only_long": {
+          "rows": 49,
+          "positives": 49,
+          "AUROC": null,
+          "AUPRC": null,
+          "MCC": null,
+          "Brier": 0.26318632605864195,
+          "ECE15": 0.19950027246864474,
+          "positive_prediction_rate": 0.6326530612244898,
+          "mean_probability": 0.5737224221229553,
+          "fixed_model_cluster_intervals": {
+            "replicates": 2000,
+            "clusters": 33,
+            "seed": 20261029,
+            "positive_prediction_rate_95": [
+              0.4561004784688995,
+              0.8103692257644761
+            ],
+            "mean_probability_95": [
+              0.4726286634802818,
+              0.6732923775911331
+            ]
+          }
+        }
+      },
+      "own_frozen_oof_calibrated_ensemble": {
+        "synthetic_decoy_772": {
+          "rows": 772,
+          "positives": 386,
+          "AUROC": 0.713113103707482,
+          "AUPRC": 0.6827697631316534,
+          "MCC": 0.2889281045730455,
+          "Brier": 0.23201244646142524,
+          "ECE15": 0.10513676525397618,
+          "positive_prediction_rate": 0.655440414507772,
+          "mean_probability": 0.5166367292404175
+        },
+        "positive_only_386": {
+          "rows": 386,
+          "positives": 386,
+          "AUROC": null,
+          "AUPRC": null,
+          "MCC": null,
+          "Brier": 0.21564037010089454,
+          "ECE15": 0.23754928149089913,
+          "positive_prediction_rate": 0.7927461139896373,
+          "mean_probability": 0.5390378832817078,
+          "fixed_model_cluster_intervals": {
+            "replicates": 2000,
+            "clusters": 259,
+            "seed": 20261029,
+            "positive_prediction_rate_95": [
+              0.7443787937491928,
+              0.8374009146341463
+            ],
+            "mean_probability_95": [
+              0.5319681018590927,
+              0.5455930963158607
+            ]
+          }
+        },
+        "positive_only_short": {
+          "rows": 337,
+          "positives": 337,
+          "AUROC": null,
+          "AUPRC": null,
+          "MCC": null,
+          "Brier": 0.21524604461540134,
+          "ECE15": 0.2315107806853795,
+          "positive_prediction_rate": 0.7863501483679525,
+          "mean_probability": 0.5394814014434814,
+          "fixed_model_cluster_intervals": {
+            "replicates": 2000,
+            "clusters": 226,
+            "seed": 20261029,
+            "positive_prediction_rate_95": [
+              0.733710663259022,
+              0.8376628082062865
+            ],
+            "mean_probability_95": [
+              0.5323250159621239,
+              0.5468502923846245
+            ]
+          }
+        },
+        "positive_only_long": {
+          "rows": 49,
+          "positives": 49,
+          "AUROC": null,
+          "AUPRC": null,
+          "MCC": null,
+          "Brier": 0.21835236374602116,
+          "ECE15": 0.27907933264362567,
+          "positive_prediction_rate": 0.8367346938775511,
+          "mean_probability": 0.5359874963760376,
+          "fixed_model_cluster_intervals": {
+            "replicates": 2000,
+            "clusters": 33,
+            "seed": 20261029,
+            "positive_prediction_rate_95": [
+              0.7044850096711799,
+              0.9423076923076923
+            ],
+            "mean_probability_95": [
+              0.5160974398255348,
+              0.5543701231479645
+            ]
+          }
+        }
+      },
+      "mapping": {
+        "scale": 0.13094038969448657,
+        "intercept": 0.10985559158842105,
+        "bounds": [
+          [
+            0.01,
+            1.0
+          ],
+          [
+            -5.0,
+            5.0
+          ]
+        ],
+        "oof_rows": 14718
+      },
+      "site_metric_status": "No target annotations; no site AP invented"
+    },
+    "prefix_only": {
+      "raw_ensemble": {
+        "synthetic_decoy_772": {
+          "rows": 772,
+          "positives": 386,
+          "AUROC": 0.7000859083465328,
+          "AUPRC": 0.6827580573573391,
+          "MCC": 0.32037244672793597,
+          "Brier": 0.24053869057754554,
+          "ECE15": 0.10937934828236928,
+          "positive_prediction_rate": 0.3380829015544041,
+          "mean_probability": 0.382779598236084
+        },
+        "positive_only_386": {
+          "rows": 386,
+          "positives": 386,
+          "AUROC": null,
+          "AUPRC": null,
+          "MCC": null,
+          "Brier": 0.34157500386108147,
+          "ECE15": 0.23139711318856077,
+          "positive_prediction_rate": 0.4896373056994819,
+          "mean_probability": 0.46959173679351807,
+          "fixed_model_cluster_intervals": {
+            "replicates": 2000,
+            "clusters": 259,
+            "seed": 20261029,
+            "positive_prediction_rate_95": [
+              0.43048040619254146,
+              0.5481325200534759
+            ],
+            "mean_probability_95": [
+              0.44029132574796676,
+              0.4981688253581524
+            ]
+          }
+        },
+        "positive_only_short": {
+          "rows": 337,
+          "positives": 337,
+          "AUROC": null,
+          "AUPRC": null,
+          "MCC": null,
+          "Brier": 0.33818058725859784,
+          "ECE15": 0.23147952326681212,
+          "positive_prediction_rate": 0.4896142433234421,
+          "mean_probability": 0.4727919101715088,
+          "fixed_model_cluster_intervals": {
+            "replicates": 2000,
+            "clusters": 226,
+            "seed": 20261029,
+            "positive_prediction_rate_95": [
+              0.4269305269171375,
+              0.5533379204892966
+            ],
+            "mean_probability_95": [
+              0.4423426531255245,
+              0.5034311309456825
+            ]
+          }
+        },
+        "positive_only_long": {
+          "rows": 49,
+          "positives": 49,
+          "AUROC": null,
+          "AUPRC": null,
+          "MCC": null,
+          "Brier": 0.36492027722918313,
+          "ECE15": 0.3783046700516526,
+          "positive_prediction_rate": 0.4897959183673469,
+          "mean_probability": 0.44758203625679016,
+          "fixed_model_cluster_intervals": {
+            "replicates": 2000,
+            "clusters": 33,
+            "seed": 20261029,
+            "positive_prediction_rate_95": [
+              0.3148015873015873,
+              0.6491285030758714
+            ],
+            "mean_probability_95": [
+              0.3609235808253288,
+              0.5303398609161377
+            ]
+          }
+        }
+      },
+      "own_frozen_oof_calibrated_ensemble": {
+        "synthetic_decoy_772": {
+          "rows": 772,
+          "positives": 386,
+          "AUROC": 0.7000859083465328,
+          "AUPRC": 0.6827580573573391,
+          "MCC": 0.27772288202500234,
+          "Brier": 0.22988143016381132,
+          "ECE15": 0.06752382072142372,
+          "positive_prediction_rate": 0.6386010362694301,
+          "mean_probability": 0.5204185247421265
+        },
+        "positive_only_386": {
+          "rows": 386,
+          "positives": 386,
+          "AUROC": null,
+          "AUPRC": null,
+          "MCC": null,
+          "Brier": 0.20989455801683266,
+          "ECE15": 0.20421722500435424,
+          "positive_prediction_rate": 0.772020725388601,
+          "mean_probability": 0.5476462244987488,
+          "fixed_model_cluster_intervals": {
+            "replicates": 2000,
+            "clusters": 259,
+            "seed": 20261029,
+            "positive_prediction_rate_95": [
+              0.7259239918769945,
+              0.8207076012223071
+            ],
+            "mean_probability_95": [
+              0.5388829305768013,
+              0.5558515772223472
+            ]
+          }
+        },
+        "positive_only_short": {
+          "rows": 337,
+          "positives": 337,
+          "AUROC": null,
+          "AUPRC": null,
+          "MCC": null,
+          "Brier": 0.20924064871145664,
+          "ECE15": 0.20972850184766054,
+          "positive_prediction_rate": 0.7774480712166172,
+          "mean_probability": 0.5485047698020935,
+          "fixed_model_cluster_intervals": {
+            "replicates": 2000,
+            "clusters": 226,
+            "seed": 20261029,
+            "positive_prediction_rate_95": [
+              0.730244232782248,
+              0.8239257074120746
+            ],
+            "mean_probability_95": [
+              0.5393965125083924,
+              0.5570663273334503
+            ]
+          }
+        },
+        "positive_only_long": {
+          "rows": 49,
+          "positives": 49,
+          "AUROC": null,
+          "AUPRC": null,
+          "MCC": null,
+          "Brier": 0.21439185262727609,
+          "ECE15": 0.16631299865489102,
+          "positive_prediction_rate": 0.7346938775510204,
+          "mean_probability": 0.5417418479919434,
+          "fixed_model_cluster_intervals": {
+            "replicates": 2000,
+            "clusters": 33,
+            "seed": 20261029,
+            "positive_prediction_rate_95": [
+              0.574468085106383,
+              0.8772019334049408
+            ],
+            "mean_probability_95": [
+              0.5184408754110337,
+              0.5634865641593934
+            ]
+          }
+        }
+      },
+      "mapping": {
+        "scale": 0.2102156641859538,
+        "intercept": 0.23899641787039422,
+        "bounds": [
+          [
+            0.01,
+            1.0
+          ],
+          [
+            -5.0,
+            5.0
+          ]
+        ],
+        "oof_rows": 14718
+      },
+      "site_metric_status": "No target annotations; no site AP invented"
+    }
+  },
+  "external_comparisons": {
+    "full_minus_prefix_only/all": {
+      "attempts": 2000,
+      "valid_bootstrap_replicates": 2000,
+      "skipped_single_class_replicates": 0,
+      "clusters": 259,
+      "seed": 20261029,
+      "paired_delta_intervals": {
+        "AUROC": [
+          -0.01647097569361149,
+          0.02864386508843847
+        ],
+        "AUPRC": [
+          -0.013998222924515922,
+          0.037962328414415165
+        ]
+      }
+    },
+    "full_minus_prefix_only/protein_length_gt_510": {
+      "attempts": 2000,
+      "valid_bootstrap_replicates": 2000,
+      "skipped_single_class_replicates": 0,
+      "clusters": 33,
+      "seed": 20261029,
+      "paired_delta_intervals": {
+        "AUROC": [
+          -0.008853083042108516,
+          0.1378527892561982
+        ],
+        "AUPRC": [
+          -0.019566085338395586,
+          0.13438777713616726
+        ]
+      }
+    },
+    "full_minus_window_mean/all": {
+      "attempts": 2000,
+      "valid_bootstrap_replicates": 2000,
+      "skipped_single_class_replicates": 0,
+      "clusters": 259,
+      "seed": 20261029,
+      "paired_delta_intervals": {
+        "AUROC": [
+          -0.031474751998422056,
+          0.015199461686199383
+        ],
+        "AUPRC": [
+          -0.01834365924079665,
+          0.038795813148481045
+        ]
+      }
+    },
+    "full_minus_window_mean/protein_length_gt_510": {
+      "attempts": 2000,
+      "valid_bootstrap_replicates": 2000,
+      "skipped_single_class_replicates": 0,
+      "clusters": 33,
+      "seed": 20261029,
+      "paired_delta_intervals": {
+        "AUROC": [
+          -0.04347826086956519,
+          0.046451822916666594
+        ],
+        "AUPRC": [
+          -0.088601153497116,
+          0.055418882536469274
+        ]
+      }
+    }
+  },
+  "selected_native_umppi_confirmation": {
+    "state": "same_protocol_native_fair_confirmation_complete",
+    "execution_id": "e7f25d1cf3272de9f46e9c1c5b95f2d843383992cb2ed2b6e8f577461794b100",
+    "groups": {
+      "ours": {
+        "ensemble": {
+          "classification": {
+            "rows": 3826,
+            "positives": 1913,
+            "AUROC": 0.8441250868613217,
+            "AUPRC": 0.8371870810860184,
+            "MCC": 0.5233169522561255,
+            "Brier": 0.1851747684023014,
+            "ECE15": 0.1334245830571782,
+            "positive_prediction_rate": 0.46759017250392054,
+            "mean_probability": 0.46854573488235474
+          },
+          "protein": {
+            "full": {
+              "micro": {
+                "rows": 751248,
+                "positives": 28545,
+                "AUROC": 0.9034848738889325,
+                "AUPRC": 0.35071877826125686,
+                "MCC": 0.3330080208911842,
+                "Brier": 0.09862895124097419,
+                "ECE15": 0.020552646858909663,
+                "positive_prediction_rate": 0.15394516857282814,
+                "mean_probability": 0.22284074127674103
+              },
+              "macro_AP": 0.43792056026293485,
+              "macro_AUROC": 0.8606045756835788,
+              "macro_included_rows": 1445,
+              "unannotated_rows": 2381,
+              "single_class_excluded_rows": 0,
+              "observed_residues": 1884742,
+              "original_residues": 1884742,
+              "residue_coverage": 1.0,
+              "annotated_positives_observed": 28545,
+              "annotated_positives_original": 28545,
+              "positive_coverage": 1.0,
+              "coverage_sensitive_recall": 0.7586617621299703
+            },
+            "visible": {
+              "micro": {
+                "rows": 585186,
+                "positives": 26028,
+                "AUROC": 0.900720672713563,
+                "AUPRC": 0.3648349483042319,
+                "MCC": 0.34210692258729214,
+                "Brier": 0.1074800661795908,
+                "ECE15": 0.015316984553250772,
+                "positive_prediction_rate": 0.1721640640753538,
+                "mean_probability": 0.23845842480659485
+              },
+              "macro_AP": 0.45169018505742453,
+              "macro_AUROC": 0.866135733559718,
+              "macro_included_rows": 1342,
+              "unannotated_rows": 2381,
+              "single_class_excluded_rows": 103,
+              "observed_residues": 1505144,
+              "original_residues": 1884742,
+              "residue_coverage": 0.7985941842437851,
+              "annotated_positives_observed": 26028,
+              "annotated_positives_original": 28545,
+              "positive_coverage": 0.911823436678928,
+              "coverage_sensitive_recall": 0.7028201086004554
+            }
+          },
+          "peptide": {
+            "full": {
+              "micro": {
+                "rows": 26531,
+                "positives": 16951,
+                "AUROC": 0.7828180396917113,
+                "AUPRC": 0.8587093685886218,
+                "MCC": 0.3960948228012524,
+                "Brier": 0.17796648165741458,
+                "ECE15": 0.01232165267134911,
+                "positive_prediction_rate": 0.7125626625457012,
+                "mean_probability": 0.6416675448417664
+              },
+              "macro_AP": 0.8398388734809311,
+              "macro_AUROC": 0.7535311502437781,
+              "macro_included_rows": 1205,
+              "unannotated_rows": 2342,
+              "single_class_excluded_rows": 279,
+              "observed_residues": 69540,
+              "original_residues": 69540,
+              "residue_coverage": 1.0,
+              "annotated_positives_observed": 16951,
+              "annotated_positives_original": 16951,
+              "positive_coverage": 1.0,
+              "coverage_sensitive_recall": 0.8473246416140641
+            },
+            "visible": {
+              "micro": {
+                "rows": 26531,
+                "positives": 16951,
+                "AUROC": 0.7828180396917113,
+                "AUPRC": 0.8587093685886218,
+                "MCC": 0.3960948228012524,
+                "Brier": 0.17796648165741458,
+                "ECE15": 0.01232165267134911,
+                "positive_prediction_rate": 0.7125626625457012,
+                "mean_probability": 0.6416675448417664
+              },
+              "macro_AP": 0.8398388734809311,
+              "macro_AUROC": 0.7535311502437781,
+              "macro_included_rows": 1205,
+              "unannotated_rows": 2342,
+              "single_class_excluded_rows": 279,
+              "observed_residues": 69540,
+              "original_residues": 69540,
+              "residue_coverage": 1.0,
+              "annotated_positives_observed": 16951,
+              "annotated_positives_original": 16951,
+              "positive_coverage": 1.0,
+              "coverage_sensitive_recall": 0.8473246416140641
+            }
+          },
+          "length_groups": {
+            "protein_over_510": {
+              "rows": 1112,
+              "positives": 556,
+              "AUROC": 0.8119080275348066,
+              "AUPRC": 0.8005223143420754,
+              "MCC": 0.46201559131533787,
+              "Brier": 0.20840478381338892,
+              "ECE15": 0.147303289110712,
+              "positive_prediction_rate": 0.45863309352517984,
+              "mean_probability": 0.4538818299770355
+            },
+            "protein_at_most_510": {
+              "rows": 2714,
+              "positives": 1357,
+              "AUROC": 0.856223550041299,
+              "AUPRC": 0.8500003379709344,
+              "MCC": 0.5484380663822994,
+              "Brier": 0.17565679598626258,
+              "ECE15": 0.12836941286054004,
+              "positive_prediction_rate": 0.4712601326455416,
+              "mean_probability": 0.4745539724826813
+            }
+          }
+        },
+        "three_seed_summary": {
+          "AUROC": {
+            "mean": 0.8251993609083473,
+            "sample_sd": 0.0052297829478840365
+          },
+          "AUPRC": {
+            "mean": 0.8098143321949258,
+            "sample_sd": 0.011019887494391433
+          },
+          "MCC": {
+            "mean": 0.49498892722014515,
+            "sample_sd": 0.011560839184130176
+          },
+          "Brier": {
+            "mean": 0.23027396461952296,
+            "sample_sd": 0.010971799184965537
+          },
+          "ECE15": {
+            "mean": 0.21705500924082496,
+            "sample_sd": 0.0159603931222952
+          }
+        }
+      },
+      "native": {
+        "ensemble": {
+          "classification": {
+            "rows": 3826,
+            "positives": 1913,
+            "AUROC": 0.7852809989373066,
+            "AUPRC": 0.7792021486604295,
+            "MCC": 0.40766520830764674,
+            "Brier": 0.20156560572144508,
+            "ECE15": 0.09678349263432506,
+            "positive_prediction_rate": 0.47647673810768426,
+            "mean_probability": 0.47310230135917664
+          },
+          "protein": {
+            "full": {
+              "micro": {
+                "rows": 585186,
+                "positives": 26028,
+                "AUROC": 0.9022032725325086,
+                "AUPRC": 0.4817772870328057,
+                "MCC": 0.4597465931422022,
+                "Brier": 0.04584600067170908,
+                "ECE15": 0.011693243695121537,
+                "positive_prediction_rate": 0.06803648754413127,
+                "mean_probability": 0.10040170699357986
+              },
+              "macro_AP": 0.5236811140353164,
+              "macro_AUROC": 0.8770191645463524,
+              "macro_included_rows": 1342,
+              "unannotated_rows": 2381,
+              "single_class_excluded_rows": 103,
+              "observed_residues": 1505144,
+              "original_residues": 1884742,
+              "residue_coverage": 0.7985941842437851,
+              "annotated_positives_observed": 26028,
+              "annotated_positives_original": 28545,
+              "positive_coverage": 0.911823436678928,
+              "coverage_sensitive_recall": 0.5513049570853039
+            },
+            "visible": {
+              "micro": {
+                "rows": 585186,
+                "positives": 26028,
+                "AUROC": 0.9022032725325086,
+                "AUPRC": 0.4817772870328057,
+                "MCC": 0.4597465931422022,
+                "Brier": 0.04584600067170908,
+                "ECE15": 0.011693243695121537,
+                "positive_prediction_rate": 0.06803648754413127,
+                "mean_probability": 0.10040170699357986
+              },
+              "macro_AP": 0.5236811140353164,
+              "macro_AUROC": 0.8770191645463524,
+              "macro_included_rows": 1342,
+              "unannotated_rows": 2381,
+              "single_class_excluded_rows": 103,
+              "observed_residues": 1505144,
+              "original_residues": 1884742,
+              "residue_coverage": 0.7985941842437851,
+              "annotated_positives_observed": 26028,
+              "annotated_positives_original": 28545,
+              "positive_coverage": 0.911823436678928,
+              "coverage_sensitive_recall": 0.5513049570853039
+            }
+          },
+          "peptide": {
+            "full": {
+              "micro": {
+                "rows": 26531,
+                "positives": 16951,
+                "AUROC": 0.8438516815445822,
+                "AUPRC": 0.8948857873946865,
+                "MCC": 0.5253932923792353,
+                "Brier": 0.15688444019323416,
+                "ECE15": 0.04429393719388503,
+                "positive_prediction_rate": 0.6243639516037842,
+                "mean_probability": 0.5933117866516113
+              },
+              "macro_AP": 0.8739307392311351,
+              "macro_AUROC": 0.808282220635485,
+              "macro_included_rows": 1205,
+              "unannotated_rows": 2342,
+              "single_class_excluded_rows": 279,
+              "observed_residues": 69540,
+              "original_residues": 69540,
+              "residue_coverage": 1.0,
+              "annotated_positives_observed": 16951,
+              "annotated_positives_original": 16951,
+              "positive_coverage": 1.0,
+              "coverage_sensitive_recall": 0.8156450946846794
+            },
+            "visible": {
+              "micro": {
+                "rows": 26531,
+                "positives": 16951,
+                "AUROC": 0.8438516815445822,
+                "AUPRC": 0.8948857873946865,
+                "MCC": 0.5253932923792353,
+                "Brier": 0.15688444019323416,
+                "ECE15": 0.04429393719388503,
+                "positive_prediction_rate": 0.6243639516037842,
+                "mean_probability": 0.5933117866516113
+              },
+              "macro_AP": 0.8739307392311351,
+              "macro_AUROC": 0.808282220635485,
+              "macro_included_rows": 1205,
+              "unannotated_rows": 2342,
+              "single_class_excluded_rows": 279,
+              "observed_residues": 69540,
+              "original_residues": 69540,
+              "residue_coverage": 1.0,
+              "annotated_positives_observed": 16951,
+              "annotated_positives_original": 16951,
+              "positive_coverage": 1.0,
+              "coverage_sensitive_recall": 0.8156450946846794
+            }
+          },
+          "length_groups": {
+            "protein_over_510": {
+              "rows": 1112,
+              "positives": 556,
+              "AUROC": 0.7078696754826355,
+              "AUPRC": 0.6949054612916746,
+              "MCC": 0.2952870634613548,
+              "Brier": 0.23413517145664103,
+              "ECE15": 0.11475474087240026,
+              "positive_prediction_rate": 0.4766187050359712,
+              "mean_probability": 0.472614586353302
+            },
+            "protein_at_most_510": {
+              "rows": 2714,
+              "positives": 1357,
+              "AUROC": 0.812433578122446,
+              "AUPRC": 0.8066563005279579,
+              "MCC": 0.45371048362376815,
+              "Brier": 0.1882209641969285,
+              "ECE15": 0.09099459342861668,
+              "positive_prediction_rate": 0.476418570375829,
+              "mean_probability": 0.47330209612846375
+            }
+          }
+        },
+        "three_seed_summary": {
+          "AUROC": {
+            "mean": 0.756000046271387,
+            "sample_sd": 0.004917401395384635
+          },
+          "AUPRC": {
+            "mean": 0.7455304241538743,
+            "sample_sd": 0.0032525523159453117
+          },
+          "MCC": {
+            "mean": 0.36337672364947365,
+            "sample_sd": 0.020176662848109064
+          },
+          "Brier": {
+            "mean": 0.24840766712961146,
+            "sample_sd": 0.017349721003845884
+          },
+          "ECE15": {
+            "mean": 0.20095081420429992,
+            "sample_sd": 0.034092711199337
+          }
+        }
+      }
+    },
+    "per_seed": {
+      "native/seed_42": {
+        "classification": {
+          "rows": 3826,
+          "positives": 1913,
+          "AUROC": 0.7613449835212834,
+          "AUPRC": 0.7492201243701129,
+          "MCC": 0.38378750513435406,
+          "Brier": 0.24863637212872103,
+          "ECE15": 0.20692539828894219,
+          "positive_prediction_rate": 0.4887611082070047,
+          "mean_probability": 0.47825169563293457
+        },
+        "protein": {
+          "full": {
+            "micro": {
+              "rows": 585186,
+              "positives": 26028,
+              "AUROC": 0.8892201710478916,
+              "AUPRC": 0.438868953382937,
+              "MCC": 0.4280368515901022,
+              "Brier": 0.05306190937438584,
+              "ECE15": 0.026760030913322727,
+              "positive_prediction_rate": 0.07799058760804257,
+              "mean_probability": 0.09158120304346085
+            },
+            "macro_AP": 0.4817485222530496,
+            "macro_AUROC": 0.8647713162241356,
+            "macro_included_rows": 1342,
+            "unannotated_rows": 2381,
+            "single_class_excluded_rows": 103,
+            "observed_residues": 1505144,
+            "original_residues": 1884742,
+            "residue_coverage": 0.7985941842437851,
+            "annotated_positives_observed": 26028,
+            "annotated_positives_original": 28545,
+            "positive_coverage": 0.911823436678928,
+            "coverage_sensitive_recall": 0.5562094937817481
+          },
+          "visible": {
+            "micro": {
+              "rows": 585186,
+              "positives": 26028,
+              "AUROC": 0.8892201710478916,
+              "AUPRC": 0.438868953382937,
+              "MCC": 0.4280368515901022,
+              "Brier": 0.05306190937438584,
+              "ECE15": 0.026760030913322727,
+              "positive_prediction_rate": 0.07799058760804257,
+              "mean_probability": 0.09158120304346085
+            },
+            "macro_AP": 0.4817485222530496,
+            "macro_AUROC": 0.8647713162241356,
+            "macro_included_rows": 1342,
+            "unannotated_rows": 2381,
+            "single_class_excluded_rows": 103,
+            "observed_residues": 1505144,
+            "original_residues": 1884742,
+            "residue_coverage": 0.7985941842437851,
+            "annotated_positives_observed": 26028,
+            "annotated_positives_original": 28545,
+            "positive_coverage": 0.911823436678928,
+            "coverage_sensitive_recall": 0.5562094937817481
+          }
+        },
+        "peptide": {
+          "full": {
+            "micro": {
+              "rows": 26531,
+              "positives": 16951,
+              "AUROC": 0.8125534036518621,
+              "AUPRC": 0.871439377011539,
+              "MCC": 0.4320667435054729,
+              "Brier": 0.23439935231432182,
+              "ECE15": 0.18471161875973358,
+              "positive_prediction_rate": 0.47144849421431534,
+              "mean_probability": 0.4672706127166748
+            },
+            "macro_AP": 0.8583978505211136,
+            "macro_AUROC": 0.7790816729000131,
+            "macro_included_rows": 1205,
+            "unannotated_rows": 2342,
+            "single_class_excluded_rows": 279,
+            "observed_residues": 69540,
+            "original_residues": 69540,
+            "residue_coverage": 1.0,
+            "annotated_positives_observed": 16951,
+            "annotated_positives_original": 16951,
+            "positive_coverage": 1.0,
+            "coverage_sensitive_recall": 0.6335909385876939
+          },
+          "visible": {
+            "micro": {
+              "rows": 26531,
+              "positives": 16951,
+              "AUROC": 0.8125534036518621,
+              "AUPRC": 0.871439377011539,
+              "MCC": 0.4320667435054729,
+              "Brier": 0.23439935231432182,
+              "ECE15": 0.18471161875973358,
+              "positive_prediction_rate": 0.47144849421431534,
+              "mean_probability": 0.4672706127166748
+            },
+            "macro_AP": 0.8583978505211136,
+            "macro_AUROC": 0.7790816729000131,
+            "macro_included_rows": 1205,
+            "unannotated_rows": 2342,
+            "single_class_excluded_rows": 279,
+            "observed_residues": 69540,
+            "original_residues": 69540,
+            "residue_coverage": 1.0,
+            "annotated_positives_observed": 16951,
+            "annotated_positives_original": 16951,
+            "positive_coverage": 1.0,
+            "coverage_sensitive_recall": 0.6335909385876939
+          }
+        },
+        "length_groups": {
+          "protein_over_510": {
+            "rows": 1112,
+            "positives": 556,
+            "AUROC": 0.6923037109880441,
+            "AUPRC": 0.686516700174208,
+            "MCC": 0.26623011419696463,
+            "Brier": 0.29106416199681595,
+            "ECE15": 0.25211896382861854,
+            "positive_prediction_rate": 0.4910071942446043,
+            "mean_probability": 0.47607648372650146
+          },
+          "protein_at_most_510": {
+            "rows": 2714,
+            "positives": 1357,
+            "AUROC": 0.7855300364006823,
+            "AUPRC": 0.7703670695272564,
+            "MCC": 0.43196267638223385,
+            "Brier": 0.23125254665586856,
+            "ECE15": 0.18925608060952048,
+            "positive_prediction_rate": 0.48784082535003687,
+            "mean_probability": 0.479142963886261
+          }
+        }
+      },
+      "native/seed_43": {
+        "classification": {
+          "rows": 3826,
+          "positives": 1913,
+          "AUROC": 0.7516678876665531,
+          "AUPRC": 0.7430783831337036,
+          "MCC": 0.36290003904241513,
+          "Brier": 0.2656419050462498,
+          "ECE15": 0.2316613146072274,
+          "positive_prediction_rate": 0.487192890747517,
+          "mean_probability": 0.46932047605514526
+        },
+        "protein": {
+          "full": {
+            "micro": {
+              "rows": 585186,
+              "positives": 26028,
+              "AUROC": 0.8844307649898235,
+              "AUPRC": 0.43874527833138977,
+              "MCC": 0.4305622421514002,
+              "Brier": 0.05023117727200439,
+              "ECE15": 0.026586913923222214,
+              "positive_prediction_rate": 0.07185236830682894,
+              "mean_probability": 0.0844036415219307
+            },
+            "macro_AP": 0.4804363542181902,
+            "macro_AUROC": 0.8617847650634946,
+            "macro_included_rows": 1342,
+            "unannotated_rows": 2381,
+            "single_class_excluded_rows": 103,
+            "observed_residues": 1505144,
+            "original_residues": 1884742,
+            "residue_coverage": 0.7985941842437851,
+            "annotated_positives_observed": 26028,
+            "annotated_positives_original": 28545,
+            "positive_coverage": 0.911823436678928,
+            "coverage_sensitive_recall": 0.5354352776318094
+          },
+          "visible": {
+            "micro": {
+              "rows": 585186,
+              "positives": 26028,
+              "AUROC": 0.8844307649898235,
+              "AUPRC": 0.43874527833138977,
+              "MCC": 0.4305622421514002,
+              "Brier": 0.05023117727200439,
+              "ECE15": 0.026586913923222214,
+              "positive_prediction_rate": 0.07185236830682894,
+              "mean_probability": 0.0844036415219307
+            },
+            "macro_AP": 0.4804363542181902,
+            "macro_AUROC": 0.8617847650634946,
+            "macro_included_rows": 1342,
+            "unannotated_rows": 2381,
+            "single_class_excluded_rows": 103,
+            "observed_residues": 1505144,
+            "original_residues": 1884742,
+            "residue_coverage": 0.7985941842437851,
+            "annotated_positives_observed": 26028,
+            "annotated_positives_original": 28545,
+            "positive_coverage": 0.911823436678928,
+            "coverage_sensitive_recall": 0.5354352776318094
+          }
+        },
+        "peptide": {
+          "full": {
+            "micro": {
+              "rows": 26531,
+              "positives": 16951,
+              "AUROC": 0.823465985526993,
+              "AUPRC": 0.880273065015036,
+              "MCC": 0.49085317810213847,
+              "Brier": 0.18323241036570292,
+              "ECE15": 0.14037645338734683,
+              "positive_prediction_rate": 0.6746824469488523,
+              "mean_probability": 0.6642177104949951
+            },
+            "macro_AP": 0.8656361673413918,
+            "macro_AUROC": 0.790342317113657,
+            "macro_included_rows": 1205,
+            "unannotated_rows": 2342,
+            "single_class_excluded_rows": 279,
+            "observed_residues": 69540,
+            "original_residues": 69540,
+            "residue_coverage": 1.0,
+            "annotated_positives_observed": 16951,
+            "annotated_positives_original": 16951,
+            "positive_coverage": 1.0,
+            "coverage_sensitive_recall": 0.8475606158928677
+          },
+          "visible": {
+            "micro": {
+              "rows": 26531,
+              "positives": 16951,
+              "AUROC": 0.823465985526993,
+              "AUPRC": 0.880273065015036,
+              "MCC": 0.49085317810213847,
+              "Brier": 0.18323241036570292,
+              "ECE15": 0.14037645338734683,
+              "positive_prediction_rate": 0.6746824469488523,
+              "mean_probability": 0.6642177104949951
+            },
+            "macro_AP": 0.8656361673413918,
+            "macro_AUROC": 0.790342317113657,
+            "macro_included_rows": 1205,
+            "unannotated_rows": 2342,
+            "single_class_excluded_rows": 279,
+            "observed_residues": 69540,
+            "original_residues": 69540,
+            "residue_coverage": 1.0,
+            "annotated_positives_observed": 16951,
+            "annotated_positives_original": 16951,
+            "positive_coverage": 1.0,
+            "coverage_sensitive_recall": 0.8475606158928677
+          }
+        },
+        "length_groups": {
+          "protein_over_510": {
+            "rows": 1112,
+            "positives": 556,
+            "AUROC": 0.6871053516898711,
+            "AUPRC": 0.6645636199218543,
+            "MCC": 0.2626052191642802,
+            "Brier": 0.2981343557617402,
+            "ECE15": 0.25154660583185634,
+            "positive_prediction_rate": 0.49460431654676257,
+            "mean_probability": 0.4659860134124756
+          },
+          "protein_at_most_510": {
+            "rows": 2714,
+            "positives": 1357,
+            "AUROC": 0.7735533267551804,
+            "AUPRC": 0.769015229889284,
+            "MCC": 0.4040348790861454,
+            "Brier": 0.2523288596536097,
+            "ECE15": 0.22351380306390073,
+            "positive_prediction_rate": 0.48415622697126015,
+            "mean_probability": 0.4706867039203644
+          }
+        }
+      },
+      "native/seed_44": {
+        "classification": {
+          "rows": 3826,
+          "positives": 1913,
+          "AUROC": 0.7549872676263244,
+          "AUPRC": 0.7442927649578064,
+          "MCC": 0.3434426267716518,
+          "Brier": 0.23094472421386356,
+          "ECE15": 0.1642657297167302,
+          "positive_prediction_rate": 0.5020909566126502,
+          "mean_probability": 0.4717346727848053
+        },
+        "protein": {
+          "full": {
+            "micro": {
+              "rows": 585186,
+              "positives": 26028,
+              "AUROC": 0.8877443337061396,
+              "AUPRC": 0.4080987399030222,
+              "MCC": 0.39706729254626394,
+              "Brier": 0.06299760412107061,
+              "ECE15": 0.013918154588441731,
+              "positive_prediction_rate": 0.09564993010769225,
+              "mean_probability": 0.12522028386592865
+            },
+            "macro_AP": 0.45719019185021764,
+            "macro_AUROC": 0.8593050419368653,
+            "macro_included_rows": 1342,
+            "unannotated_rows": 2381,
+            "single_class_excluded_rows": 103,
+            "observed_residues": 1505144,
+            "original_residues": 1884742,
+            "residue_coverage": 0.7985941842437851,
+            "annotated_positives_observed": 26028,
+            "annotated_positives_original": 28545,
+            "positive_coverage": 0.911823436678928,
+            "coverage_sensitive_recall": 0.5807672096689438
+          },
+          "visible": {
+            "micro": {
+              "rows": 585186,
+              "positives": 26028,
+              "AUROC": 0.8877443337061396,
+              "AUPRC": 0.4080987399030222,
+              "MCC": 0.39706729254626394,
+              "Brier": 0.06299760412107061,
+              "ECE15": 0.013918154588441731,
+              "positive_prediction_rate": 0.09564993010769225,
+              "mean_probability": 0.12522028386592865
+            },
+            "macro_AP": 0.45719019185021764,
+            "macro_AUROC": 0.8593050419368653,
+            "macro_included_rows": 1342,
+            "unannotated_rows": 2381,
+            "single_class_excluded_rows": 103,
+            "observed_residues": 1505144,
+            "original_residues": 1884742,
+            "residue_coverage": 0.7985941842437851,
+            "annotated_positives_observed": 26028,
+            "annotated_positives_original": 28545,
+            "positive_coverage": 0.911823436678928,
+            "coverage_sensitive_recall": 0.5807672096689438
+          }
+        },
+        "peptide": {
+          "full": {
+            "micro": {
+              "rows": 26531,
+              "positives": 16951,
+              "AUROC": 0.8237880885701623,
+              "AUPRC": 0.8820274001820916,
+              "MCC": 0.48624012841897407,
+              "Brier": 0.1701989570674663,
+              "ECE15": 0.0925731019978967,
+              "positive_prediction_rate": 0.6690663751837473,
+              "mean_probability": 0.6484470963478088
+            },
+            "macro_AP": 0.867605139220718,
+            "macro_AUROC": 0.7969613756589363,
+            "macro_included_rows": 1205,
+            "unannotated_rows": 2342,
+            "single_class_excluded_rows": 279,
+            "observed_residues": 69540,
+            "original_residues": 69540,
+            "residue_coverage": 1.0,
+            "annotated_positives_observed": 16951,
+            "annotated_positives_original": 16951,
+            "positive_coverage": 1.0,
+            "coverage_sensitive_recall": 0.8410713232257684
+          },
+          "visible": {
+            "micro": {
+              "rows": 26531,
+              "positives": 16951,
+              "AUROC": 0.8237880885701623,
+              "AUPRC": 0.8820274001820916,
+              "MCC": 0.48624012841897407,
+              "Brier": 0.1701989570674663,
+              "ECE15": 0.0925731019978967,
+              "positive_prediction_rate": 0.6690663751837473,
+              "mean_probability": 0.6484470963478088
+            },
+            "macro_AP": 0.867605139220718,
+            "macro_AUROC": 0.7969613756589363,
+            "macro_included_rows": 1205,
+            "unannotated_rows": 2342,
+            "single_class_excluded_rows": 279,
+            "observed_residues": 69540,
+            "original_residues": 69540,
+            "residue_coverage": 1.0,
+            "annotated_positives_observed": 16951,
+            "annotated_positives_original": 16951,
+            "positive_coverage": 1.0,
+            "coverage_sensitive_recall": 0.8410713232257684
+          }
+        },
+        "length_groups": {
+          "protein_over_510": {
+            "rows": 1112,
+            "positives": 556,
+            "AUROC": 0.6654676258992805,
+            "AUPRC": 0.6562863597056777,
+            "MCC": 0.20698222099079255,
+            "Brier": 0.265669279010783,
+            "ECE15": 0.18720715358960538,
+            "positive_prediction_rate": 0.5188848920863309,
+            "mean_probability": 0.4757813513278961
+          },
+          "protein_at_most_510": {
+            "rows": 2714,
+            "positives": 1357,
+            "AUROC": 0.7858526084621403,
+            "AUPRC": 0.773110173176857,
+            "MCC": 0.39942879357912653,
+            "Brier": 0.21671712475396146,
+            "ECE15": 0.1548660116417055,
+            "positive_prediction_rate": 0.4952100221075903,
+            "mean_probability": 0.4700765907764435
+          }
+        }
+      },
+      "ours/seed_42": {
+        "classification": {
+          "rows": 3826,
+          "positives": 1913,
+          "AUROC": 0.8191620379339752,
+          "AUPRC": 0.7978703461320054,
+          "MCC": 0.48277462646460884,
+          "Brier": 0.2405761160439432,
+          "ECE15": 0.2305536073380843,
+          "positive_prediction_rate": 0.4628855201254574,
+          "mean_probability": 0.463868111371994
+        },
+        "protein": {
+          "full": {
+            "micro": {
+              "rows": 751248,
+              "positives": 28545,
+              "AUROC": 0.8987470486481677,
+              "AUPRC": 0.3459246485076455,
+              "MCC": 0.32820716363571406,
+              "Brier": 0.09755348844350961,
+              "ECE15": 0.008243488342438203,
+              "positive_prediction_rate": 0.1531172129576385,
+              "mean_probability": 0.20892250537872314
+            },
+            "macro_AP": 0.4284189113938847,
+            "macro_AUROC": 0.8575733543386708,
+            "macro_included_rows": 1445,
+            "unannotated_rows": 2381,
+            "single_class_excluded_rows": 0,
+            "observed_residues": 1884742,
+            "original_residues": 1884742,
+            "residue_coverage": 1.0,
+            "annotated_positives_observed": 28545,
+            "annotated_positives_original": 28545,
+            "positive_coverage": 1.0,
+            "coverage_sensitive_recall": 0.7478017165878438
+          },
+          "visible": {
+            "micro": {
+              "rows": 585186,
+              "positives": 26028,
+              "AUROC": 0.8957373229157333,
+              "AUPRC": 0.36325714481737575,
+              "MCC": 0.33645663169603685,
+              "Brier": 0.10678964622662905,
+              "ECE15": 0.009702331886342097,
+              "positive_prediction_rate": 0.17146855871466507,
+              "mean_probability": 0.2252681404352188
+            },
+            "macro_AP": 0.4437356794346119,
+            "macro_AUROC": 0.861597651747652,
+            "macro_included_rows": 1342,
+            "unannotated_rows": 2381,
+            "single_class_excluded_rows": 103,
+            "observed_residues": 1505144,
+            "original_residues": 1884742,
+            "residue_coverage": 0.7985941842437851,
+            "annotated_positives_observed": 26028,
+            "annotated_positives_original": 28545,
+            "positive_coverage": 0.911823436678928,
+            "coverage_sensitive_recall": 0.692310387108075
+          }
+        },
+        "peptide": {
+          "full": {
+            "micro": {
+              "rows": 26531,
+              "positives": 16951,
+              "AUROC": 0.7794397464434206,
+              "AUPRC": 0.8539589121454016,
+              "MCC": 0.40124184974763616,
+              "Brier": 0.1799825548447108,
+              "ECE15": 0.022080762504673095,
+              "positive_prediction_rate": 0.6891937733217746,
+              "mean_probability": 0.632127583026886
+            },
+            "macro_AP": 0.8352361867881934,
+            "macro_AUROC": 0.7461245791903778,
+            "macro_included_rows": 1205,
+            "unannotated_rows": 2342,
+            "single_class_excluded_rows": 279,
+            "observed_residues": 69540,
+            "original_residues": 69540,
+            "residue_coverage": 1.0,
+            "annotated_positives_observed": 16951,
+            "annotated_positives_original": 16951,
+            "positive_coverage": 1.0,
+            "coverage_sensitive_recall": 0.8288006607279806
+          },
+          "visible": {
+            "micro": {
+              "rows": 26531,
+              "positives": 16951,
+              "AUROC": 0.7794397464434206,
+              "AUPRC": 0.8539589121454016,
+              "MCC": 0.40124184974763616,
+              "Brier": 0.1799825548447108,
+              "ECE15": 0.022080762504673095,
+              "positive_prediction_rate": 0.6891937733217746,
+              "mean_probability": 0.632127583026886
+            },
+            "macro_AP": 0.8352361867881934,
+            "macro_AUROC": 0.7461245791903778,
+            "macro_included_rows": 1205,
+            "unannotated_rows": 2342,
+            "single_class_excluded_rows": 279,
+            "observed_residues": 69540,
+            "original_residues": 69540,
+            "residue_coverage": 1.0,
+            "annotated_positives_observed": 16951,
+            "annotated_positives_original": 16951,
+            "positive_coverage": 1.0,
+            "coverage_sensitive_recall": 0.8288006607279806
+          }
+        },
+        "length_groups": {
+          "protein_over_510": {
+            "rows": 1112,
+            "positives": 556,
+            "AUROC": 0.7931234149371151,
+            "AUPRC": 0.7762007203731586,
+            "MCC": 0.42753950714201583,
+            "Brier": 0.2674795995277791,
+            "ECE15": 0.26195996351164885,
+            "positive_prediction_rate": 0.4613309352517986,
+            "mean_probability": 0.46240800619125366
+          },
+          "protein_at_most_510": {
+            "rows": 2714,
+            "positives": 1357,
+            "AUROC": 0.8289387867923576,
+            "AUPRC": 0.806180179258463,
+            "MCC": 0.5053998325317376,
+            "Brier": 0.2295530233269109,
+            "ECE15": 0.21884908325635252,
+            "positive_prediction_rate": 0.46352247605011054,
+            "mean_probability": 0.4644663333892822
+          }
+        }
+      },
+      "ours/seed_43": {
+        "classification": {
+          "rows": 3826,
+          "positives": 1913,
+          "AUROC": 0.828334976058656,
+          "AUPRC": 0.8195868275728682,
+          "MCC": 0.4964311933087483,
+          "Brier": 0.2315087822963734,
+          "ECE15": 0.22117194393138515,
+          "positive_prediction_rate": 0.4811813904861474,
+          "mean_probability": 0.4798998534679413
+        },
+        "protein": {
+          "full": {
+            "micro": {
+              "rows": 751248,
+              "positives": 28545,
+              "AUROC": 0.8988228743428136,
+              "AUPRC": 0.32854864004976425,
+              "MCC": 0.32280552228733267,
+              "Brier": 0.10324284350273998,
+              "ECE15": 0.010632255668552866,
+              "positive_prediction_rate": 0.16082971269141483,
+              "mean_probability": 0.21898102760314941
+            },
+            "macro_AP": 0.41756441820187834,
+            "macro_AUROC": 0.8573266913112289,
+            "macro_included_rows": 1445,
+            "unannotated_rows": 2381,
+            "single_class_excluded_rows": 0,
+            "observed_residues": 1884742,
+            "original_residues": 1884742,
+            "residue_coverage": 1.0,
+            "annotated_positives_observed": 28545,
+            "annotated_positives_original": 28545,
+            "positive_coverage": 1.0,
+            "coverage_sensitive_recall": 0.757540725170783
+          },
+          "visible": {
+            "micro": {
+              "rows": 585186,
+              "positives": 26028,
+              "AUROC": 0.8964598272585039,
+              "AUPRC": 0.3445187259999706,
+              "MCC": 0.33319628529650275,
+              "Brier": 0.11216617201792613,
+              "ECE15": 0.013208357710157978,
+              "positive_prediction_rate": 0.17867481450342285,
+              "mean_probability": 0.23432381451129913
+            },
+            "macro_AP": 0.43476553244486005,
+            "macro_AUROC": 0.8627071679248091,
+            "macro_included_rows": 1342,
+            "unannotated_rows": 2381,
+            "single_class_excluded_rows": 103,
+            "observed_residues": 1505144,
+            "original_residues": 1884742,
+            "residue_coverage": 0.7985941842437851,
+            "annotated_positives_observed": 26028,
+            "annotated_positives_original": 28545,
+            "positive_coverage": 0.911823436678928,
+            "coverage_sensitive_recall": 0.7023646873357856
+          }
+        },
+        "peptide": {
+          "full": {
+            "micro": {
+              "rows": 26531,
+              "positives": 16951,
+              "AUROC": 0.7789833283433066,
+              "AUPRC": 0.8563225628598377,
+              "MCC": 0.40281941290747453,
+              "Brier": 0.1803663770815347,
+              "ECE15": 0.021620295451789222,
+              "positive_prediction_rate": 0.6834646262862312,
+              "mean_probability": 0.627442479133606
+            },
+            "macro_AP": 0.8411806409489732,
+            "macro_AUROC": 0.7533992266206051,
+            "macro_included_rows": 1205,
+            "unannotated_rows": 2342,
+            "single_class_excluded_rows": 279,
+            "observed_residues": 69540,
+            "original_residues": 69540,
+            "residue_coverage": 1.0,
+            "annotated_positives_observed": 16951,
+            "annotated_positives_original": 16951,
+            "positive_coverage": 1.0,
+            "coverage_sensitive_recall": 0.8243171494307121
+          },
+          "visible": {
+            "micro": {
+              "rows": 26531,
+              "positives": 16951,
+              "AUROC": 0.7789833283433066,
+              "AUPRC": 0.8563225628598377,
+              "MCC": 0.40281941290747453,
+              "Brier": 0.1803663770815347,
+              "ECE15": 0.021620295451789222,
+              "positive_prediction_rate": 0.6834646262862312,
+              "mean_probability": 0.627442479133606
+            },
+            "macro_AP": 0.8411806409489732,
+            "macro_AUROC": 0.7533992266206051,
+            "macro_included_rows": 1205,
+            "unannotated_rows": 2342,
+            "single_class_excluded_rows": 279,
+            "observed_residues": 69540,
+            "original_residues": 69540,
+            "residue_coverage": 1.0,
+            "annotated_positives_observed": 16951,
+            "annotated_positives_original": 16951,
+            "positive_coverage": 1.0,
+            "coverage_sensitive_recall": 0.8243171494307121
+          }
+        },
+        "length_groups": {
+          "protein_over_510": {
+            "rows": 1112,
+            "positives": 556,
+            "AUROC": 0.7919799052844055,
+            "AUPRC": 0.7835243439908555,
+            "MCC": 0.414209189801324,
+            "Brier": 0.2701614788966971,
+            "ECE15": 0.2569830836259204,
+            "positive_prediction_rate": 0.44694244604316546,
+            "mean_probability": 0.44672122597694397
+          },
+          "protein_at_most_510": {
+            "rows": 2714,
+            "positives": 1357,
+            "AUROC": 0.8417762316523564,
+            "AUPRC": 0.8324841149701083,
+            "MCC": 0.5306065154556663,
+            "Brier": 0.21567171574531963,
+            "ECE15": 0.2073304240722909,
+            "positive_prediction_rate": 0.4952100221075903,
+            "mean_probability": 0.49349403381347656
+          }
+        }
+      },
+      "ours/seed_44": {
+        "classification": {
+          "rows": 3826,
+          "positives": 1913,
+          "AUROC": 0.8281010687324107,
+          "AUPRC": 0.811985822879904,
+          "MCC": 0.5057609618870783,
+          "Brier": 0.21873699551825226,
+          "ECE15": 0.19943947645300544,
+          "positive_prediction_rate": 0.46393099843178254,
+          "mean_probability": 0.4618692696094513
+        },
+        "protein": {
+          "full": {
+            "micro": {
+              "rows": 751248,
+              "positives": 28545,
+              "AUROC": 0.8781550160262322,
+              "AUPRC": 0.2772429811938422,
+              "MCC": 0.28329420228903146,
+              "Brier": 0.11691348430368621,
+              "ECE15": 0.009125730645335929,
+              "positive_prediction_rate": 0.1827252784699593,
+              "mean_probability": 0.24061869084835052
+            },
+            "macro_AP": 0.37771755557063347,
+            "macro_AUROC": 0.8367323733065457,
+            "macro_included_rows": 1445,
+            "unannotated_rows": 2381,
+            "single_class_excluded_rows": 0,
+            "observed_residues": 1884742,
+            "original_residues": 1884742,
+            "residue_coverage": 1.0,
+            "annotated_positives_observed": 28545,
+            "annotated_positives_original": 28545,
+            "positive_coverage": 1.0,
+            "coverage_sensitive_recall": 0.7335785601681556
+          },
+          "visible": {
+            "micro": {
+              "rows": 585186,
+              "positives": 26028,
+              "AUROC": 0.8749612400624632,
+              "AUPRC": 0.29328114400526234,
+              "MCC": 0.29312011360986323,
+              "Brier": 0.12598508633122296,
+              "ECE15": 0.017882505044177766,
+              "positive_prediction_rate": 0.2003944045141203,
+              "mean_probability": 0.2557833790779114
+            },
+            "macro_AP": 0.39136805550180714,
+            "macro_AUROC": 0.8418015983392684,
+            "macro_included_rows": 1342,
+            "unannotated_rows": 2381,
+            "single_class_excluded_rows": 103,
+            "observed_residues": 1505144,
+            "original_residues": 1884742,
+            "residue_coverage": 0.7985941842437851,
+            "annotated_positives_observed": 26028,
+            "annotated_positives_original": 28545,
+            "positive_coverage": 0.911823436678928,
+            "coverage_sensitive_recall": 0.6786127167630058
+          }
+        },
+        "peptide": {
+          "full": {
+            "micro": {
+              "rows": 26531,
+              "positives": 16951,
+              "AUROC": 0.740586803126142,
+              "AUPRC": 0.8231255798467153,
+              "MCC": 0.33664668340727055,
+              "Brier": 0.19668244102150967,
+              "ECE15": 0.05649100737792602,
+              "positive_prediction_rate": 0.7306923975726508,
+              "mean_probability": 0.6654325127601624
+            },
+            "macro_AP": 0.8106158637179158,
+            "macro_AUROC": 0.7088356093287088,
+            "macro_included_rows": 1205,
+            "unannotated_rows": 2342,
+            "single_class_excluded_rows": 279,
+            "observed_residues": 69540,
+            "original_residues": 69540,
+            "residue_coverage": 1.0,
+            "annotated_positives_observed": 16951,
+            "annotated_positives_original": 16951,
+            "positive_coverage": 1.0,
+            "coverage_sensitive_recall": 0.8429591174561972
+          },
+          "visible": {
+            "micro": {
+              "rows": 26531,
+              "positives": 16951,
+              "AUROC": 0.740586803126142,
+              "AUPRC": 0.8231255798467153,
+              "MCC": 0.33664668340727055,
+              "Brier": 0.19668244102150967,
+              "ECE15": 0.05649100737792602,
+              "positive_prediction_rate": 0.7306923975726508,
+              "mean_probability": 0.6654325127601624
+            },
+            "macro_AP": 0.8106158637179158,
+            "macro_AUROC": 0.7088356093287088,
+            "macro_included_rows": 1205,
+            "unannotated_rows": 2342,
+            "single_class_excluded_rows": 279,
+            "observed_residues": 69540,
+            "original_residues": 69540,
+            "residue_coverage": 1.0,
+            "annotated_positives_observed": 16951,
+            "annotated_positives_original": 16951,
+            "positive_coverage": 1.0,
+            "coverage_sensitive_recall": 0.8429591174561972
+          }
+        },
+        "length_groups": {
+          "protein_over_510": {
+            "rows": 1112,
+            "positives": 556,
+            "AUROC": 0.8010713731173335,
+            "AUPRC": 0.7835988525508493,
+            "MCC": 0.4455791487935777,
+            "Brier": 0.24379601913538076,
+            "ECE15": 0.2263768644427224,
+            "positive_prediction_rate": 0.4613309352517986,
+            "mean_probability": 0.45251625776290894
+          },
+          "protein_at_most_510": {
+            "rows": 2714,
+            "positives": 1357,
+            "AUROC": 0.8386186638891439,
+            "AUPRC": 0.822980388521592,
+            "MCC": 0.5304097010600338,
+            "Brier": 0.20846962843562633,
+            "ECE15": 0.18840247662786005,
+            "positive_prediction_rate": 0.46499631540162123,
+            "mean_probability": 0.4657014310359955
+          }
+        }
+      }
+    },
+    "same_seed_classification_differences": {
+      "42": {
+        "AUROC": 0.057817054412691804,
+        "AUPRC": 0.04865022176189249,
+        "MCC": 0.09898712133025478,
+        "Brier": -0.00806025608477784,
+        "ECE15": 0.023628209049142118
+      },
+      "43": {
+        "AUROC": 0.0766670883921029,
+        "AUPRC": 0.0765084444391646,
+        "MCC": 0.13353115426633316,
+        "Brier": -0.0341331227498764,
+        "ECE15": -0.010489370675842241
+      },
+      "44": {
+        "AUROC": 0.07311380110608634,
+        "AUPRC": 0.06769305792209757,
+        "MCC": 0.16231833511542648,
+        "Brier": -0.012207728695611292,
+        "ECE15": 0.03517374673627524
+      }
+    },
+    "ensemble_ours_minus_native_classification": {
+      "AUROC": 0.058844087924015076,
+      "AUPRC": 0.057984932425588886,
+      "MCC": 0.11565174394847877,
+      "Brier": -0.016390837319143675,
+      "ECE15": 0.03664109042285313
+    },
+    "fixed_model_paired_bootstrap": {
+      "attempts": 2000,
+      "valid_bootstrap_replicates": 2000,
+      "skipped_single_class_replicates": 0,
+      "clusters": 797,
+      "seed": 20261029,
+      "paired_delta_intervals": {
+        "AUROC": [
+          0.04173010000876042,
+          0.07813469357452558
+        ],
+        "AUPRC": [
+          0.03894371815277861,
+          0.07927121627284386
+        ]
+      }
+    },
+    "limits": [
+      "Native selected ONLY by frozen inner rule, outer AUROC selects each unique checkpoint; no further selection.",
+      "This protocol has project-wide historical cross-protocol exposure; not wholly research-unseen.",
+      "Three-seed ensembles and per-seed SD are distinct from five-fold ensembles and fold SD.",
+      "Native support679/50; no probabilities outside that support; no final-score-driven tuning.",
+      "Secondary intervals unadjusted; fixed-model bootstrap is not retraining uncertainty."
+    ],
+    "site_scope_note": "Native full field means full supported679/50, not entire protein; compare visible scopes to visible. Our full scope is reported separately.",
+    "calibration": "raw only, no new fitting"
+  },
+  "selected_native_outer_development": {
+    "execution_id": "0bc7fe2edaf567c72b48950db0963cc55c4aae5d8e00c0b4bfbd30b876c50e9e",
+    "selection": {
+      "rule_id": "d54d5bb08962d2401769b89736e23aaeb7e7260c5af0546b129c3d667047305a",
+      "rule_sha256": "8a5ed1be3baf7473acde8cb8318de8c2328a97c4da60d1c8550643a3a3a54c53",
+      "winner": "umppi_inner_lr1e4_wd1e2_ep30",
+      "means": {
+        "umppi_inner_lr1e3_wd1e2_ep30": {
+          "AUROC": 0.6676940773784474,
+          "AUPRC": 0.663844952795781
+        },
+        "umppi_inner_lr1e4_wd1e2_ep30": {
+          "AUROC": 0.682839126897287,
+          "AUPRC": 0.6745197792924594
+        },
+        "umppi_inner_lr1e5_wd1e2_ep30": {
+          "AUROC": 0.6704839659961283,
+          "AUPRC": 0.6573117762248099
+        },
+        "umppi_inner_lr1e5_wd1e5_literal_ep30": {
+          "AUROC": 0.6759116797127066,
+          "AUPRC": 0.6616658668521357
+        }
+      },
+      "all_candidates": {
+        "umppi_inner_lr1e3_wd1e2_ep30": [
+          {
+            "seed": 42,
+            "AUROC": 0.6597159330022726,
+            "AUPRC": 0.653131349331714,
+            "epochs": 30,
+            "learning_rate": 0.001,
+            "weight_decay": 0.01
+          },
+          {
+            "seed": 43,
+            "AUROC": 0.7320890497432876,
+            "AUPRC": 0.7177682382077812,
+            "epochs": 30,
+            "learning_rate": 0.001,
+            "weight_decay": 0.01
+          },
+          {
+            "seed": 44,
+            "AUROC": 0.611277249389782,
+            "AUPRC": 0.6206352708478478,
+            "epochs": 30,
+            "learning_rate": 0.001,
+            "weight_decay": 0.01
+          }
+        ],
+        "umppi_inner_lr1e4_wd1e2_ep30": [
+          {
+            "seed": 42,
+            "AUROC": 0.6785556771315546,
+            "AUPRC": 0.6723118084961458,
+            "epochs": 30,
+            "learning_rate": 0.0001,
+            "weight_decay": 0.01
+          },
+          {
+            "seed": 43,
+            "AUROC": 0.6790085009679321,
+            "AUPRC": 0.6760101385941504,
+            "epochs": 30,
+            "learning_rate": 0.0001,
+            "weight_decay": 0.01
+          },
+          {
+            "seed": 44,
+            "AUROC": 0.6909532025923744,
+            "AUPRC": 0.6752373907870821,
+            "epochs": 30,
+            "learning_rate": 0.0001,
+            "weight_decay": 0.01
+          }
+        ],
+        "umppi_inner_lr1e5_wd1e2_ep30": [
+          {
+            "seed": 42,
+            "AUROC": 0.6629593468563253,
+            "AUPRC": 0.6582059079839007,
+            "epochs": 60,
+            "learning_rate": 1e-05,
+            "weight_decay": 0.01
+          },
+          {
+            "seed": 43,
+            "AUROC": 0.6765684706674522,
+            "AUPRC": 0.6610950925907992,
+            "epochs": 60,
+            "learning_rate": 1e-05,
+            "weight_decay": 0.01
+          },
+          {
+            "seed": 44,
+            "AUROC": 0.6719240804646073,
+            "AUPRC": 0.6526343280997298,
+            "epochs": 60,
+            "learning_rate": 1e-05,
+            "weight_decay": 0.01
+          }
+        ],
+        "umppi_inner_lr1e5_wd1e5_literal_ep30": [
+          {
+            "seed": 42,
+            "AUROC": 0.6934980220520159,
+            "AUPRC": 0.6805432598498868,
+            "epochs": 60,
+            "learning_rate": 1e-05,
+            "weight_decay": 1e-05
+          },
+          {
+            "seed": 43,
+            "AUROC": 0.6799259321605925,
+            "AUPRC": 0.663136864104605,
+            "epochs": 60,
+            "learning_rate": 1e-05,
+            "weight_decay": 1e-05
+          },
+          {
+            "seed": 44,
+            "AUROC": 0.6543110849255114,
+            "AUPRC": 0.6413174766019153,
+            "epochs": 60,
+            "learning_rate": 1e-05,
+            "weight_decay": 1e-05
+          }
+        ]
+      },
+      "inputs": {
+        "umppi_inner_lr1e3_wd1e2_ep30/seed_42/fold_1": {
+          "root": "/home/zeng/PPI_v3/训练结果/实验记录/UMPPI同协议复现/StageB_内层单因子对照/修订版_v2/参照收敛核查/study/umppi_inner_lr1e3_wd1e2_ep30/seed_42/fold_1",
+          "history_sha256": "4e370ad8a405f67bb2b5c77c11d64fb81f424ea0559d9bbee1cbce78a50d1f32",
+          "best_sha256": "608c9a92f377a978a161ff8c6f135f40d41bcbf78e2d1d0ad305b11d4d704d04"
+        },
+        "umppi_inner_lr1e4_wd1e2_ep30/seed_42/fold_1": {
+          "root": "/home/zeng/PPI_v3/训练结果/实验记录/UMPPI同协议复现/StageB_内层单因子对照/修订版_v2/参照收敛核查/study/umppi_inner_lr1e4_wd1e2_ep30/seed_42/fold_1",
+          "history_sha256": "40801b761f3446ce1718ddd89a9daa7b9987506efa4a47e4336b0c18631c35b8",
+          "best_sha256": "324b61e90c693c7b38961129c43e5b6d32da8766ac4bdae72a88b557d7a4b9b0"
+        },
+        "umppi_inner_lr1e5_wd1e2_ep30/seed_42/fold_1": {
+          "root": "/home/zeng/PPI_v3/训练结果/实验记录/UMPPI同协议复现/StageB_内层单因子对照/修订版_v2/参照收敛核查_1e5延长60轮/study/umppi_inner_lr1e5_wd1e2_ep30/seed_42/fold_1",
+          "history_sha256": "2b520026927de42798a0e8765788e47a5d3fb5899c7299f3f9d48c8bb7dafe84",
+          "best_sha256": "ccd9432fe66be6fb5bda5d870178e758db4d3f880fad306dda44d181781c83af"
+        },
+        "umppi_inner_lr1e5_wd1e5_literal_ep30/seed_42/fold_1": {
+          "root": "/home/zeng/PPI_v3/训练结果/实验记录/UMPPI同协议复现/StageB_内层单因子对照/修订版_v2/参照收敛核查_1e5延长60轮/study/umppi_inner_lr1e5_wd1e5_literal_ep30/seed_42/fold_1",
+          "history_sha256": "2dcdc528c4c5c37005b21659f020631f36e1f942ec667dec7d7d89e8f859cfa6",
+          "best_sha256": "74c02cfc8785b7cfa5cc8381979ceaae5eb42f70afb93e78090a23328c276535"
+        },
+        "umppi_inner_lr1e3_wd1e2_ep30/seed_43/fold_1": {
+          "root": "/home/zeng/PPI_v3/训练结果/实验记录/UMPPI同协议复现/StageB_内层单因子对照/修订版_v2/参照收敛核查/study/umppi_inner_lr1e3_wd1e2_ep30/seed_43/fold_1",
+          "history_sha256": "0b2d5e65b83a553948c19fd702f9afe815152e31ebd4e2163d7d8bbe024afcf8",
+          "best_sha256": "56351d8b5e413f0b5d305375423437058e95dcb1a65c0cf8177ad3e36f4fdbe2"
+        },
+        "umppi_inner_lr1e4_wd1e2_ep30/seed_43/fold_1": {
+          "root": "/home/zeng/PPI_v3/训练结果/实验记录/UMPPI同协议复现/StageB_内层单因子对照/修订版_v2/参照收敛核查/study/umppi_inner_lr1e4_wd1e2_ep30/seed_43/fold_1",
+          "history_sha256": "6cc9339281b4443a42de250b1d42495b2697b1798e702124af9700625b499045",
+          "best_sha256": "cea63d24c05a853224bb8b05a8fbf24d9490dd0dfa0eb325a83690c218528b0b"
+        },
+        "umppi_inner_lr1e5_wd1e2_ep30/seed_43/fold_1": {
+          "root": "/home/zeng/PPI_v3/训练结果/实验记录/UMPPI同协议复现/StageB_内层单因子对照/修订版_v2/参照收敛核查_1e5延长60轮/study/umppi_inner_lr1e5_wd1e2_ep30/seed_43/fold_1",
+          "history_sha256": "e85488bef88587434e1be73feb8549ff19dedb14ea141a9193dc219e5c1def1f",
+          "best_sha256": "31a38fe7cfc36896f3b82720b312615b03816697807a069fd8db23aeb5a885fc"
+        },
+        "umppi_inner_lr1e5_wd1e5_literal_ep30/seed_43/fold_1": {
+          "root": "/home/zeng/PPI_v3/训练结果/实验记录/UMPPI同协议复现/StageB_内层单因子对照/修订版_v2/参照收敛核查_1e5延长60轮/study/umppi_inner_lr1e5_wd1e5_literal_ep30/seed_43/fold_1",
+          "history_sha256": "b9cacca12c5c0fd152d942c9a6135f4818934c32016f12863efdcbf4b0eb9963",
+          "best_sha256": "f5b72de2f259a6746a83286b1981ae19fbf7617c56ec940de2c82e65527d7a85"
+        },
+        "umppi_inner_lr1e3_wd1e2_ep30/seed_44/fold_1": {
+          "root": "/home/zeng/PPI_v3/训练结果/实验记录/UMPPI同协议复现/StageB_内层单因子对照/修订版_v2/参照收敛核查/study/umppi_inner_lr1e3_wd1e2_ep30/seed_44/fold_1",
+          "history_sha256": "6ef49944b34bf99765f4055f9d1c7511684da202a8de83069ae06a3c0d0229f9",
+          "best_sha256": "e8577b46928ac6ba62fad738e772bfcfc059cec467ee7180461f079f35fc808f"
+        },
+        "umppi_inner_lr1e4_wd1e2_ep30/seed_44/fold_1": {
+          "root": "/home/zeng/PPI_v3/训练结果/实验记录/UMPPI同协议复现/StageB_内层单因子对照/修订版_v2/参照收敛核查/study/umppi_inner_lr1e4_wd1e2_ep30/seed_44/fold_1",
+          "history_sha256": "740179a85d31e875a7cccaa22e774cbb60fd9691d8169cab8dd0fd1a3745305a",
+          "best_sha256": "35dee1857cfa27e633734f27e650d51961196f207c735e6306bb35a6995ba440"
+        },
+        "umppi_inner_lr1e5_wd1e2_ep30/seed_44/fold_1": {
+          "root": "/home/zeng/PPI_v3/训练结果/实验记录/UMPPI同协议复现/StageB_内层单因子对照/修订版_v2/参照收敛核查_1e5延长60轮/study/umppi_inner_lr1e5_wd1e2_ep30/seed_44/fold_1",
+          "history_sha256": "63aa05874b7f5280b191a0e1f16feaf779517f066daba51ad950b2b1fe6486cb",
+          "best_sha256": "56ebc576ca4af018c2fc78f89f3770ba99f799b7f2b75a9f93c055d2c399ec47"
+        },
+        "umppi_inner_lr1e5_wd1e5_literal_ep30/seed_44/fold_1": {
+          "root": "/home/zeng/PPI_v3/训练结果/实验记录/UMPPI同协议复现/StageB_内层单因子对照/修订版_v2/参照收敛核查_1e5延长60轮/study/umppi_inner_lr1e5_wd1e5_literal_ep30/seed_44/fold_1",
+          "history_sha256": "2cb9c40eb6fb2427635a4c2e2087c2ecc94206166a2d3a893428762abf8d3c96",
+          "best_sha256": "0189b840776e5f4418c9e8326f91f55424e9c58c494294270c891cb0d30458cd"
+        }
+      },
+      "epochs": 30,
+      "learning_rate": 0.0001,
+      "weight_decay": 0.01,
+      "selection_uses_inner_only": true
+    },
+    "seeds": {
+      "42": {
+        "best_epoch": 27,
+        "metrics": {
+          "model_family": "umppi",
+          "split": "validation",
+          "rows": 2756,
+          "binary": {
+            "AUROC": 0.7446026192226592,
+            "AUPRC": 0.7401787639999986,
+            "MCC": 0.3570767983304796,
+            "BalancedAccuracy": 0.6785195936139332,
+            "BCE": 1.1001592541953955,
+            "Brier": 0.26098607371045457,
+            "ECE15": 0.2184280286966039
+          },
+          "protein_length_groups": {
+            "protein_at_most_510": {
+              "rows": 1906,
+              "positives": 953,
+              "metrics": {
+                "AUROC": 0.7566760514374996,
+                "AUPRC": 0.7541370670479208,
+                "MCC": 0.38304238361333554,
+                "BalancedAccuracy": 0.6915005246589717,
+                "BCE": 1.0917678746402626
+              }
+            },
+            "protein_over_510": {
+              "rows": 850,
+              "positives": 425,
+              "metrics": {
+                "AUROC": 0.7139321799307957,
+                "AUPRC": 0.7019229676526073,
+                "MCC": 0.29885331281768707,
+                "BalancedAccuracy": 0.6494117647058824,
+                "BCE": 1.1189756888213758
+              }
+            }
+          },
+          "sites": {
+            "has_protein_site_annotations": true,
+            "has_peptide_site_annotations": true,
+            "annotated_protein_pairs": 975,
+            "annotated_peptide_pairs": 1011,
+            "common_visible_679_50": {
+              "protein": {
+                "micro": {
+                  "AUROC": 0.8908689062464114,
+                  "AUPRC": 0.40032884761478404,
+                  "MCC": 0.39562976522004784,
+                  "BalancedAccuracy": 0.7575153262247749,
+                  "BCE": 0.17815386877711012,
+                  "Brier": 0.049528481352735264,
+                  "ECE15": 0.022796648869876673
+                },
+                "macro": {
+                  "AUROC": 0.8641316221729682,
+                  "AUPRC": 0.47620527436055754,
+                  "MCC": 0.39907624202981445,
+                  "BalancedAccuracy": 0.7573357852139672,
+                  "BCE": 0.22177027241937225,
+                  "evaluated_two_class_sequences": 905,
+                  "excluded_single_class_sequences": 70,
+                  "excluded_all_positive_sequences": 0,
+                  "excluded_all_negative_sequences": 70,
+                  "excluded_empty_sequences": 0,
+                  "single_class_policy": "Excluded from macro AUROC/AUPRC/MCC/BalancedAccuracy; included in macro BCE and pooled micro metrics."
+                },
+                "coverage": {
+                  "annotated_sequences": 975,
+                  "total_full_residues": 500249,
+                  "total_full_positives": 17299,
+                  "total_full_negatives": 482950,
+                  "visible_residues": 389602,
+                  "visible_positives": 15643,
+                  "visible_negatives": 373959,
+                  "unsupported_truncated_residues": 110647,
+                  "unsupported_truncated_positives": 1656,
+                  "unsupported_truncated_negatives": 108991,
+                  "residue_coverage": 0.7788161495575203,
+                  "true_binding_site_coverage": 0.9042719232325568,
+                  "visible_recall_at_0_5": 0.5645975835837116,
+                  "coverage_sensitive_recall_at_0_5": 0.5105497427596971,
+                  "unpredicted_region_policy": "Residues beyond max_len are marked unsupported/unpredicted; never padded with 0 for AUROC/AUPRC. Coverage-sensitive recall counts unsupported true binding sites as undetected (false negative) at threshold 0.5."
+                }
+              },
+              "peptide": {
+                "micro": {
+                  "AUROC": 0.813188141279251,
+                  "AUPRC": 0.8646701558956735,
+                  "MCC": 0.43357434897347485,
+                  "BalancedAccuracy": 0.7228519050909953,
+                  "BCE": 0.8829502554658621,
+                  "Brier": 0.23521100268820969,
+                  "ECE15": 0.18477758758417617
+                },
+                "macro": {
+                  "AUROC": 0.7854671592875924,
+                  "AUPRC": 0.8603699525002444,
+                  "MCC": 0.38900999533802627,
+                  "BalancedAccuracy": 0.7016878980924294,
+                  "BCE": 0.857660181046088,
+                  "evaluated_two_class_sequences": 846,
+                  "excluded_single_class_sequences": 165,
+                  "excluded_all_positive_sequences": 165,
+                  "excluded_all_negative_sequences": 0,
+                  "excluded_empty_sequences": 0,
+                  "single_class_policy": "Excluded from macro AUROC/AUPRC/MCC/BalancedAccuracy; included in macro BCE and pooled micro metrics."
+                },
+                "coverage": {
+                  "annotated_sequences": 1011,
+                  "total_full_residues": 18132,
+                  "total_full_positives": 11330,
+                  "total_full_negatives": 6802,
+                  "visible_residues": 18132,
+                  "visible_positives": 11330,
+                  "visible_negatives": 6802,
+                  "unsupported_truncated_residues": 0,
+                  "unsupported_truncated_positives": 0,
+                  "unsupported_truncated_negatives": 0,
+                  "residue_coverage": 1.0,
+                  "true_binding_site_coverage": 1.0,
+                  "visible_recall_at_0_5": 0.6193292144748456,
+                  "coverage_sensitive_recall_at_0_5": 0.6193292144748456,
+                  "unpredicted_region_policy": "Residues beyond max_len are marked unsupported/unpredicted; never padded with 0 for AUROC/AUPRC. Coverage-sensitive recall counts unsupported true binding sites as undetected (false negative) at threshold 0.5."
+                }
+              }
+            },
+            "full_length": {
+              "protein": {
+                "supported": false,
+                "reason": "Native UMPPI truncates proteins at 679 residues; >679 residues are unpredicted and never zero-padded.",
+                "coverage": {
+                  "annotated_sequences": 975,
+                  "total_full_residues": 500249,
+                  "total_full_positives": 17299,
+                  "total_full_negatives": 482950,
+                  "visible_residues": 389602,
+                  "visible_positives": 15643,
+                  "visible_negatives": 373959,
+                  "unsupported_truncated_residues": 110647,
+                  "unsupported_truncated_positives": 1656,
+                  "unsupported_truncated_negatives": 108991,
+                  "residue_coverage": 0.7788161495575203,
+                  "true_binding_site_coverage": 0.9042719232325568,
+                  "visible_recall_at_0_5": 0.5645975835837116,
+                  "coverage_sensitive_recall_at_0_5": 0.5105497427596971,
+                  "unpredicted_region_policy": "Residues beyond max_len are marked unsupported/unpredicted; never padded with 0 for AUROC/AUPRC. Coverage-sensitive recall counts unsupported true binding sites as undetected (false negative) at threshold 0.5."
+                }
+              },
+              "peptide": {
+                "supported": false,
+                "reason": "Native UMPPI truncates peptides at 50 residues.",
+                "coverage": {
+                  "annotated_sequences": 1011,
+                  "total_full_residues": 18132,
+                  "total_full_positives": 11330,
+                  "total_full_negatives": 6802,
+                  "visible_residues": 18132,
+                  "visible_positives": 11330,
+                  "visible_negatives": 6802,
+                  "unsupported_truncated_residues": 0,
+                  "unsupported_truncated_positives": 0,
+                  "unsupported_truncated_negatives": 0,
+                  "residue_coverage": 1.0,
+                  "true_binding_site_coverage": 1.0,
+                  "visible_recall_at_0_5": 0.6193292144748456,
+                  "coverage_sensitive_recall_at_0_5": 0.6193292144748456,
+                  "unpredicted_region_policy": "Residues beyond max_len are marked unsupported/unpredicted; never padded with 0 for AUROC/AUPRC. Coverage-sensitive recall counts unsupported true binding sites as undetected (false negative) at threshold 0.5."
+                }
+              }
+            }
+          },
+          "losses": {
+            "binary_ce": 1.0986301483061929,
+            "peptide_site_ce": 0.32385624005742697,
+            "protein_site_weighted_ce": 0.2691457722390044
+          }
+        },
+        "best_sha256": "70a1c6d11854a6a27f41a07aaaa5b25bc0665910b6d8a3159e6628925202b5e6"
+      },
+      "43": {
+        "best_epoch": 28,
+        "metrics": {
+          "model_family": "umppi",
+          "split": "validation",
+          "rows": 2756,
+          "binary": {
+            "AUROC": 0.7442671590260383,
+            "AUPRC": 0.733612042442711,
+            "MCC": 0.34801682776013004,
+            "BalancedAccuracy": 0.6738026124818577,
+            "BCE": 1.2364323675903974,
+            "Brier": 0.2689271699841496,
+            "ECE15": 0.23488107746325126
+          },
+          "protein_length_groups": {
+            "protein_at_most_510": {
+              "rows": 1906,
+              "positives": 953,
+              "metrics": {
+                "AUROC": 0.7690493047305191,
+                "AUPRC": 0.7619394591103867,
+                "MCC": 0.39475245098345935,
+                "BalancedAccuracy": 0.6972717733473243,
+                "BCE": 1.169014832483385
+              }
+            },
+            "protein_over_510": {
+              "rows": 850,
+              "positives": 425,
+              "metrics": {
+                "AUROC": 0.683831141868512,
+                "AUPRC": 0.6578312003118832,
+                "MCC": 0.24322709978088272,
+                "BalancedAccuracy": 0.6211764705882353,
+                "BCE": 1.3876062757244747
+              }
+            }
+          },
+          "sites": {
+            "has_protein_site_annotations": true,
+            "has_peptide_site_annotations": true,
+            "annotated_protein_pairs": 975,
+            "annotated_peptide_pairs": 1011,
+            "common_visible_679_50": {
+              "protein": {
+                "micro": {
+                  "AUROC": 0.8875086584687759,
+                  "AUPRC": 0.3827518051254218,
+                  "MCC": 0.4017936864252773,
+                  "BalancedAccuracy": 0.7499583210440883,
+                  "BCE": 0.1724533145080133,
+                  "Brier": 0.0463127726114571,
+                  "ECE15": 0.02215834989660268
+                },
+                "macro": {
+                  "AUROC": 0.8608253464493404,
+                  "AUPRC": 0.47186456280977723,
+                  "MCC": 0.4050738429898273,
+                  "BalancedAccuracy": 0.7512255394667324,
+                  "BCE": 0.21490551320413825,
+                  "evaluated_two_class_sequences": 905,
+                  "excluded_single_class_sequences": 70,
+                  "excluded_all_positive_sequences": 0,
+                  "excluded_all_negative_sequences": 70,
+                  "excluded_empty_sequences": 0,
+                  "single_class_policy": "Excluded from macro AUROC/AUPRC/MCC/BalancedAccuracy; included in macro BCE and pooled micro metrics."
+                },
+                "coverage": {
+                  "annotated_sequences": 975,
+                  "total_full_residues": 500249,
+                  "total_full_positives": 17299,
+                  "total_full_negatives": 482950,
+                  "visible_residues": 389602,
+                  "visible_positives": 15643,
+                  "visible_negatives": 373959,
+                  "unsupported_truncated_residues": 110647,
+                  "unsupported_truncated_positives": 1656,
+                  "unsupported_truncated_negatives": 108991,
+                  "residue_coverage": 0.7788161495575203,
+                  "true_binding_site_coverage": 0.9042719232325568,
+                  "visible_recall_at_0_5": 0.5435658121843636,
+                  "coverage_sensitive_recall_at_0_5": 0.49153130238742127,
+                  "unpredicted_region_policy": "Residues beyond max_len are marked unsupported/unpredicted; never padded with 0 for AUROC/AUPRC. Coverage-sensitive recall counts unsupported true binding sites as undetected (false negative) at threshold 0.5."
+                }
+              },
+              "peptide": {
+                "micro": {
+                  "AUROC": 0.8196187625102735,
+                  "AUPRC": 0.8671073416361581,
+                  "MCC": 0.49129958957490266,
+                  "BalancedAccuracy": 0.7397657300835406,
+                  "BCE": 0.7398475373548784,
+                  "Brier": 0.18451946487173113,
+                  "ECE15": 0.13956623401117418
+                },
+                "macro": {
+                  "AUROC": 0.7884563110789327,
+                  "AUPRC": 0.8617144057590104,
+                  "MCC": 0.4241967198717382,
+                  "BalancedAccuracy": 0.7105833834161228,
+                  "BCE": 0.6875805983267324,
+                  "evaluated_two_class_sequences": 846,
+                  "excluded_single_class_sequences": 165,
+                  "excluded_all_positive_sequences": 165,
+                  "excluded_all_negative_sequences": 0,
+                  "excluded_empty_sequences": 0,
+                  "single_class_policy": "Excluded from macro AUROC/AUPRC/MCC/BalancedAccuracy; included in macro BCE and pooled micro metrics."
+                },
+                "coverage": {
+                  "annotated_sequences": 1011,
+                  "total_full_residues": 18132,
+                  "total_full_positives": 11330,
+                  "total_full_negatives": 6802,
+                  "visible_residues": 18132,
+                  "visible_positives": 11330,
+                  "visible_negatives": 6802,
+                  "unsupported_truncated_residues": 0,
+                  "unsupported_truncated_positives": 0,
+                  "unsupported_truncated_negatives": 0,
+                  "residue_coverage": 1.0,
+                  "true_binding_site_coverage": 1.0,
+                  "visible_recall_at_0_5": 0.8432480141218005,
+                  "coverage_sensitive_recall_at_0_5": 0.8432480141218005,
+                  "unpredicted_region_policy": "Residues beyond max_len are marked unsupported/unpredicted; never padded with 0 for AUROC/AUPRC. Coverage-sensitive recall counts unsupported true binding sites as undetected (false negative) at threshold 0.5."
+                }
+              }
+            },
+            "full_length": {
+              "protein": {
+                "supported": false,
+                "reason": "Native UMPPI truncates proteins at 679 residues; >679 residues are unpredicted and never zero-padded.",
+                "coverage": {
+                  "annotated_sequences": 975,
+                  "total_full_residues": 500249,
+                  "total_full_positives": 17299,
+                  "total_full_negatives": 482950,
+                  "visible_residues": 389602,
+                  "visible_positives": 15643,
+                  "visible_negatives": 373959,
+                  "unsupported_truncated_residues": 110647,
+                  "unsupported_truncated_positives": 1656,
+                  "unsupported_truncated_negatives": 108991,
+                  "residue_coverage": 0.7788161495575203,
+                  "true_binding_site_coverage": 0.9042719232325568,
+                  "visible_recall_at_0_5": 0.5435658121843636,
+                  "coverage_sensitive_recall_at_0_5": 0.49153130238742127,
+                  "unpredicted_region_policy": "Residues beyond max_len are marked unsupported/unpredicted; never padded with 0 for AUROC/AUPRC. Coverage-sensitive recall counts unsupported true binding sites as undetected (false negative) at threshold 0.5."
+                }
+              },
+              "peptide": {
+                "supported": false,
+                "reason": "Native UMPPI truncates peptides at 50 residues.",
+                "coverage": {
+                  "annotated_sequences": 1011,
+                  "total_full_residues": 18132,
+                  "total_full_positives": 11330,
+                  "total_full_negatives": 6802,
+                  "visible_residues": 18132,
+                  "visible_positives": 11330,
+                  "visible_negatives": 6802,
+                  "unsupported_truncated_residues": 0,
+                  "unsupported_truncated_positives": 0,
+                  "unsupported_truncated_negatives": 0,
+                  "residue_coverage": 1.0,
+                  "true_binding_site_coverage": 1.0,
+                  "visible_recall_at_0_5": 0.8432480141218005,
+                  "coverage_sensitive_recall_at_0_5": 0.8432480141218005,
+                  "unpredicted_region_policy": "Residues beyond max_len are marked unsupported/unpredicted; never padded with 0 for AUROC/AUPRC. Coverage-sensitive recall counts unsupported true binding sites as undetected (false negative) at threshold 0.5."
+                }
+              }
+            }
+          },
+          "losses": {
+            "binary_ce": 1.2362841534437534,
+            "peptide_site_ce": 0.263340120881364,
+            "protein_site_weighted_ce": 0.29305517387346947
+          }
+        },
+        "best_sha256": "58f1622fa1d0de3c93b5e7d3b6c9e78a44ad232a39312ad714dc2dd55b6f3602"
+      },
+      "44": {
+        "best_epoch": 17,
+        "metrics": {
+          "model_family": "umppi",
+          "split": "validation",
+          "rows": 2756,
+          "binary": {
+            "AUROC": 0.7420005645421205,
+            "AUPRC": 0.7397654769223776,
+            "MCC": 0.3388991830220967,
+            "BalancedAccuracy": 0.6694484760522497,
+            "BCE": 0.8370482141876604,
+            "Brier": 0.2365983389344989,
+            "ECE15": 0.1611942356633025
+          },
+          "protein_length_groups": {
+            "protein_at_most_510": {
+              "rows": 1906,
+              "positives": 953,
+              "metrics": {
+                "AUROC": 0.7677428873750426,
+                "AUPRC": 0.7640443803811603,
+                "MCC": 0.3799286110688801,
+                "BalancedAccuracy": 0.6899265477439664,
+                "BCE": 0.8054831742416618
+              }
+            },
+            "protein_over_510": {
+              "rows": 850,
+              "positives": 425,
+              "metrics": {
+                "AUROC": 0.6770823529411765,
+                "AUPRC": 0.6733208657318718,
+                "MCC": 0.24719297709100996,
+                "BalancedAccuracy": 0.6235294117647059,
+                "BCE": 0.9078281743489236
+              }
+            }
+          },
+          "sites": {
+            "has_protein_site_annotations": true,
+            "has_peptide_site_annotations": true,
+            "annotated_protein_pairs": 975,
+            "annotated_peptide_pairs": 1011,
+            "common_visible_679_50": {
+              "protein": {
+                "micro": {
+                  "AUROC": 0.8892903470901852,
+                  "AUPRC": 0.36166378397002563,
+                  "MCC": 0.3740155481344093,
+                  "BalancedAccuracy": 0.7727970738051406,
+                  "BCE": 0.20339033493661424,
+                  "Brier": 0.06042052662765922,
+                  "ECE15": 0.009241962195872158
+                },
+                "macro": {
+                  "AUROC": 0.8601140700765461,
+                  "AUPRC": 0.4433353811885679,
+                  "MCC": 0.376557312337464,
+                  "BalancedAccuracy": 0.7668815038149421,
+                  "BCE": 0.2460876757540834,
+                  "evaluated_two_class_sequences": 905,
+                  "excluded_single_class_sequences": 70,
+                  "excluded_all_positive_sequences": 0,
+                  "excluded_all_negative_sequences": 70,
+                  "excluded_empty_sequences": 0,
+                  "single_class_policy": "Excluded from macro AUROC/AUPRC/MCC/BalancedAccuracy; included in macro BCE and pooled micro metrics."
+                },
+                "coverage": {
+                  "annotated_sequences": 975,
+                  "total_full_residues": 500249,
+                  "total_full_positives": 17299,
+                  "total_full_negatives": 482950,
+                  "visible_residues": 389602,
+                  "visible_positives": 15643,
+                  "visible_negatives": 373959,
+                  "unsupported_truncated_residues": 110647,
+                  "unsupported_truncated_positives": 1656,
+                  "unsupported_truncated_negatives": 108991,
+                  "residue_coverage": 0.7788161495575203,
+                  "true_binding_site_coverage": 0.9042719232325568,
+                  "visible_recall_at_0_5": 0.6138208783481429,
+                  "coverage_sensitive_recall_at_0_5": 0.5550609861841725,
+                  "unpredicted_region_policy": "Residues beyond max_len are marked unsupported/unpredicted; never padded with 0 for AUROC/AUPRC. Coverage-sensitive recall counts unsupported true binding sites as undetected (false negative) at threshold 0.5."
+                }
+              },
+              "peptide": {
+                "micro": {
+                  "AUROC": 0.8150209247422946,
+                  "AUPRC": 0.8654382134713575,
+                  "MCC": 0.48308710620012424,
+                  "BalancedAccuracy": 0.7367641986820241,
+                  "BCE": 0.5664079909840228,
+                  "Brier": 0.1745749985884859,
+                  "ECE15": 0.08700627356961993
+                },
+                "macro": {
+                  "AUROC": 0.7912642021178894,
+                  "AUPRC": 0.8623349762272418,
+                  "MCC": 0.4092771112209685,
+                  "BalancedAccuracy": 0.7018491740595589,
+                  "BCE": 0.53200632515427,
+                  "evaluated_two_class_sequences": 846,
+                  "excluded_single_class_sequences": 165,
+                  "excluded_all_positive_sequences": 165,
+                  "excluded_all_negative_sequences": 0,
+                  "excluded_empty_sequences": 0,
+                  "single_class_policy": "Excluded from macro AUROC/AUPRC/MCC/BalancedAccuracy; included in macro BCE and pooled micro metrics."
+                },
+                "coverage": {
+                  "annotated_sequences": 1011,
+                  "total_full_residues": 18132,
+                  "total_full_positives": 11330,
+                  "total_full_negatives": 6802,
+                  "visible_residues": 18132,
+                  "visible_positives": 11330,
+                  "visible_negatives": 6802,
+                  "unsupported_truncated_residues": 0,
+                  "unsupported_truncated_positives": 0,
+                  "unsupported_truncated_negatives": 0,
+                  "residue_coverage": 1.0,
+                  "true_binding_site_coverage": 1.0,
+                  "visible_recall_at_0_5": 0.8350397175639894,
+                  "coverage_sensitive_recall_at_0_5": 0.8350397175639894,
+                  "unpredicted_region_policy": "Residues beyond max_len are marked unsupported/unpredicted; never padded with 0 for AUROC/AUPRC. Coverage-sensitive recall counts unsupported true binding sites as undetected (false negative) at threshold 0.5."
+                }
+              }
+            },
+            "full_length": {
+              "protein": {
+                "supported": false,
+                "reason": "Native UMPPI truncates proteins at 679 residues; >679 residues are unpredicted and never zero-padded.",
+                "coverage": {
+                  "annotated_sequences": 975,
+                  "total_full_residues": 500249,
+                  "total_full_positives": 17299,
+                  "total_full_negatives": 482950,
+                  "visible_residues": 389602,
+                  "visible_positives": 15643,
+                  "visible_negatives": 373959,
+                  "unsupported_truncated_residues": 110647,
+                  "unsupported_truncated_positives": 1656,
+                  "unsupported_truncated_negatives": 108991,
+                  "residue_coverage": 0.7788161495575203,
+                  "true_binding_site_coverage": 0.9042719232325568,
+                  "visible_recall_at_0_5": 0.6138208783481429,
+                  "coverage_sensitive_recall_at_0_5": 0.5550609861841725,
+                  "unpredicted_region_policy": "Residues beyond max_len are marked unsupported/unpredicted; never padded with 0 for AUROC/AUPRC. Coverage-sensitive recall counts unsupported true binding sites as undetected (false negative) at threshold 0.5."
+                }
+              },
+              "peptide": {
+                "supported": false,
+                "reason": "Native UMPPI truncates peptides at 50 residues.",
+                "coverage": {
+                  "annotated_sequences": 1011,
+                  "total_full_residues": 18132,
+                  "total_full_positives": 11330,
+                  "total_full_negatives": 6802,
+                  "visible_residues": 18132,
+                  "visible_positives": 11330,
+                  "visible_negatives": 6802,
+                  "unsupported_truncated_residues": 0,
+                  "unsupported_truncated_positives": 0,
+                  "unsupported_truncated_negatives": 0,
+                  "residue_coverage": 1.0,
+                  "true_binding_site_coverage": 1.0,
+                  "visible_recall_at_0_5": 0.8350397175639894,
+                  "coverage_sensitive_recall_at_0_5": 0.8350397175639894,
+                  "unpredicted_region_policy": "Residues beyond max_len are marked unsupported/unpredicted; never padded with 0 for AUROC/AUPRC. Coverage-sensitive recall counts unsupported true binding sites as undetected (false negative) at threshold 0.5."
+                }
+              }
+            }
+          },
+          "losses": {
+            "binary_ce": 0.8368100137060182,
+            "peptide_site_ce": 0.2012601247354262,
+            "protein_site_weighted_ce": 0.2106871856565493
+          }
+        },
+        "best_sha256": "c0cfc2524b324af04d17926b9b957dfa346d2fc3419416fc7594bbe7c2e1eb5d"
+      }
+    },
+    "summary": [
+      {
+        "Metric": "AUROC",
+        "Mean": 0.7436234475969393,
+        "SampleSD": 0.001415431186279612,
+        "Seeds": 3,
+        "Split": "outer_validation"
+      },
+      {
+        "Metric": "AUPRC",
+        "Mean": 0.7378520944550291,
+        "SampleSD": 0.003677802652740323,
+        "Seeds": 3,
+        "Split": "outer_validation"
+      },
+      {
+        "Metric": "MCC",
+        "Mean": 0.34799760303756877,
+        "SampleSD": 0.009088822903289367,
+        "Seeds": 3,
+        "Split": "outer_validation"
+      },
+      {
+        "Metric": "Brier",
+        "Mean": 0.25550386087636767,
+        "SampleSD": 0.016847234859996625,
+        "Seeds": 3,
+        "Split": "outer_validation"
+      },
+      {
+        "Metric": "ECE15",
+        "Mean": 0.20483444727438588,
+        "SampleSD": 0.03867850508389024,
+        "Seeds": 3,
+        "Split": "outer_validation"
+      }
+    ],
+    "status": "three_outer_development_runs_complete_verified_not_test_prediction",
+    "test_predictions_accessed": false,
+    "limits": "Outer validation selected each seed unique checkpoint. Not paper original table or final heldout performance; no post-selection epoch extension. Native supports679/50 only."
+  }
+}

@@ -1,0 +1,146 @@
+{
+  "script_sha256": "094d398cfad834f4b80aae30c916a1d8d0fc918e31d654ec8dac7f9bdac10848",
+  "smoothing_alpha": 1.0,
+  "inverted_direction_chosen_after_development_inspection": true,
+  "development_balance_counts": {
+    "random": {
+      "protein": {
+        "wholly_observed_development_entities": 2002,
+        "entities_with_equal_positive_negative_counts": 2002,
+        "fraction_balanced": 1.0
+      },
+      "peptide": {
+        "wholly_observed_development_entities": 3806,
+        "entities_with_equal_positive_negative_counts": 1289,
+        "fraction_balanced": 0.33867577509196006
+      }
+    },
+    "protein_exact": {
+      "protein": {
+        "wholly_observed_development_entities": 3175,
+        "entities_with_equal_positive_negative_counts": 3175,
+        "fraction_balanced": 1.0
+      },
+      "peptide": {
+        "wholly_observed_development_entities": 3648,
+        "entities_with_equal_positive_negative_counts": 1238,
+        "fraction_balanced": 0.3393640350877193
+      }
+    },
+    "protein_component": {
+      "protein": {
+        "wholly_observed_development_entities": 3342,
+        "entities_with_equal_positive_negative_counts": 3342,
+        "fraction_balanced": 1.0
+      },
+      "peptide": {
+        "wholly_observed_development_entities": 3997,
+        "entities_with_equal_positive_negative_counts": 1321,
+        "fraction_balanced": 0.33049787340505377
+      }
+    },
+    "peptide_component": {
+      "protein": {
+        "wholly_observed_development_entities": 1980,
+        "entities_with_equal_positive_negative_counts": 1980,
+        "fraction_balanced": 1.0
+      },
+      "peptide": {
+        "wholly_observed_development_entities": 5271,
+        "entities_with_equal_positive_negative_counts": 1674,
+        "fraction_balanced": 0.3175867956744451
+      }
+    },
+    "both_component": {
+      "protein": {
+        "wholly_observed_development_entities": 1657,
+        "entities_with_equal_positive_negative_counts": 1657,
+        "fraction_balanced": 1.0
+      },
+      "peptide": {
+        "wholly_observed_development_entities": 3151,
+        "entities_with_equal_positive_negative_counts": 1036,
+        "fraction_balanced": 0.32878451285306254
+      }
+    }
+  },
+  "summaries": {
+    "random": {
+      "protein": {
+        "inverted_validation_AUROC_mean": 0.8047101824384209,
+        "fold_sd": 0.006180185863963533,
+        "two_record_train_val_rows": 2652,
+        "two_record_opposite_label_rows": 2652
+      },
+      "peptide": {
+        "inverted_validation_AUROC_mean": 0.5840450045025944,
+        "fold_sd": 0.00657736602977301,
+        "two_record_train_val_rows": 2148,
+        "two_record_opposite_label_rows": 1904
+      }
+    },
+    "protein_exact": {
+      "protein": {
+        "inverted_validation_AUROC_mean": 0.5,
+        "fold_sd": 0.0,
+        "two_record_train_val_rows": 0,
+        "two_record_opposite_label_rows": 0
+      },
+      "peptide": {
+        "inverted_validation_AUROC_mean": 0.5859271950983248,
+        "fold_sd": 0.011803386553433994,
+        "two_record_train_val_rows": 2098,
+        "two_record_opposite_label_rows": 1866
+      }
+    },
+    "protein_component": {
+      "protein": {
+        "inverted_validation_AUROC_mean": 0.5,
+        "fold_sd": 0.0,
+        "two_record_train_val_rows": 0,
+        "two_record_opposite_label_rows": 0
+      },
+      "peptide": {
+        "inverted_validation_AUROC_mean": 0.6171526925587368,
+        "fold_sd": 0.022081152114848228,
+        "two_record_train_val_rows": 2036,
+        "two_record_opposite_label_rows": 1910
+      }
+    },
+    "peptide_component": {
+      "protein": {
+        "inverted_validation_AUROC_mean": 0.7950077593128608,
+        "fold_sd": 0.011723600945438733,
+        "two_record_train_val_rows": 2596,
+        "two_record_opposite_label_rows": 2596
+      },
+      "peptide": {
+        "inverted_validation_AUROC_mean": 0.5,
+        "fold_sd": 0.0,
+        "two_record_train_val_rows": 0,
+        "two_record_opposite_label_rows": 0
+      }
+    },
+    "both_component": {
+      "protein": {
+        "inverted_validation_AUROC_mean": 0.5,
+        "fold_sd": 0.0,
+        "two_record_train_val_rows": 0,
+        "two_record_opposite_label_rows": 0
+      },
+      "peptide": {
+        "inverted_validation_AUROC_mean": 0.5,
+        "fold_sd": 0.0,
+        "two_record_train_val_rows": 0,
+        "two_record_opposite_label_rows": 0
+      }
+    }
+  },
+  "main_test_predictions_accessed": false,
+  "limits": [
+    "This is an exploratory diagnostic of sampling constraints, not a biological binding predictor.",
+    "Inverted direction was chosen after observing development anti-correlation; these values are not an independent confirmatory estimate.",
+    "Only entities wholly contained in development data contribute to label-balance verification; test sequence frequencies are unlabelled input metadata.",
+    "These shortcuts do not establish that the neural model uses the same rule, and do not imply test labels were used in training."
+  ]
+}

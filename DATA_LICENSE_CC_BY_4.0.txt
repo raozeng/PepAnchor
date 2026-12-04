@@ -1,0 +1,10 @@
+Creative Commons Attribution 4.0 International (CC BY 4.0)
+
+All deterministic split manifests (data/raw/), locked benchmark metrics and evaluation logs
+(results/), architecture figure (figures/), and trained model weights (checkpoints/)
+distributed in this repository are licensed under the Creative Commons Attribution 4.0
+International License (CC BY 4.0).
+
+Full legal code: https://creativecommons.org/licenses/by/4.0/legalcode
+
+Source code in code/ is separately licensed under the MIT License (see LICENSE).

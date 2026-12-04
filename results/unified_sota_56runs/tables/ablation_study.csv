@@ -1,0 +1,1 @@
+model,ablation,split,n_runs,AUROC,AUPRC,ACC,F1,MCC,Brier,ECE15,Prot_Full_AP,Prot_Visible679_AP,Pep_Site_AP,Cov_res,Cov_site,Rec_0.5_cov

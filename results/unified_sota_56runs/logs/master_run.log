@@ -1,0 +1,71 @@
+==================================================================
+[PepAnchor Master Run] Started at: 2026-11-26T07:21:21Z
+                       SUITE=sota_pending | EPOCHS=30 | SHARD=0/1 | RUN_MODE=both
+==================================================================
+[STEP 1/3] Reusing verified untruncated ./data/processed/*.pt datasets.
+[STEP 2/3] Launching run.py --mode both --suite sota_pending --data-dir ./data --epochs 30 --device auto --shard-index 0 --num-shards 1 --esm-cache /home/zeng/PPI_v3/data/cache_v3,/home/zeng/PPI_v3/data/最终确认外部特征
+=== PepAnchor Experiment Orchestrator | mode=full | suite=sota_pending | tasks=56 | data_dir=./data ===
+[START] camp__full_model__component_protein__f0__s42 | mode=full | epochs=30 | batches/epoch=3098 | esm_cache=True | params=1,399,170/1,399,170 | pos_w=(p:20.00, q:1.00) | device=cuda
+  [camp__full_model__component_protein__f0__s42] ep=1/30 | AUROC=0.5805 (best=0.5805@1) | lr=1.00e-04 | 54.39s
+  [camp__full_model__component_protein__f0__s42] ep=10/30 | AUROC=0.7093 (best=0.7198@6) | lr=2.53e-04 | 55.16s
+  [camp__full_model__component_protein__f0__s42] ep=20/30 | AUROC=0.7099 (best=0.7198@6) | lr=9.08e-05 | 51.47s
+  [camp__full_model__component_protein__f0__s42] ep=30/30 | AUROC=0.7106 (best=0.7198@6) | lr=3.30e-10 | 52.15s
+[DONE] camp__full_model__component_protein__f0__s42 | best_ep=6 | Test AUROC=0.7231000414016334 | Test AUPRC=0.7061197450069454 | ProtFullAP=None | Cov_res=None | 1556.93s
+[START] camp__full_model__component_protein__f1__s42 | mode=full | epochs=30 | batches/epoch=3102 | esm_cache=True | params=1,399,170/1,399,170 | pos_w=(p:20.00, q:1.00) | device=cuda
+  [camp__full_model__component_protein__f1__s42] ep=1/30 | AUROC=0.6161 (best=0.6161@1) | lr=1.00e-04 | 52.65s
+  [camp__full_model__component_protein__f1__s42] ep=10/30 | AUROC=0.7427 (best=0.7554@9) | lr=2.53e-04 | 51.96s
+  [camp__full_model__component_protein__f1__s42] ep=20/30 | AUROC=0.7562 (best=0.7562@20) | lr=9.08e-05 | 51.75s
+  [camp__full_model__component_protein__f1__s42] ep=30/30 | AUROC=0.7489 (best=0.7562@20) | lr=1.69e-10 | 51.24s
+[DONE] camp__full_model__component_protein__f1__s42 | best_ep=20 | Test AUROC=0.7213737814746509 | Test AUPRC=0.6925060220023619 | ProtFullAP=None | Cov_res=None | 1577.68s
+[START] camp__full_model__component_protein__f2__s42 | mode=full | epochs=30 | batches/epoch=2658 | esm_cache=True | params=1,399,170/1,399,170 | pos_w=(p:20.00, q:1.00) | device=cuda
+  [camp__full_model__component_protein__f2__s42] ep=1/30 | AUROC=0.5731 (best=0.5731@1) | lr=1.00e-04 | 48.38s
+  [camp__full_model__component_protein__f2__s42] ep=10/30 | AUROC=0.6440 (best=0.6514@8) | lr=2.53e-04 | 47.08s
+  [camp__full_model__component_protein__f2__s42] ep=20/30 | AUROC=0.6482 (best=0.6630@17) | lr=9.08e-05 | 47.75s
+  [camp__full_model__component_protein__f2__s42] ep=30/30 | AUROC=0.6466 (best=0.6630@17) | lr=2.29e-10 | 47.89s
+[DONE] camp__full_model__component_protein__f2__s42 | best_ep=17 | Test AUROC=0.6986311114456698 | Test AUPRC=0.6876769624121769 | ProtFullAP=None | Cov_res=None | 1454.04s
+[START] camp__full_model__component_protein__f3__s42 | mode=full | epochs=30 | batches/epoch=3015 | esm_cache=True | params=1,399,170/1,399,170 | pos_w=(p:20.00, q:1.00) | device=cuda
+  [camp__full_model__component_protein__f3__s42] ep=1/30 | AUROC=0.6526 (best=0.6526@1) | lr=1.00e-04 | 53.45s
+  [camp__full_model__component_protein__f3__s42] ep=10/30 | AUROC=0.7528 (best=0.7749@5) | lr=2.53e-04 | 51.08s
+  [camp__full_model__component_protein__f3__s42] ep=20/30 | AUROC=0.7607 (best=0.7767@13) | lr=9.08e-05 | 50.08s
+  [camp__full_model__component_protein__f3__s42] ep=30/30 | AUROC=0.7502 (best=0.7767@13) | lr=1.79e-10 | 50.37s
+[DONE] camp__full_model__component_protein__f3__s42 | best_ep=13 | Test AUROC=0.7301204411155858 | Test AUPRC=0.7177565894762631 | ProtFullAP=None | Cov_res=None | 1561.46s
+[START] camp__full_model__component_protein__f4__s42 | mode=full | epochs=30 | batches/epoch=2847 | esm_cache=True | params=1,399,170/1,399,170 | pos_w=(p:20.00, q:1.00) | device=cuda
+  [camp__full_model__component_protein__f4__s42] ep=1/30 | AUROC=0.5427 (best=0.5427@1) | lr=1.00e-04 | 50.42s
+  [camp__full_model__component_protein__f4__s42] ep=10/30 | AUROC=0.6639 (best=0.6750@8) | lr=2.53e-04 | 49.54s
+  [camp__full_model__component_protein__f4__s42] ep=20/30 | AUROC=0.6606 (best=0.6750@8) | lr=9.08e-05 | 49.55s
+  [camp__full_model__component_protein__f4__s42] ep=30/30 | AUROC=0.6603 (best=0.6750@8) | lr=2.00e-10 | 50.7s
+[DONE] camp__full_model__component_protein__f4__s42 | best_ep=8 | Test AUROC=0.697056532048628 | Test AUPRC=0.6973136340099917 | ProtFullAP=None | Cov_res=None | 1510.53s
+[START] camp__full_model__exact_protein__f0__s42 | mode=full | epochs=30 | batches/epoch=2849 | esm_cache=True | params=1,399,170/1,399,170 | pos_w=(p:20.00, q:1.00) | device=cuda
+  [camp__full_model__exact_protein__f0__s42] ep=1/30 | AUROC=0.6116 (best=0.6116@1) | lr=9.97e-05 | 47.99s
+  [camp__full_model__exact_protein__f0__s42] ep=10/30 | AUROC=0.7865 (best=0.7868@7) | lr=2.53e-04 | 48.1s
+  [camp__full_model__exact_protein__f0__s42] ep=20/30 | AUROC=0.7817 (best=0.7887@15) | lr=9.09e-05 | 47.99s
+  [camp__full_model__exact_protein__f0__s42] ep=30/30 | AUROC=0.7860 (best=0.7887@15) | lr=3.90e-10 | 50.64s
+[DONE] camp__full_model__exact_protein__f0__s42 | best_ep=15 | Test AUROC=0.8006772108956 | Test AUPRC=0.7795205062242301 | ProtFullAP=None | Cov_res=None | 1489.86s
+[START] camp__full_model__exact_protein__f0__s43 | mode=full | epochs=30 | batches/epoch=2849 | esm_cache=True | params=1,399,170/1,399,170 | pos_w=(p:20.00, q:1.00) | device=cuda
+  [camp__full_model__exact_protein__f0__s43] ep=1/30 | AUROC=0.6203 (best=0.6203@1) | lr=1.00e-04 | 48.62s
+  [camp__full_model__exact_protein__f0__s43] ep=10/30 | AUROC=0.7917 (best=0.8004@9) | lr=2.53e-04 | 49.58s
+  [camp__full_model__exact_protein__f0__s43] ep=20/30 | AUROC=0.8026 (best=0.8026@20) | lr=9.08e-05 | 49.56s
+  [camp__full_model__exact_protein__f0__s43] ep=30/30 | AUROC=0.8077 (best=0.8082@25) | lr=1.99e-10 | 48.36s
+[DONE] camp__full_model__exact_protein__f0__s43 | best_ep=25 | Test AUROC=0.8033868195954224 | Test AUPRC=0.7887945079627257 | ProtFullAP=None | Cov_res=None | 1486.38s
+[START] camp__full_model__exact_protein__f0__s44 | mode=full | epochs=30 | batches/epoch=2849 | esm_cache=True | params=1,399,170/1,399,170 | pos_w=(p:20.00, q:1.00) | device=cuda
+  [camp__full_model__exact_protein__f0__s44] ep=1/30 | AUROC=0.6282 (best=0.6282@1) | lr=1.00e-04 | 48.81s
+  [camp__full_model__exact_protein__f0__s44] ep=10/30 | AUROC=0.7939 (best=0.7992@6) | lr=2.53e-04 | 48.74s
+  [camp__full_model__exact_protein__f0__s44] ep=20/30 | AUROC=0.7975 (best=0.7992@6) | lr=9.08e-05 | 48.02s
+  [camp__full_model__exact_protein__f0__s44] ep=30/30 | AUROC=0.8000 (best=0.8014@23) | lr=1.99e-10 | 48.04s
+[DONE] camp__full_model__exact_protein__f0__s44 | best_ep=23 | Test AUROC=0.8146292637193069 | Test AUPRC=0.8052657863774184 | ProtFullAP=None | Cov_res=None | 1484.33s
+[START] pepbcl__full_model__component_protein__f0__s42 | mode=full | epochs=30 | batches/epoch=1120 | esm_cache=True | params=470,849/470,849 | pos_w=(p:20.00, q:1.00) | device=cuda
+Traceback (most recent call last):
+  File "/home/zeng/PPI_v3/gpu_upload_package/run.py", line 412, in <module>
+    main()
+  File "/home/zeng/PPI_v3/gpu_upload_package/run.py", line 351, in main
+    train_experiment(
+  File "/home/zeng/PPI_v3/gpu_upload_package/train.py", line 698, in train_experiment
+    loss, parts = classification_objective(
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/zeng/PPI_v3/gpu_upload_package/model.py", line 1703, in classification_objective
+    cl = residue_supervised_contrastive_loss(output["contrastive_embeddings"], batch["p_sites"].to(device))
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/zeng/PPI_v3/gpu_upload_package/model.py", line 1139, in residue_supervised_contrastive_loss
+    sim = sim.masked_fill(eye, -1e9)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: value cannot be converted to type at::Half without overflow
