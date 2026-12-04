@@ -31,7 +31,6 @@ PepAnchor/
 ├── requirements.txt
 ├── LICENSE                   # MIT License (code)
 ├── DATA_LICENSE_CC_BY_4.0.txt
-├── CITATION.cff
 └── CHECKSUMS.sha256          # SHA-256 checksums for all repository files
 ```
 
@@ -101,8 +100,8 @@ print("Tensor count:", len(state_dict))
 
 ---
 
-## Licensing & Citation
+## Licensing & Contact
 
 - **Source code (`code/`)**: Released under the OSI-approved [MIT License](LICENSE).
 - **Split manifests, locked results, architecture figure & weights (`data/`, `results/`, `figures/`, `checkpoints/`)**: Released under [Creative Commons Attribution 4.0 International (CC BY 4.0)](DATA_LICENSE_CC_BY_4.0.txt).
-- **Citation**: See [CITATION.cff](CITATION.cff) (update author names and Zenodo DOI prior to final release).
+- **Contact**: Fang Fang (`fangf.0110@gmail.com`) and Rao Zeng (`rao.zeng@hainnu.edu.cn`).
